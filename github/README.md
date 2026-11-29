@@ -127,6 +127,7 @@
 
 - [Awesome Machine Learning](https://github.com/josephmisiti/awesome-machine-learning): Curated list of Machine Learning frameworks, libraries, and tools.
 - [minGPT](https://github.com/karpathy/minGPT): Minimalist PyTorch reimplementation of GPT (Generative Pretrained Transformer) model training.
+- [minimind](https://github.com/jingyaogong/minimind): Educational project for implementing and training small language models (LLMs) from scratch using PyTorch. Covers Transformer architecture, Mixture of Experts (MoE), tokenization, pre-training, supervised fine-tuning (SFT), LoRA, RLHF, RLAIF, reinforcement learning for agents, and model distillation.
 - [OpenAI Math](https://github.com/openai/math): Project related to the formalization and verification of mathematical concepts using Lean.
 - [Soup](https://github.com/MakazhanAlpamys/Soup): Tool for fine-tuning language models from a YAML configuration, with techniques designed to train models on consumer-grade hardware.
 
@@ -138,6 +139,7 @@
 
 ### 3.5. OCR, RAG, and Intelligent Document Processing
 
+- [comic-translate](https://github.com/ogkalu2/comic-translate): Desktop application and browser extension for automatically translating manga, manhwa, webtoons, and comics. Uses text detection, OCR, inpainting, and rendering to replace the original content in images with translations.
 - [Indra](https://github.com/datalab-to/indra): Compact OCR model for extracting text from documents, with CPU execution and a focus on speed and accuracy.
 - [OXR](https://github.com/SoMarkAI/OXR): Artificial intelligence model for extracting information from documents, combining OCR and vision-language models.
 - [Paper QA](https://github.com/Future-House/paper-qa): RAG solution for answering questions about scientific documents, focused on accuracy and answers accompanied by citations.
@@ -219,6 +221,7 @@
 
 - [Awesome REST](https://github.com/marmelab/awesome-rest): Collaborative list of materials, tools, and references on REST API architecture, development, testing, and performance.
 - [BrasilAPI](https://github.com/BrasilAPI/BrasilAPI): Open-source project that provides free APIs for retrieving Brazilian information and integrating it into applications.
+- [freellmapi](https://github.com/tashfeenahmed/freellmapi): Unified gateway for accessing free artificial intelligence providers through an API compatible with OpenAI and Anthropic standards. Offers provider routing, failover, key management, support for multimodal models, and integration with agents and programming tools.
 - [Public APIs](https://github.com/public-apis/public-apis): Collaborative catalog of public and free APIs, organized by category to make it easier to discover services and data sources.
 
 ### 7.2. Protocols and Communication
@@ -264,6 +267,7 @@
 - [Awesome Shell](https://github.com/alebcay/awesome-shell): Tools, frameworks, utilities, and reference materials for the command line and environments such as Bash, Fish, and Zsh.
 - [Awesome SSH](https://github.com/moul/awesome-ssh): Resources, tools, and references for SSH, OpenSSH, authentication, and remote connection management.
 - [GitHub Gitignore](https://github.com/github/gitignore): Collection of `.gitignore` file templates for different languages, frameworks, and tools.
+- [homelab-diagram](https://github.com/Goblinmine/homelab-diagram): Python tool for automatically generating homelab infrastructure diagrams from YAML files. Represents devices, switches, VLANs, network connections, servers, virtual machines, containers, storage, and infrastructure topology. Exports diagrams in SVG and PNG formats.
 - [The Book of Secret Knowledge](https://github.com/trimstray/the-book-of-secret-knowledge): Large collection of tools, manuals, cheatsheets, commands, references, and resources for infrastructure, DevOps, security, and systems administration professionals.
 
 ### 8.6. Workflow Automation
@@ -291,6 +295,7 @@
 ### 10.1. Application and Web Security
 
 - [Awesome Web Security](https://github.com/qazbnm456/awesome-web-security): Collection of materials, tools, and references on web application security and penetration testing.
+- [camoufox](https://github.com/daijro/camoufox): Firefox-based browser with advanced fingerprinting control and protection features. Designed for automation, web scraping, and AI agents, it aims to reduce automated browser identification and increase resistance to anti-bot mechanisms.
 - [Claude BugHunter](https://github.com/elementalsouls/Claude-BugHunter): Collection of skills and commands for turning Claude Code into an assistant specialized in bug bounty, pentesting, and red teaming, covering reconnaissance, vulnerability identification, exploitation, validation, and security reporting.
 - [Security Audit Skill](https://github.com/cloudflare/security-audit-skill): Skill for coding agents to perform multi-phase security audits, producing structured and verifiable results.
 - [Zero-Breach Toolkit](https://github.com/interplains/Zero-Breach-Toolkit): Open-source tool for checking for signs of mercenary spyware, such as Pegasus, Predator, and Graphite, on computers, Android devices, and iPhone backups.
@@ -335,6 +340,7 @@
 
 ### 11.3. Reverse Engineering and System Modernization
 
+- [craft-anything](https://github.com/storytold/craft-anything): Open source tool that uses coding agents to analyze existing websites, applications, and games and build new implementations based on them. Automates inspection, reverse engineering, code generation, and comparative validation of implementation behavior.
 - [Replica Skill](https://github.com/Jakeschincariol/replica-skill): Collection of skills for agents that support reverse engineering and application recreation, including feature analysis, implementation, testing, and issue fixing.
 - [Reversa](https://github.com/sandeco/reversa): Tool for transforming legacy systems into executable specifications, allowing behavior to be documented and structured context to be provided to coding agents.
 
@@ -343,6 +349,7 @@
 ### 12.1. Interface Design and Design Systems
 
 - [Astryx](https://github.com/meta/astryx): Meta's open-source design system with accessible and customizable React components, offering support for themes, dark mode, and integration with AI-assisted development tools.
+- [awesome-design-md](https://github.com/VoltAgent/awesome-design-md): Collection of DESIGN.md files containing design systems extracted from websites and digital products. Includes information about color palettes, typography, components, spacing, and visual patterns, serving as a reference for coding agents and interface development tools.
 - [Impeccable](https://github.com/pbakaus/impeccable): Design vocabulary and set of guidelines for coding agents, with resources for directing, reviewing, and improving interfaces.
 - [M3E Canvas](https://github.com/lnkiai/m3e-canvas): Web tool for designing screens following Material 3 Expressive and transforming designs into prompts for AI-assisted development tools.
 - [UI UX Pro Max Skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill): AI skill that provides design references and guidelines for creating professional interfaces across different platforms.
@@ -433,6 +440,7 @@
 - [Freeciv](https://github.com/freeciv/freeciv): Open-source empire-building strategy game inspired by the history of civilizations, with client and server versions.
 - [MU Online Solo Classic](https://github.com/andvolodko/mu-online-solo-classic): Independent version of the classic MU Online 0.97k game, compiled to WebAssembly and running directly in the browser, with no remote server required.
 - [Open Source Games](https://github.com/bobeff/open-source-games): List of open-source games that can be explored, studied, and played.
+- [rea-games](https://github.com/erkamyaman/rea-games): Game reverse engineering and reconstruction project, using GAME.md specifications and deterministic tests to document and reproduce the logic and behavior of original games. Enables the creation of alternative implementations and ports using technologies such as Web, Rust, and Godot, with behavioral equivalence validation.
 
 ### 15.4. Game Modding and Tools
 
@@ -508,6 +516,10 @@
 ### 19.6. Publishing and Social Media
 
 - [OpenPost](https://github.com/getopenpost/openpost): Tool for creating, adapting, scheduling, and tracking social media posts, with self-hosting capabilities.
+
+### 19.7. Business Intelligence and Analytics
+
+- [metabase](https://github.com/metabase/metabase): Open source Business Intelligence and data analytics platform that allows users to connect databases, run SQL queries, create dashboards and reports, configure alerts, and provide embedded analytics. It also offers data modeling features and AI-powered functionality.
 
 ## 20. Digital Marketing and SEO
 
