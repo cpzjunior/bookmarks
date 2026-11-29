@@ -127,6 +127,7 @@
 
 - [Awesome Machine Learning](https://github.com/josephmisiti/awesome-machine-learning): Lista curada de frameworks, bibliotecas e ferramentas de Machine Learning.
 - [minGPT](https://github.com/karpathy/minGPT): Reimplementação minimalista, em PyTorch, do treinamento do modelo GPT (Generative Pretrained Transformer).
+- [minimind](https://github.com/jingyaogong/minimind) - Projeto educacional para implementação e treinamento de pequenos modelos de linguagem (LLMs) do zero utilizando PyTorch. Abrange arquitetura Transformer, Mixture of Experts (MoE), tokenização, pré-treinamento, fine-tuning supervisionado (SFT), LoRA, RLHF, RLAIF, aprendizado por reforço para agentes e destilação de modelos.
 - [OpenAI Math](https://github.com/openai/math): Projeto relacionado à formalização e verificação de conceitos matemáticos utilizando Lean.
 - [Soup](https://github.com/MakazhanAlpamys/Soup): Ferramenta para fine-tuning de modelos de linguagem a partir de uma configuração YAML, com técnicas voltadas a treinar modelos em hardware de consumo.
 
@@ -138,6 +139,7 @@
 
 ### 3.5. OCR, RAG e Processamento Inteligente de Documentos
 
+- [comic-translate](https://github.com/ogkalu2/comic-translate) - Aplicação desktop e extensão de navegador para tradução automática de mangás, manhwas, webtoons e quadrinhos. Utiliza detecção de texto, OCR, inpainting e renderização para substituir o conteúdo original das imagens por traduções.
 - [Indra](https://github.com/datalab-to/indra): Modelo compacto de OCR para extração de texto de documentos, com execução em CPU e foco em velocidade e precisão.
 - [OXR](https://github.com/SoMarkAI/OXR): Modelo de inteligência artificial para extração de informações de documentos, combinando OCR e modelos de linguagem e visão.
 - [Paper QA](https://github.com/Future-House/paper-qa): Solução de RAG para responder perguntas sobre documentos científicos, com foco em precisão e respostas acompanhadas de citações.
@@ -219,6 +221,7 @@
 
 - [Awesome REST](https://github.com/marmelab/awesome-rest): Lista colaborativa de materiais, ferramentas e referências sobre arquitetura, desenvolvimento, testes e desempenho de APIs REST.
 - [BrasilAPI](https://github.com/BrasilAPI/BrasilAPI): Projeto open source que disponibiliza APIs gratuitas para consulta de informações brasileiras e integração em aplicações.
+- [freellmapi](https://github.com/tashfeenahmed/freellmapi) - Gateway unificado para acesso a provedores gratuitos de inteligência artificial por meio de uma API compatível com os padrões OpenAI e Anthropic. Oferece roteamento entre provedores, failover, gerenciamento de chaves, suporte a modelos multimodais e integração com agentes e ferramentas de programação.
 - [Public APIs](https://github.com/public-apis/public-apis): Catálogo colaborativo de APIs públicas e gratuitas, organizado por categorias para facilitar a descoberta de serviços e fontes de dados.
 
 ### 7.2. Protocolos e Comunicação
@@ -264,6 +267,7 @@
 - [Awesome Shell](https://github.com/alebcay/awesome-shell): Ferramentas, frameworks, utilitários e materiais de referência para linha de comando e ambientes como Bash, Fish e Zsh.
 - [Awesome SSH](https://github.com/moul/awesome-ssh): Recursos, ferramentas e referências para SSH, OpenSSH, autenticação e administração de conexões remotas.
 - [GitHub Gitignore](https://github.com/github/gitignore): Coleção de modelos de arquivos `.gitignore` para diferentes linguagens, frameworks e ferramentas.
+- [homelab-diagram](https://github.com/Goblinmine/homelab-diagram) - Ferramenta em Python para geração automática de diagramas de infraestrutura de homelab a partir de arquivos YAML. Representa dispositivos, switches, VLANs, conexões de rede, servidores, máquinas virtuais, containers, armazenamento e topologia da infraestrutura. Exporta diagramas nos formatos SVG e PNG.
 - [The Book of Secret Knowledge](https://github.com/trimstray/the-book-of-secret-knowledge): Grande coleção de ferramentas, manuais, cheatsheets, comandos, referências e recursos para profissionais de infraestrutura, DevOps, segurança e administração de sistemas.
 
 ### 8.6. Automação de Workflows
@@ -291,6 +295,7 @@
 ### 10.1. Segurança de Aplicações e Web
 
 - [Awesome Web Security](https://github.com/qazbnm456/awesome-web-security): Coleção de materiais, ferramentas e referências sobre segurança de aplicações web e testes de penetração.
+- [camoufox](https://github.com/daijro/camoufox) - Navegador baseado no Firefox com recursos avançados de controle e proteção de fingerprinting. Projetado para automação, web scraping e agentes de IA, busca reduzir a identificação automatizada do navegador e aumentar a resistência a mecanismos anti-bot.
 - [Claude BugHunter](https://github.com/elementalsouls/Claude-BugHunter): Coleção de skills e comandos para transformar Claude Code em um assistente especializado em bug bounty, pentest e red team, abrangendo reconhecimento, identificação de vulnerabilidades, exploração, validação e elaboração de relatórios de segurança.
 - [Security Audit Skill](https://github.com/cloudflare/security-audit-skill): Habilidade para agentes de programação executarem auditorias de segurança em múltiplas fases, produzindo resultados estruturados e verificáveis.
 - [Zero-Breach Toolkit](https://github.com/interplains/Zero-Breach-Toolkit): Ferramenta open source para verificar indícios de spyware mercenário, como Pegasus, Predator e Graphite, em computadores, dispositivos Android e backups de iPhone.
@@ -335,6 +340,7 @@
 
 ### 11.3. Engenharia Reversa e Modernização de Sistemas
 
+- [craft-anything](https://github.com/storytold/craft-anything) - Ferramenta open source que utiliza agentes de programação para analisar sites, aplicações e jogos existentes e construir novas implementações a partir deles. Automatiza etapas de inspeção, engenharia reversa, geração de código e validação comparativa do comportamento da implementação.
 - [Replica Skill](https://github.com/Jakeschincariol/replica-skill): Coleção de skills para agentes que apoiam a engenharia reversa e recriação de aplicações, incluindo análise de funcionalidades, implementação, testes e correção de problemas.
 - [Reversa](https://github.com/sandeco/reversa): Ferramenta para transformar sistemas legados em especificações executáveis, permitindo documentar comportamento e fornecer contexto estruturado a agentes de programação.
 
@@ -343,6 +349,7 @@
 ### 12.1. Design de Interfaces e Design Systems
 
 - [Astryx](https://github.com/meta/astryx): Design system open source da Meta com componentes acessíveis e personalizáveis para React, oferecendo suporte a temas, modo escuro e integração com ferramentas de desenvolvimento assistido por IA.
+- [awesome-design-md](https://github.com/VoltAgent/awesome-design-md) - Coleção de arquivos DESIGN.md contendo sistemas de design extraídos de sites e produtos digitais. Reúne informações sobre paletas de cores, tipografia, componentes, espaçamentos e padrões visuais, servindo como referência para agentes de programação e ferramentas de desenvolvimento de interfaces.
 - [Impeccable](https://github.com/pbakaus/impeccable): Vocabulário e conjunto de orientações de design para agentes de programação, com recursos para direcionar, revisar e aprimorar interfaces.
 - [M3E Canvas](https://github.com/lnkiai/m3e-canvas): Ferramenta web para desenhar telas seguindo o Material 3 Expressive e transformar os projetos em prompts para ferramentas de desenvolvimento assistido por IA.
 - [UI UX Pro Max Skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill): Skill de IA que fornece referências e orientações de design para criação de interfaces profissionais em diferentes plataformas.
@@ -433,6 +440,7 @@
 - [Freeciv](https://github.com/freeciv/freeciv): Jogo de estratégia open source de construção de impérios, inspirado na história das civilizações, com versões de cliente e servidor.
 - [MU Online Solo Classic](https://github.com/andvolodko/mu-online-solo-classic): Versão independente do jogo clássico MU Online 0.97k, compilada para WebAssembly e executada diretamente no navegador, sem necessidade de servidor remoto.
 - [Open Source Games](https://github.com/bobeff/open-source-games): Lista de jogos de código aberto que podem ser explorados, estudados e executados.
+- [rea-games](https://github.com/erkamyaman/rea-games) - Projeto de engenharia reversa e reconstrução de jogos, utilizando especificações GAME.md e testes determinísticos para documentar e reproduzir a lógica e o comportamento dos jogos originais. Permite criar implementações alternativas e ports utilizando tecnologias como Web, Rust e Godot, com validação de equivalência comportamental.
 
 ### 15.4. Modificação e Ferramentas para Jogos
 
@@ -508,6 +516,10 @@
 ### 19.6. Publicação e Redes Sociais
 
 - [OpenPost](https://github.com/getopenpost/openpost): Ferramenta para criação, adaptação, agendamento e acompanhamento de publicações em redes sociais, com possibilidade de hospedagem própria.
+
+### 19.7. Business Intelligence e Analytics
+
+- [metabase](https://github.com/metabase/metabase) - Plataforma open source de Business Intelligence e análise de dados que permite conectar bancos de dados, executar consultas SQL, criar dashboards e relatórios, configurar alertas e disponibilizar analytics embarcado. Também oferece recursos de modelagem de dados e funcionalidades baseadas em IA.
 
 ## 20. Marketing Digital e SEO
 
