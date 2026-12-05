@@ -1,3 +1,6 @@
+| 🇺🇸 [en](CONTRIBUTING.md) | 🇧🇷 [pt-BR](CONTRIBUTING.pt-BR.md) |
+|---|---|
+
 # Contribuindo
 
 Contribuições são bem-vindas! O objetivo deste repositório é reunir links úteis, relevantes e que mereçam ser descobertos.
