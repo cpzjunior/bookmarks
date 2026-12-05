@@ -1,3 +1,6 @@
+| 🇺🇸 [en](README.md) | 🇧🇷 [pt-BR](README.pt-BR.md) |
+|---|---|
+
 # Bookmarks
 
 A curated collection of useful links, tools, references, and interesting content available on the internet.
