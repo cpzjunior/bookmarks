@@ -186,6 +186,7 @@
 - [Expo Skills](https://github.com/expo/skills): Collection of skills for AI agents to work with Expo projects and Expo Application Services (EAS).
 - [google/skills](https://github.com/google/skills): Skills for AI agents focused on products, services, and technologies in the Google ecosystem.
 - [mattpocock/skills](https://github.com/mattpocock/skills): Collection of skills and practices for development agents, based on software engineering workflows.
+- [Microsoft Agent Skills](https://github.com/microsoft/skills): Microsoft's official collection of skills, specialized agents, AGENTS.md templates, and MCP configurations for AI-powered development tools, covering Azure SDK, Microsoft AI Foundry, Python, .NET, TypeScript, Java, and Rust.
 - [n8n Skills](https://github.com/czlonkowski/n8n-skills): Set of skills for Claude Code to develop and configure automation workflows on the n8n platform.
 - [remotion-dev/skills](https://github.com/remotion-dev/skills): Skills for AI agents to create and manipulate videos using the Remotion framework.
 
@@ -199,6 +200,7 @@
 - [Graph Engineering](https://github.com/codejunkie99/graph-engineering): Material and workflows for building knowledge graphs and task graphs used by AI agents.
 - [Graphify](https://github.com/Graphify-Labs/graphify): Tool for AI agents that transforms codebases, documents, and multimedia files into navigable knowledge graphs, facilitating project understanding, dependency discovery, and context retrieval.
 - [hindsight](https://github.com/vectorize-io/hindsight): Memory system for AI agents that continuously learns from interactions and stored information.
+- [Nonhuman](https://github.com/nagisanzenin/nonhuman): Compact skill for coding agents that optimizes development task execution by prioritizing token efficiency, reducing calls, and producing more concise responses without compromising security, validation, or code quality requirements.
 
 ### 2.4. Development Methodologies, Instructions, and Workflows
 
@@ -241,6 +243,7 @@
 - [LocalAI](https://github.com/mudler/LocalAI): Open-source AI API-compatible engine for running language, vision, audio, image, and video models on your own hardware, including without a GPU.
 - [Ollama](https://github.com/ollama/ollama): Tool for running language models locally, including families such as Kimi, DeepSeek, Qwen, Gemma, and others.
 - [Open WebUI](https://github.com/open-webui/open-webui): Web interface for interacting with AI models, with support for Ollama, OpenAI-compatible APIs, RAG, and self-hosting.
+- [OpenSet LLM](https://github.com/opensetlabs/openset-llm): LLM inference engine optimized for local execution on conventional CPUs, without requiring a GPU, focusing on low memory consumption and high performance. Provides a server compatible with the OpenAI API and enables running large-scale models on machines with approximately 8 GB of RAM.
 
 ### 3.3. Machine Learning and Deep Learning
 
@@ -424,6 +427,7 @@
 
 - [Awesome Hacking](https://github.com/carpedm20/awesome-hacking): Tutorials, tools, and reference materials on hacking and information security.
 - [CyberStrike](https://github.com/CyberStrikeus/CyberStrike): Open-source AI-powered offensive security platform for automating penetration tests and red team activities.
+- [Sherlock](https://github.com/sherlock-project/sherlock): Open-source OSINT tool that searches usernames across hundreds of social networks and online platforms, identifying potential profiles associated with the same identifier. Supports searches for multiple users and exports results in different formats.
 
 ### 10.3. Malware Analysis and Reverse Engineering
 
@@ -472,6 +476,7 @@
 - [awesome-design-md](https://github.com/VoltAgent/awesome-design-md): Collection of DESIGN.md files containing design systems extracted from websites and digital products. Includes information about color palettes, typography, components, spacing, and visual patterns, serving as a reference for coding agents and interface development tools.
 - [Impeccable](https://github.com/pbakaus/impeccable): Design vocabulary and set of guidelines for coding agents, with resources for directing, reviewing, and improving interfaces.
 - [M3E Canvas](https://github.com/lnkiai/m3e-canvas): Web tool for designing screens following Material 3 Expressive and transforming designs into prompts for AI-assisted development tools.
+- [OpenDesign](https://github.com/nexu-io/open-design): Collaborative design workspace powered by AI agents, enabling users to transform briefs into interactive prototypes, design systems, presentations, and visual assets, with support for multiple coding agents, templates, plugins, and integration with different model providers.
 - [UI UX Pro Max Skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill): AI skill that provides design references and guidelines for creating professional interfaces across different platforms.
 
 ### 12.2. Visual Identity and Graphic Design
@@ -554,6 +559,7 @@
 - [Magic Tools](https://github.com/ellisonleao/magictools): Directory of game development resources, including art, design, engines, frameworks, and programming.
 - [MonoGame Samples](https://github.com/MonoGame/MonoGame.Samples): Collection of cross-platform game development examples using the MonoGame framework.
 - [MonoGame Tutorials](https://github.com/Oyyou/MonoGame_Tutorials): Set of tutorials and practical examples for developing games with MonoGame.
+- [OpenGame](https://github.com/nexu-io/opengame): Open-source AI-assisted game development platform supporting Unity, Unreal Engine, and multiple coding agents. Provides game templates, content generation tools, animations, audio, 3D assets, and interactive ad creation, facilitating game prototyping and publishing.
 
 ### 15.3. Open-Source Games and Projects
 
@@ -698,6 +704,7 @@
 ### 21.7. Career and Professional Development
 
 - [AI Job Search](https://github.com/ai-job-search-dev/ai-job-search): Local job search framework based on Claude Code for evaluating job openings, tailoring resumes, preparing cover letters, and supporting interview preparation.
+- [Resume Matcher](https://github.com/srbhr/Resume-Matcher): Open-source AI-powered platform for creating and customizing resumes based on job descriptions, with ATS compatibility analysis, cover letter generation, and document processing. Supports local execution and different language models.
 - [Solution Architect Road Map](https://github.com/NikAshanin/Solution-Architect-Road-Map): Professional development roadmap for solution architects, covering the skills and knowledge required for the role.
 
 ### 21.8. Portfolios and Professional Presence
