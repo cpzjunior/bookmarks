@@ -464,6 +464,9 @@
 - [craft-anything](https://github.com/storytold/craft-anything): Ferramenta open source que utiliza agentes de programação para analisar sites, aplicações e jogos existentes e construir novas implementações a partir deles. Automatiza etapas de inspeção, engenharia reversa, geração de código e validação comparativa do comportamento da implementação.
 - [Replica Skill](https://github.com/Jakeschincariol/replica-skill): Coleção de skills para agentes que apoiam a engenharia reversa e recriação de aplicações, incluindo análise de funcionalidades, implementação, testes e correção de problemas.
 - [Reversa](https://github.com/sandeco/reversa): Ferramenta para transformar sistemas legados em especificações executáveis, permitindo documentar comportamento e fornecer contexto estruturado a agentes de programação.
+
+### 11.4. Migração e Portabilidade de Código
+
 - [Rust Anything](https://github.com/erkamyaman/rust-anything): Ferramenta que utiliza agentes de IA para migrar aplicações escritas em diferentes linguagens, como TypeScript, JavaScript, Python, Go, Java e C#, para Rust de forma incremental, validando o comportamento da implementação original durante a migração.
 
 ## 12. Design, UX e Visualização
