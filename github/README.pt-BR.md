@@ -103,6 +103,7 @@
 - [20. Marketing Digital e SEO](#20-marketing-digital-e-seo)
   - [20.1. SEO e Monitoramento de Sites](#201-seo-e-monitoramento-de-sites)
   - [20.2. Automação de Marketing](#202-automação-de-marketing)
+  - [20.3. Prospecção Comercial e Sales Automation]()
 - [21. Educação, Carreira e Comunidades](#21-educação-carreira-e-comunidades)
   - [21.1. Cursos e Trilhas de Aprendizado](#211-cursos-e-trilhas-de-aprendizado)
   - [21.2. Livros, Artigos e Materiais de Referência](#212-livros-artigos-e-materiais-de-referência)
@@ -170,6 +171,7 @@
 
 ### 2.2. Catálogos de Skills, Plugins e Extensões
 
+- [.NET Agent Skills](https://github.com/dotnet/skills): Coleção oficial de skills e agentes especializados para desenvolvimento com .NET e C#, voltados a ferramentas de programação com IA, incluindo orientações de arquitetura, desenvolvimento, depuração e integração com o ecossistema .NET.
 - [Agents](https://github.com/wshobson/agents): Coleção de plugins, agentes, skills e comandos para diferentes ferramentas de desenvolvimento assistido por IA, com definições em Markdown e mecanismos de geração, validação e avaliação.
 - [anthropics/skills](https://github.com/anthropics/skills): Coleção pública de habilidades para agentes de IA, com instruções e fluxos reutilizáveis para ampliar suas capacidades.
 - [anysearch-ai/anysearch-skill](https://github.com/anysearch-ai/anysearch-skill): Habilidade de busca em tempo real para agentes, com pesquisa na web, consultas especializadas, execução paralela e extração de conteúdo.
@@ -461,6 +463,7 @@
 - [craft-anything](https://github.com/storytold/craft-anything): Ferramenta open source que utiliza agentes de programação para analisar sites, aplicações e jogos existentes e construir novas implementações a partir deles. Automatiza etapas de inspeção, engenharia reversa, geração de código e validação comparativa do comportamento da implementação.
 - [Replica Skill](https://github.com/Jakeschincariol/replica-skill): Coleção de skills para agentes que apoiam a engenharia reversa e recriação de aplicações, incluindo análise de funcionalidades, implementação, testes e correção de problemas.
 - [Reversa](https://github.com/sandeco/reversa): Ferramenta para transformar sistemas legados em especificações executáveis, permitindo documentar comportamento e fornecer contexto estruturado a agentes de programação.
+- [Rust Anything](https://github.com/erkamyaman/rust-anything): Ferramenta que utiliza agentes de IA para migrar aplicações escritas em diferentes linguagens, como TypeScript, JavaScript, Python, Go, Java e C#, para Rust de forma incremental, validando o comportamento da implementação original durante a migração.
 
 ## 12. Design, UX e Visualização
 
@@ -650,6 +653,10 @@
 ### 20.2. Automação de Marketing
 
 - [Mautic](https://github.com/mautic/mautic): Plataforma open source de automação de marketing que permite criar campanhas multicanal, gerenciar contatos, segmentar audiências, automatizar jornadas de relacionamento e acompanhar resultados.
+
+### 20.3. Prospecção Comercial e Sales Automation
+
+- [Sellbird](https://github.com/ethanplusai/sellbird): Plataforma open source de automação de prospecção comercial baseada em agentes de IA, capaz de identificar empresas e decisores, encontrar e validar contatos, personalizar e-mails de abordagem, gerenciar campanhas e acompanhar respostas, com execução local e aprovação humana antes do envio.
 
 ## 21. Educação, Carreira e Comunidades
 
