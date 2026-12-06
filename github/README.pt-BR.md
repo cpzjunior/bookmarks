@@ -189,6 +189,7 @@
 - [Expo Skills](https://github.com/expo/skills): Coleção de habilidades para agentes de IA trabalharem com projetos Expo e serviços Expo Application Services (EAS).
 - [google/skills](https://github.com/google/skills): Habilidades para agentes de IA voltadas a produtos, serviços e tecnologias do ecossistema Google.
 - [mattpocock/skills](https://github.com/mattpocock/skills): Coleção de habilidades e práticas para agentes de desenvolvimento, baseada em fluxos de trabalho de engenharia de software.
+- [Microsoft Agent Skills](https://github.com/microsoft/skills): Coleção oficial da Microsoft com skills, agentes especializados, templates AGENTS.md e configurações MCP para ferramentas de desenvolvimento com IA, abrangendo Azure SDK, Microsoft AI Foundry, Python, .NET, TypeScript, Java e Rust.
 - [n8n Skills](https://github.com/czlonkowski/n8n-skills): Conjunto de habilidades para Claude Code desenvolver e configurar workflows de automação na plataforma n8n.
 - [remotion-dev/skills](https://github.com/remotion-dev/skills): Habilidades para agentes de IA criarem e manipularem vídeos com o framework Remotion.
 
@@ -202,6 +203,7 @@
 - [Graph Engineering](https://github.com/codejunkie99/graph-engineering): Material e workflows para construção de grafos de conhecimento e grafos de tarefas utilizados por agentes de IA.
 - [Graphify](https://github.com/Graphify-Labs/graphify): Ferramenta para agentes de IA que transforma bases de código, documentos e arquivos multimídia em grafos de conhecimento navegáveis, facilitando a compreensão de projetos, a descoberta de dependências e a recuperação de contexto.
 - [hindsight](https://github.com/vectorize-io/hindsight): Sistema de memória para agentes de IA que aprende continuamente a partir das interações e informações armazenadas.
+- [Nonhuman](https://github.com/nagisanzenin/nonhuman): Skill compacta para agentes de programação que otimiza a execução de tarefas de desenvolvimento, priorizando eficiência no uso de tokens, redução de chamadas e respostas mais objetivas, sem comprometer requisitos de segurança, validação e qualidade do código.
 
 ### 2.4. Metodologias, Instruções e Workflows de Desenvolvimento
 
@@ -394,6 +396,7 @@
 - [Awesome SSH](https://github.com/moul/awesome-ssh): Recursos, ferramentas e referências para SSH, OpenSSH, autenticação e administração de conexões remotas.
 - [GitHub Gitignore](https://github.com/github/gitignore): Coleção de modelos de arquivos `.gitignore` para diferentes linguagens, frameworks e ferramentas.
 - [homelab-diagram](https://github.com/Goblinmine/homelab-diagram): Ferramenta em Python para geração automática de diagramas de infraestrutura de homelab a partir de arquivos YAML. Representa dispositivos, switches, VLANs, conexões de rede, servidores, máquinas virtuais, containers, armazenamento e topologia da infraestrutura. Exporta diagramas nos formatos SVG e PNG.
+- [Roomy](https://github.com/krezio/roomy): Aplicativo open source para Windows que identifica o consumo de espaço em disco e facilita a limpeza de arquivos desnecessários, incluindo caches de aplicações, navegadores, jogos, atualizações do Windows e arquivos temporários, com explicações sobre cada item e opções de limpeza segura.
 - [The Book of Secret Knowledge](https://github.com/trimstray/the-book-of-secret-knowledge): Grande coleção de ferramentas, manuais, cheatsheets, comandos, referências e recursos para profissionais de infraestrutura, DevOps, segurança e administração de sistemas.
 
 ### 8.6. Automação de Workflows
