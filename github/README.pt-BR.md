@@ -14,6 +14,7 @@
   - [2.2. Catálogos de Skills, Plugins e Extensões](#22-catálogos-de-skills-plugins-e-extensões)
   - [2.3. Context Engineering, Memória e Otimização](#23-context-engineering-memória-e-otimização)
   - [2.4. Metodologias, Instruções e Workflows de Desenvolvimento](#24-metodologias-instruções-e-workflows-de-desenvolvimento)
+  - [2.5. Agentes de IA para Domínios Especializados](#25-agentes-de-ia-para-domínios-especializados)
 - [3. Inteligência Artificial, Machine Learning e Ciência de Dados](#3-inteligência-artificial-machine-learning-e-ciência-de-dados)
   - [3.1. Engenharia de IA e Aplicações com LLMs](#31-engenharia-de-ia-e-aplicações-com-llms)
   - [3.2. Modelos e Inferência Local](#32-modelos-e-inferência-local)
