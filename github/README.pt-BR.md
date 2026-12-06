@@ -594,6 +594,7 @@
 
 ### 17.1. Arquitetura e Aceleração de Hardware
 
+- [llm.asm](https://github.com/alesha-pro/llm.asm): Implementação de modelos de linguagem e mecanismos de inferência em Assembly x86-64, incluindo execução de LLMs diretamente no hardware, sem dependência de Linux, CUDA ou runtimes convencionais, além de projetos de treinamento de modelos e sistemas operacionais bare-metal.
 - [OpenTPU](https://github.com/FeSens/openTPU): Projeto de acelerador de IA de código aberto que reúne implementação RTL, conjunto de instruções, simulador, compilador e profiler para execução de modelos de IA em hardware FPGA.
 
 ## 18. Blockchain e Web3
