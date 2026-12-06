@@ -103,7 +103,7 @@
 - [20. Marketing Digital e SEO](#20-marketing-digital-e-seo)
   - [20.1. SEO e Monitoramento de Sites](#201-seo-e-monitoramento-de-sites)
   - [20.2. Automação de Marketing](#202-automação-de-marketing)
-  - [20.3. Prospecção Comercial e Sales Automation]()
+  - [20.3. Prospecção Comercial e Sales Automation](#203-prospecção-comercial-e-sales-automation)
 - [21. Educação, Carreira e Comunidades](#21-educação-carreira-e-comunidades)
   - [21.1. Cursos e Trilhas de Aprendizado](#211-cursos-e-trilhas-de-aprendizado)
   - [21.2. Livros, Artigos e Materiais de Referência](#212-livros-artigos-e-materiais-de-referência)
