@@ -222,6 +222,8 @@
 - [Spec Kit](https://github.com/github/spec-kit): Toolkit for initiating specification-driven development (SDD) processes and other structured software engineering approaches.
 - [Superpowers](https://github.com/obra/superpowers): Skills framework and agent-oriented software development methodology, with practices for structuring and executing development work.
 
+### 2.5. Specialized Domain AI Agents
+
 ## 3. Artificial Intelligence, Machine Learning, and Data Science
 
 ### 3.1. AI Engineering and Applications with LLMs
@@ -270,6 +272,10 @@
 ### 3.6. Image Processing
 
 - [WithoutBG Python](https://github.com/withoutbg/withoutbg-python): Python SDK for removing image backgrounds locally or in the cloud, with models and image processing capabilities.
+
+### 3.7. AI-Powered Writing and Content Generation
+
+- [Pagekin](https://github.com/EthanYoQ/Pagekin): Open-source desktop application for AI-assisted novel writing, helping create fictional universes, characters, narrative structures, chapter outlines, and full texts. It offers editing, rewriting, and story continuation features, with local storage and support for custom or locally hosted models via Ollama.
 
 ## 4. Software Development and Programming Languages
 
@@ -468,6 +474,10 @@
 - [Replica Skill](https://github.com/Jakeschincariol/replica-skill): Collection of skills for agents that support reverse engineering and application recreation, including feature analysis, implementation, testing, and issue fixing.
 - [Reversa](https://github.com/sandeco/reversa): Tool for transforming legacy systems into executable specifications, allowing behavior to be documented and structured context to be provided to coding agents.
 
+### 11.4. Code Migration and Portability
+
+- [Rust Anything](https://github.com/erkamyaman/rust-anything): Tool that uses AI agents to incrementally migrate applications written in different languages, such as TypeScript, JavaScript, Python, Go, Java, and C#, to Rust, validating the behavior of the original implementation throughout the migration.
+
 ## 12. Design, UX, and Visualization
 
 ### 12.1. Interface Design and Design Systems
@@ -658,6 +668,10 @@
 ### 20.2. Marketing Automation
 
 - [Mautic](https://github.com/mautic/mautic): Open-source marketing automation platform that allows users to create multichannel campaigns, manage contacts, segment audiences, automate customer engagement journeys, and track results.
+
+### 20.3. Sales Prospecting and Sales Automation
+
+- [Sellbird](https://github.com/ethanplusai/sellbird): Open-source AI agent-based sales prospecting automation platform capable of identifying companies and decision-makers, finding and validating contacts, personalizing outreach emails, managing campaigns, and tracking responses, with local execution and human approval required before sending.
 
 ## 21. Education, Career, and Communities
 
