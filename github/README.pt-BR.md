@@ -225,6 +225,10 @@
 - [Spec Kit](https://github.com/github/spec-kit): Toolkit para iniciar processos de desenvolvimento orientado a especificações (SDD) e outras abordagens estruturadas de engenharia de software.
 - [Superpowers](https://github.com/obra/superpowers): Framework de skills e metodologia de desenvolvimento de software orientada a agentes, com práticas para estruturar e executar o trabalho de desenvolvimento.
 
+### 2.5. Agentes de IA para Domínios Especializados
+
+[Claude Trading Skills](https://github.com/tradermonty/claude-trading-skills): Coleção de skills e workflows para Claude voltados à análise de mercados financeiros, acompanhamento de carteiras, identificação de oportunidades, análise técnica, dimensionamento de posições, backtesting e gerenciamento de risco. Inclui ferramentas de journaling e avaliação de desempenho para estruturar e aprimorar processos de investimento e trading.
+
 ## 3. Inteligência Artificial, Machine Learning e Ciência de Dados
 
 ### 3.1. Engenharia de IA e Aplicações com LLMs
