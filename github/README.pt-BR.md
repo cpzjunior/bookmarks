@@ -270,6 +270,10 @@
 
 - [WithoutBG Python](https://github.com/withoutbg/withoutbg-python): SDK Python para remoção de fundo de imagens localmente ou em nuvem, com modelos e recursos de processamento de imagem.
 
+### 3.7. Escrita e Geração de Conteúdo com IA
+
+- [Pagekin](https://github.com/EthanYoQ/Pagekin): Aplicativo desktop open source de escrita de romances com IA, que auxilia na criação de universos, personagens, estruturas narrativas, roteiros de capítulos e textos completos, oferecendo recursos de revisão, reescrita e continuação de histórias, com armazenamento local e suporte a modelos próprios ou locais via Ollama.
+
 ## 4. Desenvolvimento de Software e Linguagens
 
 ### 4.1. Desenvolvimento .NET
