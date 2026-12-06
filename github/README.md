@@ -170,6 +170,7 @@
 
 ### 2.2. Skills, Plugins, and Extensions Catalogs
 
+- [.NET Agent Skills](https://github.com/dotnet/skills): Official collection of specialized skills and agents for .NET and C# development, designed for AI-powered programming tools, including guidance on architecture, development, debugging, and integration with the .NET ecosystem.
 - [Agents](https://github.com/wshobson/agents): Collection of plugins, agents, skills, and commands for different AI-assisted development tools, with Markdown definitions and generation, validation, and evaluation mechanisms.
 - [anthropics/skills](https://github.com/anthropics/skills): Public collection of skills for AI agents, with reusable instructions and workflows to expand their capabilities.
 - [anysearch-ai/anysearch-skill](https://github.com/anysearch-ai/anysearch-skill): Real-time search skill for agents, with web search, specialized queries, parallel execution, and content extraction.
@@ -386,6 +387,7 @@
 - [Awesome SSH](https://github.com/moul/awesome-ssh): Resources, tools, and references for SSH, OpenSSH, authentication, and remote connection management.
 - [GitHub Gitignore](https://github.com/github/gitignore): Collection of `.gitignore` file templates for different languages, frameworks, and tools.
 - [homelab-diagram](https://github.com/Goblinmine/homelab-diagram): Python tool for automatically generating homelab infrastructure diagrams from YAML files. Represents devices, switches, VLANs, network connections, servers, virtual machines, containers, storage, and infrastructure topology. Exports diagrams in SVG and PNG formats.
+- [Roomy](https://github.com/krezio/roomy): Open-source Windows application that identifies disk space usage and simplifies the cleanup of unnecessary files, including application caches, browsers, games, Windows updates, and temporary files, providing explanations for each item and safe cleanup options.
 - [The Book of Secret Knowledge](https://github.com/trimstray/the-book-of-secret-knowledge): Large collection of tools, manuals, cheatsheets, commands, references, and resources for infrastructure, DevOps, security, and systems administration professionals.
 
 ### 8.6. Workflow Automation
