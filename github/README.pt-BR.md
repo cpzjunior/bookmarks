@@ -61,6 +61,7 @@
   - [11.1. Testes Automatizados e QA](#111-testes-automatizados-e-qa)
   - [11.2. Revisão e Análise de Código](#112-revisão-e-análise-de-código)
   - [11.3. Engenharia Reversa e Modernização de Sistemas](#113-engenharia-reversa-e-modernização-de-sistemas)
+  - [11.4. Migração e Portabilidade de Código](#)
 - [12. Design, UX e Visualização](#12-design-ux-e-visualização)
   - [12.1. Design de Interfaces e Design Systems](#121-design-de-interfaces-e-design-systems)
   - [12.2. Identidade Visual e Design Gráfico](#122-identidade-visual-e-design-gráfico)
