@@ -47,6 +47,12 @@ Sugestões de novos bookmarks são bem-vindas, desde que respeitem os critérios
 
 Ao adicionar um recurso, inclua seu nome, link direto e uma descrição objetiva de sua utilidade.
 
+### Criando um novo bookmark
+
+A pasta [`.skills`](.skills/) contém skills específicas deste repositório que ajudam na criação de novos bookmarks. A skill [`create-bookmark`](.skills/create-bookmark/SKILL.md) pode extrair o título e a finalidade de um recurso a partir de uma URL, classificá-lo nas categorias existentes e criar descrições equivalentes em português brasileiro e inglês para revisão.
+
+Esse fluxo não edita o repositório automaticamente: ele gera uma proposta de bookmark que pode ser aplicada após a revisão.
+
 ## Licença
 
 Este repositório está licenciado sob a [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/).

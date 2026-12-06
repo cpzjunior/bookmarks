@@ -17,8 +17,8 @@ Contribuições são bem-vindas! O objetivo deste repositório é reunir links �
 
 Cada categoria possui dois arquivos:
 
-- `en.md`: conteúdo em inglês.
-- `pt-BR.md`: conteúdo em português brasileiro.
+- `README.md`: conteúdo em inglês.
+- `README.pt-BR.md`: conteúdo em português brasileiro.
 
 Conteúdos devem ser incluídos somente no arquivo correspondente ao idioma original. Recursos independentes de idioma podem aparecer nas duas versões.
 

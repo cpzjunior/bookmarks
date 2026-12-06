@@ -17,8 +17,8 @@ Contributions are welcome! The goal of this repository is to gather useful, rele
 
 Each category has two files:
 
-- `en.md`: content in English.
-- `pt-BR.md`: content in Brazilian Portuguese.
+- `README.md`: content in English.
+- `README.pt-BR.md`: content in Brazilian Portuguese.
 
 Content should only be added to the file corresponding to its original language. Language-independent resources may appear in both versions.
 

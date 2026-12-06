@@ -47,6 +47,12 @@ Suggestions for new bookmarks are welcome, provided they follow the project's cu
 
 When adding a resource, include its name, direct link, and an objective description of its usefulness.
 
+### Creating a New Bookmark
+
+The [`.skills`](.skills/) folder contains repository-specific skills that help create new bookmarks. The [`create-bookmark`](.skills/create-bookmark/SKILL.md) skill can extract a resource's title and purpose from a URL, classify it into the existing categories, and draft equivalent English and Brazilian Portuguese descriptions for review.
+
+This workflow does not edit the repository automatically; it produces a bookmark proposal that can be applied after review.
+
 ## License
 
 This repository is licensed under the [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/).
