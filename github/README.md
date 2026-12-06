@@ -224,6 +224,8 @@
 
 ### 2.5. Specialized Domain AI Agents
 
+- [Claude Trading Skills](https://github.com/tradermonty/claude-trading-skills): Collection of skills and workflows for Claude focused on financial market analysis, portfolio monitoring, opportunity identification, technical analysis, position sizing, backtesting, and risk management. Includes journaling and performance evaluation tools to structure and improve investment and trading processes.
+
 ## 3. Artificial Intelligence, Machine Learning, and Data Science
 
 ### 3.1. AI Engineering and Applications with LLMs
