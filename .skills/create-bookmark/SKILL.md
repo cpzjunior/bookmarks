@@ -1,28 +1,16 @@
 ---
 name: create-bookmark
-description: Create a complete bookmark proposal for the cpzjunior/bookmarks repository from a URL — extract the page's real content, write equivalent Brazilian Portuguese and English descriptions, classify it into the repository's existing categories and subcategories, and produce ready-to-paste entries for both README files. Use whenever the user wants to add, save, catalog, describe, classify or categorize a link or resource in this repository, or pastes a URL and asks where it belongs — even if they don't say "bookmark". Also covers partial requests such as only describing a link, only classifying it, or checking whether it already exists. Triggers include "adicionar bookmark", "novo link", "classificar esse link", "descrever esse site", "add this to the list".
+description: Create a complete bookmark proposal for the cpzjunior/bookmarks repository from a URL — extract the page's real content, write equivalent Brazilian Portuguese and English descriptions, classify it using the repository's category-specific guidance, and produce ready-to-paste entries for both README files. Use whenever the user wants to add, save, catalog, describe, classify or categorize a link or resource in this repository, or pastes a URL and asks where it belongs — even if they don't say "bookmark". Also covers partial requests such as only describing a link, only classifying it, or checking whether it already exists. Triggers include "adicionar bookmark", "novo link", "classificar esse link", "descrever esse site", "add this to the list".
 ---
 
 # Bookmark Create
 
 Turn a URL into a reviewable bookmark proposal for this repository: **extract → describe → classify → propose**. The workflow is read-only. It produces text for the user to review; it does not edit the repository.
 
-Run from the repository root (the scripts locate it via `git`, or accept `--root`).
-
-## Compatibility
-
-This skill is not tied to any AI provider or agent tool. It needs only:
-
-- an agent that can read these instructions, run shell commands and read repository files;
-- Python 3.10+ (standard library only, no installs) for `taxonomy.py`;
-- a way to read the page (a web tool or `curl`), or a user willing to paste the content.
-
-`taxonomy.py` does the deterministic work (taxonomy, duplicates); the model in use only does the judgment work (summary, descriptions, translation, classification), so any capable model can run it.
-
 ## Input
 
 - `url` (required for a full run): an `http`/`https` link.
-- Optional: a title, or pasted page content, when the page cannot be fetched.
+- Optional: a title or pasted page content when the page cannot be fetched.
 
 Operations — infer from the request, default to the full run:
 
@@ -32,45 +20,50 @@ Operations — infer from the request, default to the full run:
 | Only extract / summarize a link | 1 |
 | Only describe (user supplies title/content) | 2 |
 | Only classify (user supplies title/content) | 3 |
+| Check whether a link already exists | 3 |
 
-If a step needs input the user hasn't given (no URL, no content), ask for exactly that and stop.
+If a step needs input the user hasn't given (no URL or no usable content), ask for exactly that and stop.
 
 ## Step 1 — Extract
 
-Read the page with whatever the agent has available (a web fetch/browse tool, or `curl` and similar). If the agent cannot read the page, ask the user for the title and a pasted summary or the page text.
+Read the page with an available web or browser tool, or `curl`. If the page cannot be read, ask the user for its title and a pasted summary or page text.
 
-Then, from that content only:
+From that content only:
 
-- Determine the resource's real title (prefer the page title; trim site-name suffixes like " | Site" when they add nothing; for YouTube keep the author in parentheses as the repo does).
+- Determine the resource's real title (prefer the page title; trim site-name suffixes like " | Site" when they add nothing; for YouTube keep the author in parentheses as the repository does).
 - Identify what it is (repository, article, documentation, video, channel, tool, website) and its main subject and purpose.
 - Write a concise factual summary sufficient for the next steps. Keep technical names and terminology intact.
 - Ignore ads, navigation and boilerplate.
 
-**If the page cannot be read or the content is too thin to know what the resource is** (JavaScript-only pages, login walls, blocked bots): stop and ask the user for the title and a pasted summary. Never infer content from the URL alone and never invent details — a wrong bookmark is worse than a missing one.
+If the page cannot be read or its content is too thin to identify the resource (for example, a JavaScript-only page, login wall or blocked bot), stop and ask for the title and a pasted summary. Never infer content from the URL alone or invent details.
 
 ## Step 2 — Describe
 
-Write one Brazilian Portuguese description, then translate it to English. Both must carry exactly the same information. Read `references/describe.md` for the style rules and translation constraints — the repository's existing entries are the style reference.
+Write one Brazilian Portuguese description, then translate it to English. Both must carry exactly the same information. Keep the descriptions concise, factual and focused on the resource's usefulness. Do not mix classification advice into them.
 
-## Step 3 — Classify
+## Step 3 — Discover and classify
 
-Run `python <skill_dir>/scripts/taxonomy.py --url "<url>"`. It prints the live taxonomy (categories = top-level directories; subcategories = headings in each category's README, paired EN ↔ PT-BR) and any existing entries with the same URL.
+1. Discover categories from the repository root. A category is a top-level, non-hidden folder containing one or both of `README.md` and `README.pt-BR.md`. Ignore `.skills` and other hidden or unrelated folders.
+2. Read each category's `CATEGORY.md` when it exists. Its `description` and instructions define what belongs in that category and any category-specific organization or rules. Read the relevant category's full file before classifying.
+3. For a category without `CATEGORY.md`, infer its purpose from the category table in the root README files and its own README headings and entries. Treat these as legacy categories; do not assume there is a fixed category list.
+4. Choose the most appropriate category and subcategory using the category instructions and existing headings in its Portuguese and English README files. Preserve the heading and placement conventions used there.
+   - If two categories are similarly plausible, ask the user which one.
+   - If no category fits, suggest creating one using `references/category-template.md`; do not classify it into an unrelated category.
+   - If a category fits but no existing subcategory does, suggest a new heading rather than silently adding one.
+5. If a URL was provided, check every category's `README.md` and `README.pt-BR.md` for that exact URL. If it already exists, report all matching locations and stop before proposing another entry, unless the user wants a duplicate.
 
-- If `duplicates` is non-empty, tell the user where it already exists and stop before proposing an entry, unless they want it anyway.
-- Otherwise classify using `references/classify.md`. The script output is the source of truth: never assume a category or subcategory that doesn't appear in it.
-
-Do not classify if the taxonomy script fails; report the error instead.
+Do not invent categories, subcategories, category rules or existing entries. If repository files cannot be inspected, say what could not be verified and ask the user for the relevant category contents.
 
 ## Step 4 — Propose
 
-Return a single proposal in this shape (the user reads Portuguese; write the surrounding labels in the user's language, keep the entries as specified):
+Return a single proposal in this shape (surrounding labels use the user's language; entries follow the repository's format):
 
-```
+```text
 URL:            <url>
 Título:         <title>
 Categoria:      <existing category>            (or "— nova, ver sugestão")
-Subcategoria:   <existing subcategory, PT / EN>
-Sugestão de nova categoria / subcategoria: <only if justified, else omit>
+Subcategoria:   <existing subcategory, PT / EN> (or "— nova, ver sugestão")
+Referência:     <CATEGORY.md or README used to classify/style the entry>
 Justificativa:  <1–3 sentences>
 
 Entrada para <category>/README.pt-BR.md, sob "<PT heading>":
@@ -80,17 +73,20 @@ Entrada para <category>/README.md, sob "<EN heading>":
 - [Title](url): English description.
 ```
 
-Entry format, placement order and the pt-BR/EN file rules are in `references/repo-conventions.md` — read it before writing the entries.
+Omit any entry block that cannot yet be placed because the user needs to approve a new category or subcategory. In that case, provide the suggested category or heading and explain why it fits. For a new category, include the suggested kebab-case folder name and a draft `CATEGORY.md` based on `references/category-template.md`.
+
+Read the relevant category's README files before proposing entries. Match their exact entry format, heading names, ordering and language conventions; do not assume all categories use the same structure.
 
 ## Error handling
 
 - Extraction insufficient → stop and ask; keep nothing invented.
-- Describe fails or is unsupported by the content → return the extraction result and say what's missing.
-- Taxonomy unavailable → return title and descriptions, skip classification, say why.
+- Description unsupported by the page content → return the extraction result and say what's missing.
+- Category guidance or README unavailable → report what could not be inspected; do not guess classification or placement.
 - If a later step fails, still show the results of the earlier steps.
 
 ## Restrictions
 
-- Read-only: never create, edit or delete repository files while running this workflow. Only if the user reviews the proposal and then explicitly asks to apply it may you insert the entries.
-- New categories/subcategories are suggestions that need the user's approval; never create directories or headings on your own.
-- Don't generate descriptions from assumptions, and don't mix classification advice into the descriptions.
+- Read-only: never create, edit or delete repository files while running this workflow. Only if the user reviews a proposal and explicitly asks to apply it may you insert entries or create a category.
+- New categories and subcategories are proposals requiring user approval; never create directories or headings on your own.
+- Do not generate descriptions from assumptions, and do not mix classification advice into descriptions.
+- Never invent a reference, source, fact or URL.

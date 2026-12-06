@@ -49,7 +49,7 @@ Ao adicionar um recurso, inclua seu nome, link direto e uma descrição objetiva
 
 ### Criando um novo bookmark
 
-A pasta [`.skills`](.skills/) contém skills específicas deste repositório que ajudam na criação de novos bookmarks. A skill [`create-bookmark`](.skills/create-bookmark/SKILL.md) pode extrair o título e a finalidade de um recurso a partir de uma URL, classificá-lo nas categorias existentes e criar descrições equivalentes em português brasileiro e inglês para revisão.
+A pasta [`.skills`](.skills/) contém skills específicas deste repositório que ajudam na criação de novos bookmarks. A skill [`create-bookmark`](.skills/create-bookmark/SKILL.md) pode extrair o título e a finalidade de um recurso a partir de uma URL, classificá-lo conforme as orientações específicas de cada categoria e criar descrições equivalentes em português brasileiro e inglês para revisão. Adicione um arquivo `CATEGORY.md` à categoria para definir sua finalidade e organização; use o [modelo de categoria](.skills/create-bookmark/references/category-template.md) ao propor uma nova categoria.
 
 Esse fluxo não edita o repositório automaticamente: ele gera uma proposta de bookmark que pode ser aplicada após a revisão.
 

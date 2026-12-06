@@ -49,7 +49,7 @@ When adding a resource, include its name, direct link, and an objective descript
 
 ### Creating a New Bookmark
 
-The [`.skills`](.skills/) folder contains repository-specific skills that help create new bookmarks. The [`create-bookmark`](.skills/create-bookmark/SKILL.md) skill can extract a resource's title and purpose from a URL, classify it into the existing categories, and draft equivalent English and Brazilian Portuguese descriptions for review.
+The [`.skills`](.skills/) folder contains repository-specific skills that help create new bookmarks. The [`create-bookmark`](.skills/create-bookmark/SKILL.md) skill can extract a resource's title and purpose from a URL, classify it using category-specific guidance, and draft equivalent English and Brazilian Portuguese descriptions for review. Add `CATEGORY.md` to a category to define its purpose and organization; use the [category template](.skills/create-bookmark/references/category-template.md) when proposing a new category.
 
 This workflow does not edit the repository automatically; it produces a bookmark proposal that can be applied after review.
 
