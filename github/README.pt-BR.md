@@ -246,6 +246,7 @@
 - [LocalAI](https://github.com/mudler/LocalAI): Engine open source compatível com APIs de IA para executar modelos de linguagem, visão, áudio, imagem e vídeo em hardware próprio, inclusive sem GPU.
 - [Ollama](https://github.com/ollama/ollama): Ferramenta para executar localmente modelos de linguagem, incluindo famílias como Kimi, DeepSeek, Qwen, Gemma e outros.
 - [Open WebUI](https://github.com/open-webui/open-webui): Interface web para interação com modelos de IA, com suporte a Ollama, APIs compatíveis com OpenAI, RAG e instalação própria.
+- [OpenSet LLM](https://github.com/opensetlabs/openset-llm): Engine de inferência de LLMs otimizada para execução local em CPUs convencionais, sem necessidade de GPU, com foco em baixo consumo de memória e alto desempenho. Disponibiliza servidor compatível com a API da OpenAI e permite executar modelos de grande porte em máquinas com aproximadamente 8 GB de RAM.
 
 ### 3.3. Machine Learning e Deep Learning
 
@@ -433,6 +434,7 @@
 
 - [Awesome Hacking](https://github.com/carpedm20/awesome-hacking): Tutoriais, ferramentas e materiais de referência sobre hacking e segurança da informação.
 - [CyberStrike](https://github.com/CyberStrikeus/CyberStrike): Plataforma open source de segurança ofensiva com IA para automatizar testes de penetração e atividades de red team.
+- [Sherlock](https://github.com/sherlock-project/sherlock): Ferramenta open source de OSINT que pesquisa nomes de usuário em centenas de redes sociais e plataformas online, identificando possíveis perfis associados ao mesmo identificador. Permite executar buscas por múltiplos usuários e exportar os resultados em diferentes formatos.
 
 ### 10.3. Análise de Malware e Engenharia Reversa
 
@@ -485,6 +487,7 @@
 - [awesome-design-md](https://github.com/VoltAgent/awesome-design-md): Coleção de arquivos DESIGN.md contendo sistemas de design extraídos de sites e produtos digitais. Reúne informações sobre paletas de cores, tipografia, componentes, espaçamentos e padrões visuais, servindo como referência para agentes de programação e ferramentas de desenvolvimento de interfaces.
 - [Impeccable](https://github.com/pbakaus/impeccable): Vocabulário e conjunto de orientações de design para agentes de programação, com recursos para direcionar, revisar e aprimorar interfaces.
 - [M3E Canvas](https://github.com/lnkiai/m3e-canvas): Ferramenta web para desenhar telas seguindo o Material 3 Expressive e transformar os projetos em prompts para ferramentas de desenvolvimento assistido por IA.
+- [OpenDesign](https://github.com/nexu-io/open-design): Workspace colaborativo de design com agentes de IA, permitindo transformar briefings em protótipos interativos, sistemas de design, apresentações e recursos visuais, com suporte a múltiplos agentes de programação, templates, plugins e integração com diferentes provedores de modelos.
 - [UI UX Pro Max Skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill): Skill de IA que fornece referências e orientações de design para criação de interfaces profissionais em diferentes plataformas.
 
 ### 12.2. Identidade Visual e Design Gráfico
@@ -567,6 +570,7 @@
 - [Magic Tools](https://github.com/ellisonleao/magictools): Diretório de recursos para desenvolvimento de jogos, incluindo arte, design, engines, frameworks e programação.
 - [MonoGame Samples](https://github.com/MonoGame/MonoGame.Samples): Coleção de exemplos de desenvolvimento de jogos multiplataforma utilizando o framework MonoGame.
 - [MonoGame Tutorials](https://github.com/Oyyou/MonoGame_Tutorials): Conjunto de tutoriais e exemplos práticos para desenvolver jogos com MonoGame.
+- [OpenGame](https://github.com/nexu-io/opengame): Plataforma open source de desenvolvimento de jogos assistido por IA, com suporte a Unity, Unreal Engine e múltiplos agentes de programação. Disponibiliza templates de jogos, ferramentas de geração de conteúdo, animações, áudio, recursos 3D e criação de anúncios interativos, facilitando a prototipação e publicação de jogos.
 
 ### 15.3. Jogos e Projetos Open Source
 
@@ -715,6 +719,7 @@
 ### 21.7. Carreira e Desenvolvimento Profissional
 
 - [AI Job Search](https://github.com/ai-job-search-dev/ai-job-search): Framework local de busca de emprego baseado em Claude Code para avaliar vagas, adaptar currículos, preparar cartas de apresentação e apoiar a preparação para entrevistas.
+- [Resume Matcher](https://github.com/srbhr/Resume-Matcher): Plataforma open source baseada em IA para criação e personalização de currículos de acordo com descrições de vagas, com análise de compatibilidade com sistemas ATS, geração de cartas de apresentação e processamento de documentos. Oferece execução local e suporte a diferentes modelos de linguagem.
 - [Solution Architect Road Map](https://github.com/NikAshanin/Solution-Architect-Road-Map): Roteiro de desenvolvimento profissional para arquitetos de soluções, com competências e conhecimentos necessários à função.
 
 ### 21.8. Portfólios e Presença Profissional
