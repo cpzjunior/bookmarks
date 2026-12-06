@@ -21,6 +21,7 @@
   - [3.4. Ciência de Dados e MLOps](#34-ciência-de-dados-e-mlops)
   - [3.5. OCR, RAG e Processamento Inteligente de Documentos](#35-ocr-rag-e-processamento-inteligente-de-documentos)
   - [3.6. Processamento de Imagens](#36-processamento-de-imagens)
+  - [3.7. Escrita e Geração de Conteúdo com IA](#37-escrita-e-geração-de-conteúdo-com-ia)
 - [4. Desenvolvimento de Software e Linguagens](#4-desenvolvimento-de-software-e-linguagens)
   - [4.1. Desenvolvimento .NET](#41-desenvolvimento-net)
   - [4.2. Desenvolvimento Web e Front-end](#42-desenvolvimento-web-e-front-end)
