@@ -18,6 +18,7 @@
 - [LangChain Academy](https://academy.langchain.com/): Course platform covering LangChain, LangGraph, and the development of agents and applications based on language models.
 - [Machine Learning Crash Course](https://developers.google.com/machine-learning/crash-course): Free Google course with lessons, interactive visualizations, and exercises on machine learning fundamentals.
 - [mlabonne/llm-course](https://github.com/mlabonne/llm-course): Course with roadmaps and Colab notebooks for studying LLMs, from mathematical foundations to fine-tuning, quantization, and deployment.
+- [nilbuild/developer-roadmap](https://github.com/nilbuild/developer-roadmap): Interactive developer roadmaps, guides, and educational content for growing in careers across frontend, backend, DevOps, architecture, and other disciplines.
 - [OpenSecurityTraining2](https://opensecuritytraining.info/): Free in-depth security courses, with tracks in reverse engineering, malware analysis, vulnerability exploitation, firmware, and Windows security.
 - [ossu/computer-science](https://github.com/ossu/computer-science): Structured curriculum for independently studying computer science using free resources.
 - [OverTheWire Wargames](https://overthewire.org/wargames/): Free wargames for practicing Linux and offensive security in progressive levels, starting with Bandit.

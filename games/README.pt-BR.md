@@ -30,6 +30,15 @@
 - [bobeff/open-source-games](https://github.com/bobeff/open-source-games): Lista de jogos de código aberto que podem ser explorados, estudados e executados.
 - [erkamyaman/rea-games](https://github.com/erkamyaman/rea-games): Projeto de engenharia reversa e reconstrução de jogos, utilizando especificações GAME.md e testes determinísticos para documentar e reproduzir a lógica e o comportamento dos jogos originais. Permite criar implementações alternativas e ports utilizando tecnologias como Web, Rust e Godot, com validação de equivalência comportamental.
 - [freeciv/freeciv](https://github.com/freeciv/freeciv): Jogo de estratégia open source de construção de impérios, inspirado na história das civilizações, com versões de cliente e servidor.
+- [FreeCol/freecol](https://github.com/FreeCol/freecol): Jogo de estratégia por turnos open source inspirado em Colonization e Civilization, com foco na criação de uma nação independente.
+- [Interkarma/daggerfall-unity](https://github.com/Interkarma/daggerfall-unity): Recreação open source de Daggerfall na engine Unity, preservando e expandindo o RPG clássico.
+- [miki151/keeperrl](https://github.com/miki151/keeperrl): Código-fonte de KeeperRL, jogo roguelike de gerenciamento de masmorras que combina construção de base, exploração e combate tático.
+- [Meridian59/Meridian59](https://github.com/Meridian59/Meridian59): Código-fonte de Meridian 59, um dos primeiros RPGs multiplayer online 3D.
+- [NetHack/NetHack](https://github.com/NetHack/NetHack): Repositório oficial de NetHack, jogo roguelike open source de exploração de masmorras com longa história.
+- [OpenMW/openmw](https://github.com/OpenMW/openmw): Engine open source para jogar Morrowind, com implementação moderna dos sistemas de jogo do RPG original.
+- [OpenTTD/OpenTTD](https://github.com/OpenTTD/OpenTTD): Jogo isométrico open source de simulação de transporte baseado em Transport Tycoon Deluxe, com recursos modernos e multiplayer.
+- [ryzom/ryzomcore](https://github.com/ryzom/ryzomcore): Framework MMORPG open source construído sobre a engine NeL, mantido pela comunidade Ryzom Core.
+- [wesnoth/wesnoth](https://github.com/wesnoth/wesnoth): Jogo de estratégia fantástica por turnos open source, com campanhas, multiplayer, mapas e editor integrado.
 - [Klein187/uo-offline](https://github.com/Klein187/uo-offline): Ultima Online offline para um jogador no Linux, Steam Deck e Windows, com bots personalizados que povoam Britannia e simulam seus habitantes.
 
 ## RPG de Mesa
