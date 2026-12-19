@@ -23,6 +23,7 @@
 - [aimeos/aimeos-laravel](https://github.com/aimeos/aimeos-laravel): Full-featured Laravel e-commerce package for fast online stores, scalable marketplaces, and complex B2B applications, with modular APIs, administration, payments, and SEO support.
 - [brillout/awesome-react-components](https://github.com/brillout/awesome-react-components): Curated list of components and libraries for developing interfaces with React.
 - [firecrawl/open-lovable](https://github.com/firecrawl/open-lovable): Open-source app that recreates any website as a modern React application in seconds, generating a working front-end from the original page.
+- [fullcalendar/fullcalendar](https://github.com/fullcalendar/fullcalendar): JavaScript library for building full-sized, drag-and-drop event calendars with customizable views and integrations.
 - [GoogleChrome/modern-web-guidance](https://github.com/GoogleChrome/modern-web-guidance): Collection of Google Chrome guidelines, best practices, and recommendations to keep coding agents up to date on modern web development standards.
 - [HeyPuter/everything](https://github.com/HeyPuter/everything): Open-source monorepository rebuilding proprietary software across office, collaboration, creative, engineering, productivity, finance, business, and developer tools.
 - [moodle/moodle](https://github.com/moodle/moodle): Open-source learning platform for creating personalized education environments, with tools for courses, users, administration, and secure self-hosted deployment.

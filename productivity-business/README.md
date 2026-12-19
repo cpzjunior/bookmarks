@@ -5,6 +5,7 @@
 
 ## CRM and Customer Service
 
+- [ArnasDon/wacrm](https://github.com/ArnasDon/wacrm): Self-hostable CRM template for WhatsApp, with a shared inbox, contacts, sales pipelines, broadcasts, and no-code automations.
 - [chatwoot/chatwoot](https://github.com/chatwoot/chatwoot): Open-source omnichannel customer service platform that centralizes customer conversations from chat, email, WhatsApp, and social media in a shared inbox, with automation and AI capabilities.
 - [frappe/crm](https://github.com/frappe/crm): Open-source CRM for managing customers, leads, and sales opportunities, with a sales pipeline, Kanban view, activities, and integrations with WhatsApp and ERPNext.
 - [melgarafael/DeskcommCRM](https://github.com/melgarafael/DeskcommCRM): Open-source, self-managed CRM for sales operations with AI agents and native WhatsApp integration, with support for MCP, multi-tenancy, and LGPD.
@@ -19,6 +20,7 @@
 
 ## ERP and Business Management
 
+- [aureuserp/aureuserp](https://github.com/aureuserp/aureuserp): Free and open-source ERP software for accounting, CRM, human resources, inventory, manufacturing, purchases, sales, and point-of-sale operations.
 - [Dolibarr/dolibarr](https://github.com/Dolibarr/dolibarr): Open-source ERP and CRM web application for managing contacts, suppliers, invoices, orders, inventory, scheduling, accounting, and other company activities.
 - [frappe/erpnext](https://github.com/frappe/erpnext): Free and open-source ERP system for managing accounting, CRM, manufacturing, distribution, procurement, projects, human resources, and retail operations.
 

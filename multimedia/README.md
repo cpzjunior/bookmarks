@@ -22,6 +22,7 @@
 - [mutonby/openshorts](https://github.com/mutonby/openshorts): Open-source generator of short videos from long videos, with automatic detection of relevant moments, face framing, subtitles, and dubbing. It can be hosted locally and provides an API and MCP server.
 - [nexu-io/openmotion](https://github.com/nexu-io/openmotion): Open-source studio for creating and editing videos with AI assistance, including video reconstruction, HTML-based editing, and integration with external tools and models.
 - [obsproject/obs-studio](https://github.com/obsproject/obs-studio): Free and open-source application for live streaming and screen recording, with capture, scene composition, audio mixing, and plugin support.
+- [owncast/owncast](https://github.com/owncast/owncast): Self-hosted live video streaming server with built-in chat, supporting RTMP input and HLS delivery.
 
 ## Audiovisual Content Generation
 

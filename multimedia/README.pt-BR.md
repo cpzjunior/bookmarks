@@ -22,6 +22,7 @@
 - [mutonby/openshorts](https://github.com/mutonby/openshorts): Gerador open source de vídeos curtos a partir de vídeos longos, com detecção automática de momentos relevantes, enquadramento de rostos, legendas e dublagem. Pode ser hospedado localmente e oferece API e servidor MCP.
 - [nexu-io/openmotion](https://github.com/nexu-io/openmotion): Estúdio open source para criação e edição de vídeos com apoio de IA, incluindo reconstrução de vídeos, edição baseada em HTML e integração com ferramentas e modelos externos.
 - [obsproject/obs-studio](https://github.com/obsproject/obs-studio): Aplicação gratuita e open source para transmissão ao vivo e gravação de tela, com captura, composição de cenas, mixagem de áudio e suporte a plugins.
+- [owncast/owncast](https://github.com/owncast/owncast): Servidor self-hosted de transmissão de vídeo ao vivo com chat integrado, compatível com entrada RTMP e entrega HLS.
 
 ## Geração de Conteúdo Audiovisual
 
