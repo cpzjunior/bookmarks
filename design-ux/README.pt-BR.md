@@ -5,6 +5,7 @@
 
 ## Design de Interfaces e Design Systems
 
+- [deepfounder-ai/desigma](https://github.com/deepfounder-ai/desigma): Alternativa open source e gratuita ao Figma, escrita em Rust, para criar e editar designs de interfaces.
 - [ibelick/ui-skills](https://github.com/ibelick/ui-skills): Coleção de skills de UI para design engineers, com CLI e registro MCP para descobrir e instalar práticas de design de interfaces.
 - [lnkiai/m3e-canvas](https://github.com/lnkiai/m3e-canvas): Ferramenta web para desenhar telas seguindo o Material 3 Expressive e transformar os projetos em prompts para ferramentas de desenvolvimento assistido por IA.
 - [meta/astryx](https://github.com/meta/astryx): Design system open source da Meta com componentes acessíveis e personalizáveis para React, oferecendo suporte a temas, modo escuro e integração com ferramentas de desenvolvimento assistido por IA.
@@ -16,6 +17,7 @@
 ## Identidade Visual e Design Gráfico
 
 - [kaankiziltug/logo-design-skill](https://github.com/kaankiziltug/logo-design-skill): Skill abrangente para criação de logotipos com agentes de IA, incluindo princípios de identidade visual, processo de design, produção em SVG, ferramentas de teste e biblioteca de referências.
+- [shaongitbd/doory](https://github.com/shaongitbd/doory): Alternativa open source ao Canva para design gráfico colaborativo, com editor self-hosted, servidor MCP e edição em tempo real.
 
 ## Diagramas e Arquitetura Visual
 

@@ -24,6 +24,7 @@
 - [brillout/awesome-react-components](https://github.com/brillout/awesome-react-components): Curated list of components and libraries for developing interfaces with React.
 - [firecrawl/open-lovable](https://github.com/firecrawl/open-lovable): Open-source app that recreates any website as a modern React application in seconds, generating a working front-end from the original page.
 - [GoogleChrome/modern-web-guidance](https://github.com/GoogleChrome/modern-web-guidance): Collection of Google Chrome guidelines, best practices, and recommendations to keep coding agents up to date on modern web development standards.
+- [HeyPuter/everything](https://github.com/HeyPuter/everything): Open-source monorepository rebuilding proprietary software across office, collaboration, creative, engineering, productivity, finance, business, and developer tools.
 - [moodle/moodle](https://github.com/moodle/moodle): Open-source learning platform for creating personalized education environments, with tools for courses, users, administration, and secure self-hosted deployment.
 - [payloadcms/payload](https://github.com/payloadcms/payload): Open-source full-stack framework based on Next.js that provides a TypeScript backend and admin panel, usable as a headless CMS or as a foundation for applications.
 - [wasp-lang/open-saas](https://github.com/wasp-lang/open-saas): Free, open-source template for building SaaS applications with Wasp, React, Node.js, and Prisma, including authentication, payments, an admin dashboard, analytics, file uploads, and documentation.
@@ -33,6 +34,7 @@
 
 - [ajeetdsouza/zoxide](https://github.com/ajeetdsouza/zoxide): Smart replacement for the cd command that learns the most used directories and lets you jump to them with a few letters.
 - [dandavison/delta](https://github.com/dandavison/delta): Git pager with syntax highlighting and side-by-side view for diff, blame, and grep.
+- [gethopp/hopp](https://github.com/gethopp/hopp): Open-source remote pair-programming application with screen sharing, multi-cursor editing, remote control, and self-hosting support.
 - [HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything): Project that aims to make software usable by agents through command-line interfaces, creating an agent-native interaction layer.
 - [jesseduffield/lazygit](https://github.com/jesseduffield/lazygit): Terminal UI for Git that simplifies operations such as partial staging, interactive rebase, and conflict resolution.
 - [microsoft/vscode](https://github.com/microsoft/vscode): Microsoft's cross-platform code editor, extensible through plugins and suitable for different languages and development workflows.

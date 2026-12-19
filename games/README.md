@@ -49,6 +49,7 @@
 - [MonoGame/MonoGame.Samples](https://github.com/MonoGame/MonoGame.Samples): Collection of cross-platform game development examples using the MonoGame framework.
 - [nexu-io/opengame](https://github.com/nexu-io/opengame): Open-source AI-assisted game development platform supporting Unity, Unreal Engine, and multiple coding agents. Provides game templates, content generation tools, animations, audio, 3D assets, and interactive ad creation, facilitating game prototyping and publishing.
 - [Oyyou/MonoGame_Tutorials](https://github.com/Oyyou/MonoGame_Tutorials): Set of tutorials and practical examples for developing games with MonoGame.
+- [patch-gg/pixelfx](https://github.com/patch-gg/pixelfx): Collection of 244 reusable pixel-art effects with code samples and a Claude Code skill for creating new effects.
 
 ## Game Modding and Tools
 

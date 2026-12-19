@@ -7,6 +7,7 @@
 
 - [Anjok07/ultimatevocalremovergui](https://github.com/Anjok07/ultimatevocalremovergui): Interface gráfica para remoção e separação de vocais de músicas utilizando redes neurais profundas.
 - [debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio): Alternativa open source e totalmente local a serviços de voz sintética, com clonagem e criação de vozes, dublagem, ditado, transcrição e produção de audiolivros.
+- [IrosTheBeggar/mStream](https://github.com/IrosTheBeggar/mStream): Servidor self-hosted de streaming de música para acessar e reproduzir bibliotecas pessoais de áudio em navegadores e dispositivos.
 - [qiao/openpiano](https://github.com/qiao/openpiano): Player de piano MIDI baseado em WebGL que renderiza um piano vertical fotorrealista, planeja digitação, sintetiza áudio a 48 kHz, exporta vídeo em 4K e oferece controle via MCP.
 - [timoncool/YuE2-Studio](https://github.com/timoncool/YuE2-Studio): Aplicação local de geração de músicas com IA, executada em GPU, com suporte a vocais, partituras editáveis, versões cover e reprodução das composições.
 

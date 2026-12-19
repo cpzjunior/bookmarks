@@ -8,6 +8,7 @@
 - [anomalyco/tear](https://github.com/anomalyco/tear): Deterministic and property-based testing toolkit for finding concurrency, state, and protocol bugs in real applications, with shrinking and exact replay of failures.
 - [e2e-inc/e2e](https://github.com/e2e-inc/e2e): End-to-end test automation framework for web and mobile applications, with features for interface testing and automated workflows.
 - [jo-duchan/tapflow](https://github.com/jo-duchan/tapflow): Self-hosted platform for providing iOS and Android device simulators via streaming, facilitating mobile testing and team QA activities.
+- [microsoft/playwright-cli](https://github.com/microsoft/playwright-cli): CLI for common Playwright actions, with browser automation, code recording, selector inspection, screenshots, and an agent skill.
 - [mjmirza/app-store-compliance](https://github.com/mjmirza/app-store-compliance): Open playbook and pre-submission guard for avoiding App Store and Google Play rejections, with documented rejection patterns and fixes, privacy manifest and Data safety checks, tracked regulatory deadlines, and a skill for coding agents.
 - [pierridotite/mobile-agent-testers](https://github.com/pierridotite/mobile-agent-testers): Exploratory testing framework for mobile applications using Claude Code agents, running on iOS simulators and Android emulators to identify issues in workflows, layouts, translations, and accessibility.
 - [Playwright](https://playwright.dev/): Browser automation framework for end-to-end testing, allowing interaction with web applications and validation of their behavior across different browsers.
@@ -21,6 +22,7 @@
 
 - [Jakeschincariol/replica-skill](https://github.com/Jakeschincariol/replica-skill): Collection of skills for agents that support reverse engineering and application recreation, including feature analysis, implementation, testing, and issue fixing.
 - [sandeco/reversa](https://github.com/sandeco/reversa): Tool for transforming legacy systems into executable specifications, allowing behavior to be documented and structured context to be provided to coding agents.
+- [SimoneAvogadro/android-reverse-engineering-skill](https://github.com/SimoneAvogadro/android-reverse-engineering-skill): Claude Code skill for supporting Android application reverse engineering, decompilation, analysis, and debugging workflows.
 - [storytold/craft-anything](https://github.com/storytold/craft-anything): Open source tool that uses coding agents to analyze existing websites, applications, and games and build new implementations based on them. Automates inspection, reverse engineering, code generation, and comparative validation of implementation behavior.
 
 ## Code Migration and Portability

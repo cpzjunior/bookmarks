@@ -11,6 +11,7 @@
 - [fabro-sh/fabro](https://github.com/fabro-sh/fabro): Plataforma de engenharia de software orientada a agentes, voltada à automação de fluxos de desenvolvimento.
 - [garrytan/gstack](https://github.com/garrytan/gstack): Conjunto de ferramentas e workflows para Claude Code que transforma o agente de programação em uma equipe de especialistas, com papéis como CEO, Designer, Engenheiro de Software, Gerente de Engenharia, Release Manager e QA.
 - [generalaction/emdash](https://github.com/generalaction/emdash): Ambiente de desenvolvimento agentic open source que permite executar múltiplos agentes de programação em paralelo e utilizar diferentes provedores de modelos.
+- [haydenschmitty/floorplan](https://github.com/haydenschmitty/floorplan): Plugin para Claude e Codex que transforma uma base de código em diagrama interativo de arquitetura em linguagem simples para compreensão e onboarding.
 - [Kc1t/alethe-agents](https://github.com/Kc1t/alethe-agents): Workspace desktop local-first para executar Claude Code, Codex, GitHub Copilot e shells lado a lado, com terminais reais, painéis divididos, layouts persistentes e histórico de sessões.
 - [openai/codex](https://github.com/openai/codex): Agente de programação leve que executa no terminal e auxilia na realização de tarefas de desenvolvimento de software.
 - [pingdotgg/t3code](https://github.com/pingdotgg/t3code): Interface open source para controlar agentes de programação como Claude Code, Codex e OpenCode no desktop, na web e no celular, com worktrees, revisão de diffs e acesso remoto.
@@ -40,6 +41,7 @@
 - [microsoft/skills](https://github.com/microsoft/skills): Coleção oficial da Microsoft com skills, agentes especializados, templates AGENTS.md e configurações MCP para ferramentas de desenvolvimento com IA, abrangendo Azure SDK, Microsoft AI Foundry, Python, .NET, TypeScript, Java e Rust.
 - [openai/plugins](https://github.com/openai/plugins): Coleção selecionada de exemplos de plugins para Codex, com manifests, skills, agentes, comandos, hooks, configurações MCP e recursos complementares.
 - [travisvn/awesome-claude-skills](https://github.com/travisvn/awesome-claude-skills): Lista de habilidades, recursos e ferramentas para personalizar fluxos de trabalho com Claude, especialmente Claude Code.
+- [vercel-labs/skills](https://github.com/vercel-labs/skills): CLI aberta para descobrir, instalar e gerenciar skills de agentes compatíveis com diferentes ferramentas de programação.
 - [VoltAgent/awesome-agent-skills](https://github.com/VoltAgent/awesome-agent-skills): Coleção de habilidades para agentes de IA, compatíveis com ferramentas como Claude Code, Codex, Gemini CLI e Cursor.
 - [VoltAgent/awesome-codex-subagents](https://github.com/VoltAgent/awesome-codex-subagents): Coleção de subagentes especializados para OpenAI Codex, organizados por áreas como desenvolvimento, arquitetura, infraestrutura, segurança, dados e inteligência artificial.
 - [VoltAgent/awesome-openclaw-skills](https://github.com/VoltAgent/awesome-openclaw-skills): Catálogo categorizado de habilidades disponíveis no ecossistema OpenClaw.
