@@ -26,6 +26,7 @@
 - [ollama/ollama](https://github.com/ollama/ollama): Ferramenta para executar localmente modelos de linguagem, incluindo famílias como Kimi, DeepSeek, Qwen, Gemma e outros.
 - [open-webui/open-webui](https://github.com/open-webui/open-webui): Interface web para interação com modelos de IA, com suporte a Ollama, APIs compatíveis com OpenAI, RAG e instalação própria.
 - [opensetlabs/openset-llm](https://github.com/opensetlabs/openset-llm): Engine de inferência de LLMs otimizada para execução local em CPUs convencionais, sem necessidade de GPU, com foco em baixo consumo de memória e alto desempenho. Disponibiliza servidor compatível com a API da OpenAI e permite executar modelos de grande porte em máquinas com aproximadamente 8 GB de RAM.
+- [Scorp1o117/plinth](https://github.com/Scorp1o117/plinth): Aplicação desktop e de linha de comando para Windows e Linux que detecta o hardware, seleciona e baixa modelos do Hugging Face, inicia um engine de inferência local e expõe APIs compatíveis com OpenAI e Anthropic.
 - [vllm-project/vllm](https://github.com/vllm-project/vllm): Engine de inferência e serving de LLMs com alto throughput e uso eficiente de memória, com API compatível com a da OpenAI.
 
 ## Machine Learning e Deep Learning

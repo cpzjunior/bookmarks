@@ -31,9 +31,11 @@
 
 ## Specialized Agents and Applications
 
+- [agent0ai/a0lite](https://github.com/agent0ai/a0lite): Minimal terminal AI agent built on the Python standard library, with plugin-based extensions, configurable settings, code execution, and no telemetry.
 - [amosblomqvist/learnharness](https://github.com/amosblomqvist/learnharness): Agent-based execution environment designed to support learning complex subjects.
 - [Anil-matcha/open-skydive](https://github.com/Anil-matcha/open-skydive): Open-source voice-and-screen agent for macOS that understands spoken requests and controls the computer to carry out tasks.
 - [K-Dense-AI/scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills): Scientific skills library for AI agents, with validated resources and integration with databases in the fields of biology, chemistry, medicine, drug discovery, and other disciplines.
+- [tinyhumansai/problems-of-life](https://github.com/tinyhumansai/problems-of-life): Coding-agent toolkit that turns open questions about the body, the world, or unresolved scientific problems into verifiable claims, checks, notebooks, and optionally published solutions.
 - [tradermonty/claude-trading-skills](https://github.com/tradermonty/claude-trading-skills): Collection of skills and workflows for Claude focused on financial market analysis, portfolio monitoring, opportunity identification, technical analysis, position sizing, backtesting, and risk management. Includes journaling and performance evaluation tools to structure and improve investment and trading processes.
 - [trycompai/crm](https://github.com/trycompai/crm): Open-source CRM designed for interaction and operation by artificial intelligence agents.
 

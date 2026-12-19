@@ -23,9 +23,12 @@
 
 ## Audiovisual Content Generation
 
+- [cth9191/cpp-motion-guide](https://github.com/cth9191/cpp-motion-guide): C++ starter for planning camera moves and cuts before AI video generation, with Metal and Direct3D 11 scenes and prompts for producing a previsualized flight.
+- [Leonxlnx/watershed](https://github.com/Leonxlnx/watershed): Procedurally rendered 40-second 4K60 aerial film of landscapes, built in Python, ModernGL, and GLSL without image or video generation models.
 - [michaelheina/threejs-cinematic-skill-for-agents](https://github.com/michaelheina/threejs-cinematic-skill-for-agents): Skill for coding agents that turns a reference image into a real-time cinematic scene with Three.js.
 - [mromidev/claude-animated-shorts](https://github.com/mromidev/claude-animated-shorts): Skill for Claude that automates the creation of short videos with animated stories, combining Three.js and Remotion.
 - [remotion-dev/skills](https://github.com/remotion-dev/skills): Skills for AI agents to create and manipulate videos using the Remotion framework.
+- [Sujar-Henry/pitch-replay](https://github.com/Sujar-Henry/pitch-replay): Interactive football replay renderer for tracking data, with possession and pass counts, trails, heatmaps, team shape, and per-player speed and distance.
 
 ## Meetings and Voice and Video Communication
 

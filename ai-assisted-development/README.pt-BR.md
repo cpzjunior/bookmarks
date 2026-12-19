@@ -15,6 +15,7 @@
 - [openai/codex](https://github.com/openai/codex): Agente de programação leve que executa no terminal e auxilia na realização de tarefas de desenvolvimento de software.
 - [pingdotgg/t3code](https://github.com/pingdotgg/t3code): Interface open source para controlar agentes de programação como Claude Code, Codex e OpenCode no desktop, na web e no celular, com worktrees, revisão de diffs e acesso remoto.
 - [smtg-ai/claude-squad](https://github.com/smtg-ai/claude-squad): Ferramenta para gerenciar múltiplos agentes de programação em terminais, incluindo Claude Code, Codex e OpenCode.
+- [stefanpenner/git-mq](https://github.com/stefanpenner/git-mq): Fila de merge nativa do Git para enviar, verificar e integrar alterações empilhadas de agentes de programação paralelos, com worktrees, interface TUI e modo para cluster de build.
 - [Traycer](https://traycer.ai/): Ferramenta de desenvolvimento assistido por IA que ajuda a planejar, implementar e revisar alterações de código.
 - [Twigpine/openclaude](https://github.com/Twigpine/openclaude): Ferramenta de programação com agentes projetada para executar em diferentes ambientes e utilizar diferentes provedores.
 

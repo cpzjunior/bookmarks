@@ -23,9 +23,12 @@
 
 ## Geração de Conteúdo Audiovisual
 
+- [cth9191/cpp-motion-guide](https://github.com/cth9191/cpp-motion-guide): Projeto inicial em C++ para planejar movimentos de câmera e cortes antes da geração de vídeo por IA, com cenas em Metal e Direct3D 11 e prompts para produzir uma pré-vizualização de voo.
+- [Leonxlnx/watershed](https://github.com/Leonxlnx/watershed): Filme aéreo de paisagens renderizado proceduralmente em 4K60 por 40 segundos, criado em Python, ModernGL e GLSL sem modelos de geração de imagens ou vídeos.
 - [michaelheina/threejs-cinematic-skill-for-agents](https://github.com/michaelheina/threejs-cinematic-skill-for-agents): Skill para agentes de programação que transforma uma imagem de referência em cena cinematográfica em tempo real com Three.js.
 - [mromidev/claude-animated-shorts](https://github.com/mromidev/claude-animated-shorts): Habilidade para Claude que automatiza a criação de vídeos curtos com histórias animadas, combinando Three.js e Remotion.
 - [remotion-dev/skills](https://github.com/remotion-dev/skills): Habilidades para agentes de IA criarem e manipularem vídeos com o framework Remotion.
+- [Sujar-Henry/pitch-replay](https://github.com/Sujar-Henry/pitch-replay): Renderizador interativo de replay de futebol a partir de dados de rastreamento, com posse e passes, trilhas, mapas de calor, formato de equipe e velocidade e distância por jogador.
 
 ## Reuniões e Comunicação por Voz e Vídeo
 

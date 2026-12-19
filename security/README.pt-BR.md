@@ -46,6 +46,7 @@
 
 - [lissy93/awesome-privacy](https://github.com/lissy93/awesome-privacy): Diretório de softwares e serviços voltados à privacidade e segurança digital, incluindo alternativas open source e soluções self-hosted.
 - [onecli/onecli](https://github.com/onecli/onecli): Plataforma de execução isolada de agentes de IA para equipes, com foco em segurança, gerenciamento de segredos e provisionamento de ambientes individuais.
+- [soflomart/proof-of-humanity](https://github.com/soflomart/proof-of-humanity): Iniciativa Web4 para espaços online exclusivos de humanos, combinando prova de identidade humana, proveniência de conteúdo, proteção contra crawlers de IA e arquivamento da web humana anterior a 2022.
 
 ## Segurança de Agentes e Skills
 
