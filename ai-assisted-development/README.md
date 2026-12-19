@@ -11,6 +11,7 @@
 - [fabro-sh/fabro](https://github.com/fabro-sh/fabro): Agent-oriented software engineering platform focused on automating development workflows.
 - [garrytan/gstack](https://github.com/garrytan/gstack): Set of tools and workflows for Claude Code that transforms the coding agent into a team of specialists, with roles such as CEO, Designer, Software Engineer, Engineering Manager, Release Manager, and QA.
 - [generalaction/emdash](https://github.com/generalaction/emdash): Open-source agentic development environment that allows multiple coding agents to run in parallel and use different model providers.
+- [Kc1t/alethe-agents](https://github.com/Kc1t/alethe-agents): Local-first desktop workspace for running Claude Code, Codex, GitHub Copilot, and shells side by side, with real terminals, split panes, persistent layouts, and session history.
 - [openai/codex](https://github.com/openai/codex): Lightweight coding agent that runs in the terminal and assists with software development tasks.
 - [pingdotgg/t3code](https://github.com/pingdotgg/t3code): Open-source interface for controlling coding agents such as Claude Code, Codex, and OpenCode on desktop, web, and mobile, with worktrees, diff review, and remote access.
 - [smtg-ai/claude-squad](https://github.com/smtg-ai/claude-squad): Tool for managing multiple coding agents in terminals, including Claude Code, Codex, and OpenCode.
