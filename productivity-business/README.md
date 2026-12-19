@@ -41,6 +41,7 @@
 - [Flow-Launcher/Flow.Launcher](https://github.com/Flow-Launcher/Flow.Launcher): App launcher and quick file search for Windows, extensible with community plugins.
 - [Leandro-Juan/paladio](https://github.com/Leandro-Juan/paladio): Self-hosted travel planner with an AI assistant that builds personalized itineraries, tracks flight and hotel prices, manages budgets, and keeps bookings private on your own server.
 - [localsend/localsend](https://github.com/localsend/localsend): Open source, cross-platform app for sending files and messages between devices on the local network without internet, an alternative to AirDrop.
+- [lfnovo/open-notebook](https://github.com/lfnovo/open-notebook): Open-source alternative to NotebookLM with flexible AI-assisted research, note-taking, source management, and personalized learning features.
 - [ShareX/ShareX](https://github.com/ShareX/ShareX): Open source Windows app that captures and records the screen, annotates, runs OCR, and uploads the result to dozens of destinations.
 - [spacecowboy/Feeder](https://github.com/spacecowboy/Feeder): Android feed reader for subscribing to and reading RSS, Atom, and JSON Feed sources.
 

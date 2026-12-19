@@ -6,6 +6,7 @@
 ## AI Engineering and Applications with LLMs
 
 - [aishwaryanr/awesome-generative-ai-guide](https://github.com/aishwaryanr/awesome-generative-ai-guide): Guide with generative AI research references, interview materials, notebooks, and other learning resources.
+- [anuj0456/AiLert](https://github.com/anuj0456/AiLert): Open-source platform that aggregates AI news, research papers, GitHub trends, and industry updates from more than 230 sources into accessible newsletters and knowledge feeds.
 - [BlockRunAI/ClawRouter](https://github.com/BlockRunAI/ClawRouter): Language model router designed for autonomous agents, with local model selection and support for USDC payments on the Base and Solana networks.
 - [cheaper-inference/OmniRoute](https://github.com/cheaper-inference/OmniRoute): Open-source AI gateway that unifies providers and models behind a single endpoint, with routing, quota-based fallback, and features to reduce token consumption.
 - [dair-ai/Prompt-Engineering-Guide](https://github.com/dair-ai/Prompt-Engineering-Guide): Guide with techniques, papers, notebooks, and materials on prompt engineering, context engineering, RAG, and AI agents.

@@ -37,6 +37,7 @@
 
 ## Engines e Frameworks de Jogos
 
+- [ahwootech/BRUTAL](https://github.com/ahwootech/BRUTAL): Framework open source em C# para criar jogos e engines, com acesso direto a APIs nativas e Vulkan e bibliotecas de baixo nível.
 - [luanti-org/luanti](https://github.com/luanti-org/luanti): Plataforma open source de criação de jogos em mundo voxel, anteriormente conhecida como Minetest, com suporte a modificações e desenvolvimento de novos jogos.
 - [MonoGame/MonoGame](https://github.com/MonoGame/MonoGame): Framework open source e multiplataforma para criação de jogos, com recursos para desenvolvimento de aplicações 2D e 3D.
 

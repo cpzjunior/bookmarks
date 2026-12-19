@@ -7,9 +7,11 @@
 
 - [artcc/freelingo](https://github.com/artcc/freelingo): Open-source language learning platform with a structured curriculum based on CEFR levels (A1–C2), personalized study plans, an AI tutor with voice conversation, grammar and vocabulary exercises, comprehension activities, and spaced repetition.
 - [Claude Academy](https://academy.claude.com/): Anthropic's official learning platform, featuring courses and materials on Claude, prompt engineering, and AI application development.
+- [GorvGoyl/Clone-Wars](https://github.com/GorvGoyl/Clone-Wars): Catalog of more than 100 open-source clones and alternatives to popular websites, with source code, tutorials, demos, tech stacks, and GitHub stars for learning.
 - [CryptoHack](https://cryptohack.org/): Free platform for learning modern cryptography by solving hands-on challenges, from basic encoding to attacks on RSA and elliptic curves.
 - [CS336: Language Modeling from Scratch](https://cs336.stanford.edu/): Stanford course on building language models from scratch, with recorded lectures on YouTube and public assignments on GitHub.
 - [CyberDefenders](https://cyberdefenders.org/blue-team-labs): Hands-on blue team lab platform, with free challenges in forensics, threat hunting, malware analysis, and SOC work.
+- [HKUDS/DeepTutor](https://github.com/HKUDS/DeepTutor): Open-source lifelong personalized tutoring platform with AI agents, RAG, research, interactive learning, and study tools.
 - [farhanashrafdev/90DaysOfCyberSecurity](https://github.com/farhanashrafdev/90DaysOfCyberSecurity): 90-day information security study plan, with free materials for each topic, from networking and Linux to pentesting and cloud.
 - [freeCodeCamp/freeCodeCamp](https://github.com/freeCodeCamp/freeCodeCamp): Open-source educational platform with free programming, mathematics, and computer science courses and exercises.
 - [Hugging Face Learn](https://huggingface.co/learn): Hugging Face course catalog on LLMs, agents, context engineering, deep reinforcement learning, diffusion, computer vision, audio, and robotics.

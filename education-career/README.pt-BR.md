@@ -7,9 +7,11 @@
 
 - [artcc/freelingo](https://github.com/artcc/freelingo): Plataforma open source para aprendizagem de idiomas com currículo estruturado nos níveis CEFR (A1–C2), planos de estudo personalizados, tutor de IA com conversação por voz, exercícios de gramática, vocabulário, compreensão e repetição espaçada.
 - [Claude Academy](https://academy.claude.com/): Plataforma oficial de aprendizado da Anthropic, com cursos e materiais sobre Claude, engenharia de prompts e desenvolvimento de aplicações com IA.
+- [GorvGoyl/Clone-Wars](https://github.com/GorvGoyl/Clone-Wars): Catálogo de mais de 100 clones e alternativas open source de sites populares, com código-fonte, tutoriais, demonstrações, stacks tecnológicas e estrelas no GitHub para aprendizado.
 - [CryptoHack](https://cryptohack.org/): Plataforma gratuita para aprender criptografia moderna resolvendo desafios práticos, de codificação básica a ataques contra RSA e curvas elípticas.
 - [CS336: Language Modeling from Scratch](https://cs336.stanford.edu/): Curso de Stanford sobre como construir modelos de linguagem do zero, com aulas gravadas no YouTube e tarefas públicas no GitHub.
 - [CyberDefenders](https://cyberdefenders.org/blue-team-labs): Plataforma de laboratórios práticos de blue team, com desafios gratuitos de forense, threat hunting, análise de malware e SOC.
+- [HKUDS/DeepTutor](https://github.com/HKUDS/DeepTutor): Plataforma open source de tutoria personalizada contínua com agentes de IA, RAG, pesquisa, aprendizado interativo e ferramentas de estudo.
 - [farhanashrafdev/90DaysOfCyberSecurity](https://github.com/farhanashrafdev/90DaysOfCyberSecurity): Plano de estudos de 90 dias em segurança da informação, com materiais gratuitos para cada tema, de redes e Linux a pentest e cloud.
 - [freeCodeCamp/freeCodeCamp](https://github.com/freeCodeCamp/freeCodeCamp): Plataforma educacional de código aberto com cursos e exercícios gratuitos de programação, matemática e ciência da computação.
 - [Hugging Face Learn](https://huggingface.co/learn): Catálogo de cursos da Hugging Face sobre LLMs, agentes, context engineering, deep reinforcement learning, difusão, visão computacional, áudio e robótica.

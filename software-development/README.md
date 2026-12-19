@@ -21,6 +21,7 @@
 
 - [aimeos/aimeos-laravel](https://github.com/aimeos/aimeos-laravel): Full-featured Laravel e-commerce package for fast online stores, scalable marketplaces, and complex B2B applications, with modular APIs, administration, payments, and SEO support.
 - [brillout/awesome-react-components](https://github.com/brillout/awesome-react-components): Curated list of components and libraries for developing interfaces with React.
+- [firecrawl/open-lovable](https://github.com/firecrawl/open-lovable): Open-source app that recreates any website as a modern React application in seconds, generating a working front-end from the original page.
 - [GoogleChrome/modern-web-guidance](https://github.com/GoogleChrome/modern-web-guidance): Collection of Google Chrome guidelines, best practices, and recommendations to keep coding agents up to date on modern web development standards.
 - [moodle/moodle](https://github.com/moodle/moodle): Open-source learning platform for creating personalized education environments, with tools for courses, users, administration, and secure self-hosted deployment.
 - [payloadcms/payload](https://github.com/payloadcms/payload): Open-source full-stack framework based on Next.js that provides a TypeScript backend and admin panel, usable as a headless CMS or as a foundation for applications.

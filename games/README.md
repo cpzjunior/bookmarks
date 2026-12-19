@@ -37,6 +37,7 @@
 
 ## Game Engines and Frameworks
 
+- [ahwootech/BRUTAL](https://github.com/ahwootech/BRUTAL): Open-source C# framework for making games and game engines, with direct access to native APIs and Vulkan and low-level libraries.
 - [luanti-org/luanti](https://github.com/luanti-org/luanti): Open-source platform for creating voxel-based games, previously known as Minetest, with support for modifications and the development of new games.
 - [MonoGame/MonoGame](https://github.com/MonoGame/MonoGame): Open-source, cross-platform framework for game development, with features for creating 2D and 3D applications.
 

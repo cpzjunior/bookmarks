@@ -28,11 +28,13 @@
 - [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills): Collection of marketing skills for AI agents, covering conversion optimization, copywriting, SEO, analytics, and growth engineering.
 - [czlonkowski/n8n-skills](https://github.com/czlonkowski/n8n-skills): Set of skills for Claude Code to develop and configure automation workflows on the n8n platform.
 - [davila7/claude-code-templates](https://github.com/davila7/claude-code-templates): Open-source registry and CLI for discovering and configuring Claude Code components, including agents, commands, skills, hooks, MCP servers, and settings.
+- [DenisSergeevitch/agents-best-practices](https://github.com/DenisSergeevitch/agents-best-practices): Provider-neutral agent skill for Codex, Claude Code, and agentic harness design, with workflows and references for building reliable agents.
 - [dotnet/skills](https://github.com/dotnet/skills): Official collection of specialized skills and agents for .NET and C# development, designed for AI-powered programming tools, including guidance on architecture, development, debugging, and integration with the .NET ecosystem.
 - [expo/skills](https://github.com/expo/skills): Collection of skills for AI agents to work with Expo projects and Expo Application Services (EAS).
 - [github/awesome-copilot](https://github.com/github/awesome-copilot): Collaborative collection of instructions, agents, skills, and configurations to expand GitHub Copilot's capabilities.
 - [google/skills](https://github.com/google/skills): Skills for AI agents focused on products, services, and technologies in the Google ecosystem.
 - [heilcheng/awesome-agent-skills](https://github.com/heilcheng/awesome-agent-skills): Directory of tutorials, guides, and skill collections for AI agents.
+- [Jakeschincariol/day-trader-skill](https://github.com/Jakeschincariol/day-trader-skill): Collection of 11 Claude skills for day trading, covering chart scanning, news tracking, entries and exits, risk management, and replaying outcomes.
 - [mattpocock/skills](https://github.com/mattpocock/skills): Collection of skills and practices for development agents, based on software engineering workflows.
 - [microsoft/skills](https://github.com/microsoft/skills): Microsoft's official collection of skills, specialized agents, AGENTS.md templates, and MCP configurations for AI-powered development tools, covering Azure SDK, Microsoft AI Foundry, Python, .NET, TypeScript, Java, and Rust.
 - [openai/plugins](https://github.com/openai/plugins): Curated collection of Codex plugin examples with manifests, skills, agents, commands, hooks, MCP configurations, and supporting resources.

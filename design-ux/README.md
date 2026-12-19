@@ -28,5 +28,6 @@
 ## Image Generation and Visual References
 
 - [Comfy-Org/ComfyUI](https://github.com/Comfy-Org/ComfyUI): Open source node-based interface and backend for building image, video, and audio generation workflows with locally run diffusion models.
+- [invoke-ai/InvokeAI](https://github.com/invoke-ai/InvokeAI): Creative engine for generating and editing images and video with local AI models, with a professional interface and workflows for text-to-image, image-to-image, inpainting, and outpainting.
 - [lllyasviel/Fooocus](https://github.com/lllyasviel/Fooocus): Open source image generation software based on Stable Diffusion XL, focused on simple prompts and local execution with few manual settings.
 - [YouMind-OpenLab/awesome-nano-banana-pro-prompts](https://github.com/YouMind-OpenLab/awesome-nano-banana-pro-prompts): Prompt library with visual examples for generating images using Google's Gemini Nano Banana models.
