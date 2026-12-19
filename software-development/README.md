@@ -19,6 +19,7 @@
 
 ## Web and Front-end Development
 
+- [aimeos/aimeos-laravel](https://github.com/aimeos/aimeos-laravel): Full-featured Laravel e-commerce package for fast online stores, scalable marketplaces, and complex B2B applications, with modular APIs, administration, payments, and SEO support.
 - [brillout/awesome-react-components](https://github.com/brillout/awesome-react-components): Curated list of components and libraries for developing interfaces with React.
 - [GoogleChrome/modern-web-guidance](https://github.com/GoogleChrome/modern-web-guidance): Collection of Google Chrome guidelines, best practices, and recommendations to keep coding agents up to date on modern web development standards.
 - [payloadcms/payload](https://github.com/payloadcms/payload): Open-source full-stack framework based on Next.js that provides a TypeScript backend and admin panel, usable as a headless CMS or as a foundation for applications.
