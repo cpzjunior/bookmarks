@@ -28,18 +28,24 @@
 
 - [andvolodko/mu-online-solo-classic](https://github.com/andvolodko/mu-online-solo-classic): Independent version of the classic MU Online 0.97k game, compiled to WebAssembly and running directly in the browser, with no remote server required.
 - [bobeff/open-source-games](https://github.com/bobeff/open-source-games): List of open-source games that can be explored, studied, and played.
+- [endless-sky/endless-sky](https://github.com/endless-sky/endless-sky): Open-source 2D space exploration, trading, and combat game with a large universe, missions, and modding support.
 - [erkamyaman/rea-games](https://github.com/erkamyaman/rea-games): Game reverse engineering and reconstruction project, using GAME.md specifications and deterministic tests to document and reproduce the logic and behavior of original games. Enables the creation of alternative implementations and ports using technologies such as Web, Rust, and Godot, with behavioral equivalence validation.
 - [freeciv/freeciv](https://github.com/freeciv/freeciv): Open-source empire-building strategy game inspired by the history of civilizations, with client and server versions.
 - [FreeCol/freecol](https://github.com/FreeCol/freecol): Open-source turn-based strategy game inspired by Colonization and Civilization, focused on creating an independent nation.
+- [id-Software/DOOM](https://github.com/id-Software/DOOM): Original open-source release of the DOOM engine source code for studying and porting the classic first-person shooter.
+- [id-Software/Quake](https://github.com/id-Software/Quake): GPL source release of Quake, including the WinQuake, GLQuake, and QuakeWorld implementations.
+- [id-Software/Quake-2](https://github.com/id-Software/Quake-2): GPL source release of Quake 2, with the original game, client, renderer, and platform code.
+- [id-Software/Quake-III-Arena](https://github.com/id-Software/Quake-III-Arena): GPL source release of Quake III Arena, including the engine, game code, tools, and renderer.
+- [id-Software/wolf3d](https://github.com/id-Software/wolf3d): Original open-source release of the Wolfenstein 3D source code.
 - [Interkarma/daggerfall-unity](https://github.com/Interkarma/daggerfall-unity): Open-source recreation of Daggerfall in the Unity engine, preserving and extending the classic RPG.
-- [miki151/keeperrl](https://github.com/miki151/keeperrl): Source code of KeeperRL, a roguelike dungeon-management game that combines base building, exploration, and tactical combat.
+- [Klein187/uo-offline](https://github.com/Klein187/uo-offline): Offline single-player Ultima Online for Linux, Steam Deck, and Windows, with custom player bots that populate Britannia and simulate its inhabitants.
 - [Meridian59/Meridian59](https://github.com/Meridian59/Meridian59): Source code of Meridian 59, one of the first 3D massively multiplayer online RPGs.
+- [miki151/keeperrl](https://github.com/miki151/keeperrl): Source code of KeeperRL, a roguelike dungeon-management game that combines base building, exploration, and tactical combat.
 - [NetHack/NetHack](https://github.com/NetHack/NetHack): Official source repository of NetHack, the long-running open-source roguelike dungeon exploration game.
 - [OpenMW/openmw](https://github.com/OpenMW/openmw): Open-source engine for playing Morrowind, with a modern implementation of the original RPG's game systems.
 - [OpenTTD/OpenTTD](https://github.com/OpenTTD/OpenTTD): Open-source isometric transport simulation game based on Transport Tycoon Deluxe, with modern features and multiplayer.
 - [ryzom/ryzomcore](https://github.com/ryzom/ryzomcore): Open-source MMORPG framework built on the NeL engine, maintained by the Ryzom Core community.
 - [wesnoth/wesnoth](https://github.com/wesnoth/wesnoth): Open-source turn-based fantasy strategy game with campaigns, multiplayer, maps, and a built-in editor.
-- [Klein187/uo-offline](https://github.com/Klein187/uo-offline): Offline single-player Ultima Online for Linux, Steam Deck, and Windows, with custom player bots that populate Britannia and simulate its inhabitants.
 
 ## Tabletop RPGs
 

@@ -35,6 +35,7 @@
 - [swisskyrepo/PayloadsAllTheThings](https://github.com/swisskyrepo/PayloadsAllTheThings): Referência de payloads e técnicas de bypass para testes de segurança de aplicações web, pentest e CTFs.
 - [The-Art-of-Hacking/h4cker](https://github.com/The-Art-of-Hacking/h4cker): Repositório de Omar Santos com milhares de recursos sobre hacking ético, bug bounty, forense digital, resposta a incidentes e segurança de IA.
 - [usestrix/strix](https://github.com/usestrix/strix): Ferramenta open source de testes de intrusão com agentes de IA para encontrar e corrigir vulnerabilidades em aplicações.
+- [wireshark/wireshark](https://github.com/wireshark/wireshark): Analisador de protocolos de rede para capturar e inspecionar pacotes, diagnosticar tráfego e investigar incidentes de segurança.
 
 ## Análise de Malware e Engenharia Reversa
 

@@ -28,18 +28,24 @@
 
 - [andvolodko/mu-online-solo-classic](https://github.com/andvolodko/mu-online-solo-classic): Versão independente do jogo clássico MU Online 0.97k, compilada para WebAssembly e executada diretamente no navegador, sem necessidade de servidor remoto.
 - [bobeff/open-source-games](https://github.com/bobeff/open-source-games): Lista de jogos de código aberto que podem ser explorados, estudados e executados.
+- [endless-sky/endless-sky](https://github.com/endless-sky/endless-sky): Jogo open source 2D de exploração espacial, comércio e combate, com universo amplo, missões e suporte a mods.
 - [erkamyaman/rea-games](https://github.com/erkamyaman/rea-games): Projeto de engenharia reversa e reconstrução de jogos, utilizando especificações GAME.md e testes determinísticos para documentar e reproduzir a lógica e o comportamento dos jogos originais. Permite criar implementações alternativas e ports utilizando tecnologias como Web, Rust e Godot, com validação de equivalência comportamental.
 - [freeciv/freeciv](https://github.com/freeciv/freeciv): Jogo de estratégia open source de construção de impérios, inspirado na história das civilizações, com versões de cliente e servidor.
 - [FreeCol/freecol](https://github.com/FreeCol/freecol): Jogo de estratégia por turnos open source inspirado em Colonization e Civilization, com foco na criação de uma nação independente.
+- [id-Software/DOOM](https://github.com/id-Software/DOOM): Lançamento original open source do código-fonte do engine DOOM para estudar e portar o clássico FPS.
+- [id-Software/Quake](https://github.com/id-Software/Quake): Lançamento GPL do código-fonte de Quake, incluindo implementações WinQuake, GLQuake e QuakeWorld.
+- [id-Software/Quake-2](https://github.com/id-Software/Quake-2): Lançamento GPL do código-fonte de Quake 2, com jogo original, cliente, renderer e código de plataformas.
+- [id-Software/Quake-III-Arena](https://github.com/id-Software/Quake-III-Arena): Lançamento GPL do código-fonte de Quake III Arena, incluindo engine, código do jogo, ferramentas e renderer.
+- [id-Software/wolf3d](https://github.com/id-Software/wolf3d): Lançamento original open source do código-fonte de Wolfenstein 3D.
 - [Interkarma/daggerfall-unity](https://github.com/Interkarma/daggerfall-unity): Recreação open source de Daggerfall na engine Unity, preservando e expandindo o RPG clássico.
-- [miki151/keeperrl](https://github.com/miki151/keeperrl): Código-fonte de KeeperRL, jogo roguelike de gerenciamento de masmorras que combina construção de base, exploração e combate tático.
+- [Klein187/uo-offline](https://github.com/Klein187/uo-offline): Ultima Online offline para um jogador no Linux, Steam Deck e Windows, com bots personalizados que povoam Britannia e simulam seus habitantes.
 - [Meridian59/Meridian59](https://github.com/Meridian59/Meridian59): Código-fonte de Meridian 59, um dos primeiros RPGs multiplayer online 3D.
+- [miki151/keeperrl](https://github.com/miki151/keeperrl): Código-fonte de KeeperRL, jogo roguelike de gerenciamento de masmorras que combina construção de base, exploração e combate tático.
 - [NetHack/NetHack](https://github.com/NetHack/NetHack): Repositório oficial de NetHack, jogo roguelike open source de exploração de masmorras com longa história.
 - [OpenMW/openmw](https://github.com/OpenMW/openmw): Engine open source para jogar Morrowind, com implementação moderna dos sistemas de jogo do RPG original.
 - [OpenTTD/OpenTTD](https://github.com/OpenTTD/OpenTTD): Jogo isométrico open source de simulação de transporte baseado em Transport Tycoon Deluxe, com recursos modernos e multiplayer.
 - [ryzom/ryzomcore](https://github.com/ryzom/ryzomcore): Framework MMORPG open source construído sobre a engine NeL, mantido pela comunidade Ryzom Core.
 - [wesnoth/wesnoth](https://github.com/wesnoth/wesnoth): Jogo de estratégia fantástica por turnos open source, com campanhas, multiplayer, mapas e editor integrado.
-- [Klein187/uo-offline](https://github.com/Klein187/uo-offline): Ultima Online offline para um jogador no Linux, Steam Deck e Windows, com bots personalizados que povoam Britannia e simulam seus habitantes.
 
 ## RPG de Mesa
 

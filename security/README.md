@@ -35,6 +35,7 @@
 - [swisskyrepo/PayloadsAllTheThings](https://github.com/swisskyrepo/PayloadsAllTheThings): Reference of payloads and bypass techniques for web application security testing, pentesting, and CTFs.
 - [The-Art-of-Hacking/h4cker](https://github.com/The-Art-of-Hacking/h4cker): Omar Santos repository with thousands of resources on ethical hacking, bug bounty, digital forensics, incident response, and AI security.
 - [usestrix/strix](https://github.com/usestrix/strix): Open-source AI agent-based penetration testing tool for finding and fixing vulnerabilities in applications.
+- [wireshark/wireshark](https://github.com/wireshark/wireshark): Network protocol analyzer for capturing and inspecting packets, troubleshooting traffic, and investigating security incidents.
 
 ## Malware Analysis and Reverse Engineering
 

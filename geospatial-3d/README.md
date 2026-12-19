@@ -24,6 +24,10 @@
 
 - [bilawalsidhu/gods-eye-view](https://github.com/bilawalsidhu/gods-eye-view): Geospatial simulator based on a three-dimensional globe that brings together public data from satellites, flights, and other geographic intelligence sources.
 
+## Astronomy and Planetarium
+
+- [Stellarium/stellarium](https://github.com/Stellarium/stellarium): Free open-source planetarium that renders realistic skies in real time with OpenGL, for observing stars, planets, and celestial events.
+
 ## Tracking and Geolocation
 
 - [hurrell87/Clan-Radar](https://github.com/hurrell87/Clan-Radar): Private family locator for Home Assistant, with a live map, trips, alerts, crash detection, and end-to-end encrypted locations.

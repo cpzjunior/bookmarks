@@ -17,6 +17,7 @@
 ## Visual Identity and Graphic Design
 
 - [kaankiziltug/logo-design-skill](https://github.com/kaankiziltug/logo-design-skill): Comprehensive skill for creating logos with AI agents, including visual identity principles, the design process, SVG production, testing tools, and a reference library.
+- [LibreSprite/LibreSprite](https://github.com/LibreSprite/LibreSprite): Animated sprite editor and pixel-art tool, based on the last GPLv2 release of Aseprite.
 - [shaongitbd/doory](https://github.com/shaongitbd/doory): Open-source Canva alternative for collaborative graphic design, with a self-hosted editor, MCP server, and real-time editing.
 
 ## Diagrams and Visual Architecture
