@@ -25,6 +25,7 @@
 - [anthropics/skills](https://github.com/anthropics/skills): Coleção pública de habilidades para agentes de IA, com instruções e fluxos reutilizáveis para ampliar suas capacidades.
 - [anysearch-ai/anysearch-skill](https://github.com/anysearch-ai/anysearch-skill): Habilidade de busca em tempo real para agentes, com pesquisa na web, consultas especializadas, execução paralela e extração de conteúdo.
 - [benjaminasterA/antigravity-awesome-skills](https://github.com/benjaminasterA/antigravity-awesome-skills): Coleção de habilidades para ampliar os recursos de agentes e assistentes de desenvolvimento.
+- [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills): Coleção de skills de marketing para agentes de IA, cobrindo otimização de conversão, copywriting, SEO, analytics e growth engineering.
 - [czlonkowski/n8n-skills](https://github.com/czlonkowski/n8n-skills): Conjunto de habilidades para Claude Code desenvolver e configurar workflows de automação na plataforma n8n.
 - [davila7/claude-code-templates](https://github.com/davila7/claude-code-templates): Registro open source e CLI para descobrir e configurar componentes do Claude Code, incluindo agentes, comandos, skills, hooks, servidores MCP e configurações.
 - [dotnet/skills](https://github.com/dotnet/skills): Coleção oficial de skills e agentes especializados para desenvolvimento com .NET e C#, voltados a ferramentas de programação com IA, incluindo orientações de arquitetura, desenvolvimento, depuração e integração com o ecossistema .NET.

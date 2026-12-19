@@ -13,6 +13,7 @@
 
 - [louislam/uptime-kuma](https://github.com/louislam/uptime-kuma): Self-hosted tool for monitoring the availability of websites and services, with a web interface and notifications.
 - [openobserve/openobserve](https://github.com/openobserve/openobserve): Open-source observability platform for centralizing logs, metrics, traces, application monitoring, RUM, session replay, and LLM observability. It offers simplified deployment and a self-hosting option.
+- [PostHog/posthog](https://github.com/PostHog/posthog): Open-source product observability and analytics platform with session replay, feature flags, experiments, error tracking, logs, surveys, and AI-assisted diagnostics.
 
 ## Incident Management and Postmortems
 

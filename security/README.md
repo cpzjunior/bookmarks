@@ -8,10 +8,11 @@
 - [aquasecurity/trivy](https://github.com/aquasecurity/trivy): Security scanner that finds vulnerabilities, misconfigurations, and secrets and generates SBOMs for containers, Kubernetes, repositories, and cloud.
 - [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill): Skill for coding agents to perform multi-phase security audits, producing structured and verifiable results.
 - [crowdsecurity/crowdsec](https://github.com/crowdsecurity/crowdsec): Open source IDS/IPS and WAF that detects malicious behavior in logs and blocks IPs using a crowdsourced reputation list.
-- [daijro/camoufox](https://github.com/daijro/camoufox): Firefox-based browser with advanced fingerprinting control and protection features. Designed for automation, web scraping, and AI agents, it aims to reduce automated browser identification and increase resistance to anti-bot mechanisms.
+- [daijro/camoucat](https://github.com/daijro/camoucat): Firefox-based anti-detect browser with fingerprint control and protection features for automation, web scraping, and AI agents.
 - [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter): Collection of skills and commands for turning Claude Code into an assistant specialized in bug bounty, pentesting, and red teaming, covering reconnaissance, vulnerability identification, exploitation, validation, and security reporting.
 - [gitleaks/gitleaks](https://github.com/gitleaks/gitleaks): Tool for detecting secrets, such as API keys and passwords, in Git repositories, files, and CI pipelines.
 - [google/osv-scanner](https://github.com/google/osv-scanner): Google scanner that checks project dependencies against the OSV.dev open source vulnerability database.
+- [gosom/google-maps-scraper](https://github.com/gosom/google-maps-scraper): Open-source Google Maps scraper for exporting business listings, phone numbers, websites, ratings, and reviews through a CLI, web UI, REST API, or MCP server.
 - [interplains/Zero-Breach-Toolkit](https://github.com/interplains/Zero-Breach-Toolkit): Open-source tool for checking for signs of mercenary spyware, such as Pegasus, Predator, and Graphite, on computers, Android devices, and iPhone backups.
 - [juice-shop/juice-shop](https://github.com/juice-shop/juice-shop): OWASP's intentionally vulnerable web application for security testing practice, covering the OWASP Top 10 flaws through challenges.
 - [OWASP/CheatSheetSeries](https://github.com/OWASP/CheatSheetSeries): OWASP collection of short guides with best practices for implementing security in topics such as authentication, sessions, cryptography, and APIs.
@@ -25,8 +26,8 @@
 - [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon): Autonomous hacking agent for red team operations, based on LLMs, LangChain, and LangGraph.
 - [carpedm20/awesome-hacking](https://github.com/carpedm20/awesome-hacking): Tutorials, tools, and reference materials on hacking and information security.
 - [CyberStrikeus/CyberStrike](https://github.com/CyberStrikeus/CyberStrike): Open-source AI-powered offensive security platform for automating penetration tests and red team activities.
-- [GTFOBins](https://gtfobins.github.io/): Catalog of Unix binaries that can be used to escalate privileges or bypass restrictions on misconfigured systems.
-- [LOLBAS](https://lolbas-project.github.io/): Catalog of native Windows binaries, scripts, and libraries that can be abused in attacks (living off the land).
+- [GTFOBins/GTFOBins.github.io](https://github.com/GTFOBins/GTFOBins.github.io): Catalog of Unix binaries that can be used to escalate privileges or bypass restrictions on misconfigured systems.
+- [LOLBAS-Project/LOLBAS](https://github.com/LOLBAS-Project/LOLBAS): Catalog of native Windows binaries, scripts, and libraries that can be abused in attacks (living off the land).
 - [mitmproxy/mitmproxy](https://github.com/mitmproxy/mitmproxy): Interactive TLS-capable HTTP proxy for intercepting, inspecting, and modifying traffic, aimed at pentesters and developers.
 - [projectdiscovery/nuclei](https://github.com/projectdiscovery/nuclei): Fast, customizable vulnerability scanner based on community-maintained YAML templates.
 - [sherlock-project/sherlock](https://github.com/sherlock-project/sherlock): Open-source OSINT tool that searches usernames across hundreds of social networks and online platforms, identifying potential profiles associated with the same identifier. Supports searches for multiple users and exports results in different formats.

@@ -26,5 +26,5 @@
 
 ## Rastreamento e Geolocalização
 
-- [hurrell87/family-locator](https://github.com/hurrell87/family-locator): Localizador familiar open source para Home Assistant, com mapa ao vivo, histórico de trajetos, alertas e dados criptografados de ponta a ponta.
+- [hurrell87/Clan-Radar](https://github.com/hurrell87/Clan-Radar): Localizador familiar privado para Home Assistant, com mapa ao vivo, histórico de trajetos, alertas, detecção de colisões e locais criptografados de ponta a ponta.
 - [traccar/traccar](https://github.com/traccar/traccar): Plataforma open source de rastreamento GPS, compatível com mais de 200 protocolos de dispositivos e disponível para hospedagem própria ou uso gerenciado.

@@ -5,6 +5,7 @@
 
 ## Interface Design and Design Systems
 
+- [ibelick/ui-skills](https://github.com/ibelick/ui-skills): Collection of UI skills for design engineers, with a CLI and MCP registry for discovering and installing interface design practices.
 - [lnkiai/m3e-canvas](https://github.com/lnkiai/m3e-canvas): Web tool for designing screens following Material 3 Expressive and transforming designs into prompts for AI-assisted development tools.
 - [meta/astryx](https://github.com/meta/astryx): Meta's open-source design system with accessible and customizable React components, offering support for themes, dark mode, and integration with AI-assisted development tools.
 - [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill): AI skill that provides design references and guidelines for creating professional interfaces across different platforms.

@@ -26,6 +26,7 @@
 
 ## Self-Hosting and Infrastructure Services
 
+- [ancsemi/Haven](https://github.com/ancsemi/Haven): Self-hosted private chat server with no cloud or telemetry, offering encrypted text, file, voice, and screen-sharing communication as a Discord alternative.
 - [awesome-selfhosted/awesome-selfhosted](https://github.com/awesome-selfhosted/awesome-selfhosted): Directory of open-source network services and web applications that can be hosted on your own infrastructure.
 - [coollabsio/coolify](https://github.com/coollabsio/coolify): Open source, self-hosted PaaS, an alternative to Vercel, Heroku, and Netlify, for deploying applications, databases, and services on your own server.
 - [replit/datacat](https://github.com/replit/datacat): Open-source, self-hosted observability platform that centralizes metrics, logs, distributed traces, dashboards, and alerts, with support for OpenTelemetry, Datadog compatibility, and storage in PostgreSQL or ClickHouse.
