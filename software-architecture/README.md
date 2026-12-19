@@ -9,6 +9,7 @@
 - [mehdihadeli/awesome-software-architecture](https://github.com/mehdihadeli/awesome-software-architecture): Articles, videos, and other materials for studying software architecture, patterns, principles, DDD, microservices, and event-driven architectures.
 - [mhadidg/software-architecture-books](https://github.com/mhadidg/software-architecture-books): List of books about software architecture, engineering, and system design.
 - [simonaronsson/awesome-software-architecture](https://github.com/simonaronsson/awesome-software-architecture): Curated resources for deepening knowledge of software architecture.
+- [unlight/solution-architecture](https://github.com/unlight/solution-architecture): Curated collection of solution architecture links, articles, books, and video lessons covering architecture, microservices, and design decisions.
 
 ## Design Patterns and Microservices
 

@@ -30,6 +30,7 @@
 - [bobeff/open-source-games](https://github.com/bobeff/open-source-games): Lista de jogos de código aberto que podem ser explorados, estudados e executados.
 - [erkamyaman/rea-games](https://github.com/erkamyaman/rea-games): Projeto de engenharia reversa e reconstrução de jogos, utilizando especificações GAME.md e testes determinísticos para documentar e reproduzir a lógica e o comportamento dos jogos originais. Permite criar implementações alternativas e ports utilizando tecnologias como Web, Rust e Godot, com validação de equivalência comportamental.
 - [freeciv/freeciv](https://github.com/freeciv/freeciv): Jogo de estratégia open source de construção de impérios, inspirado na história das civilizações, com versões de cliente e servidor.
+- [Klein187/uo-offline](https://github.com/Klein187/uo-offline): Ultima Online offline para um jogador no Linux, Steam Deck e Windows, com bots personalizados que povoam Britannia e simulam seus habitantes.
 
 ## RPG de Mesa
 

@@ -9,6 +9,7 @@
 - [mehdihadeli/awesome-software-architecture](https://github.com/mehdihadeli/awesome-software-architecture): Artigos, vídeos e outros materiais para estudar arquitetura de software, padrões, princípios, DDD, microsserviços e arquiteturas orientadas a eventos.
 - [mhadidg/software-architecture-books](https://github.com/mhadidg/software-architecture-books): Lista de livros sobre arquitetura de software, engenharia e design de sistemas.
 - [simonaronsson/awesome-software-architecture](https://github.com/simonaronsson/awesome-software-architecture): Recursos selecionados para aprofundar conhecimentos em arquitetura de software.
+- [unlight/solution-architecture](https://github.com/unlight/solution-architecture): Coleção curada de links, artigos, livros e aulas em vídeo sobre arquitetura de soluções, microsserviços e decisões de design.
 
 ## Design Patterns e Microsserviços
 

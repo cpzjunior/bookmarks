@@ -27,4 +27,5 @@
 - [dream-num/univer](https://github.com/dream-num/univer): SDK for embedding spreadsheet and document editing in your own applications, with an open-source core, APIs, and integration with AI agents.
 - [genspark-ai/genoffice](https://github.com/genspark-ai/genoffice): Open-source office suite with document, spreadsheet, presentation, PDF, Markdown, and HTML editors, as well as a CLI and skills for agents to edit files locally.
 - [NYLLON-SOFTWARE/SignuDoc](https://github.com/NYLLON-SOFTWARE/SignuDoc): Open-source, self-hosted platform for electronic signing of PDF documents, with signer management, approval workflows, templates, audit trails, completion certificates, and API integration.
+- [presenton/presenton](https://github.com/presenton/presenton): Open-source AI presentation generator and API for creating and exporting slide decks from prompts, with local or hosted deployment.
 - [storytold/wordcraft](https://github.com/storytold/wordcraft): Open-source, clean-room word processor written in pure Rust, designed for creating and editing documents with a lightweight native implementation.

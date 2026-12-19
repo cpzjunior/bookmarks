@@ -15,6 +15,7 @@
 - [kyrolabs/awesome-langchain](https://github.com/kyrolabs/awesome-langchain): List of tools and projects that use the LangChain framework.
 - [langfuse/langfuse](https://github.com/langfuse/langfuse): Open-source AI engineering platform for gateways, agent observability, evaluations, and prompt management, with support for OpenTelemetry and self-hosting.
 - [Mintplex-Labs/anything-llm](https://github.com/Mintplex-Labs/anything-llm): Local-first AI workspace for running agents, RAG, multimodal models, and custom workflows while keeping data and models under user control.
+- [nitoba/questions](https://github.com/nitoba/questions): TypeScript library for typed semantic decisions using Zod schemas, explicit policies, confidence gates, replay, and AI model integrations.
 - [open-free-llm-api/awesome-freellm-apis](https://github.com/open-free-llm-api/awesome-freellm-apis): Catalog of free language model APIs, bringing together providers such as Google Gemini, NVIDIA NIM, Groq, and OpenRouter, as well as configuration guidance for development tools.
 - [p-e-w/heretic](https://github.com/p-e-w/heretic): Tool for modifying language model behavior without additional training, using mathematical techniques to adjust LLM characteristics, such as response refusals and excessive agreeableness.
 - [petergyang/no-ai-slop](https://github.com/petergyang/no-ai-slop): Tool for identifying and removing recurring text patterns associated with generic AI-generated content.

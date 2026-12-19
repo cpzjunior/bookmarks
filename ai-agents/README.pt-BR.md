@@ -47,7 +47,9 @@
 - [ComposioHQ/composio](https://github.com/ComposioHQ/composio): Infraestrutura para agentes de IA com integração a mais de mil ferramentas, gerenciamento de contexto, autenticação e ambiente isolado de execução.
 - [different-ai/openwork](https://github.com/different-ai/openwork): Alternativa de código aberto ao Claude Cowork, baseada no OpenCode, para delegar tarefas a agentes de IA.
 - [experientiallabs/experiential](https://github.com/experientiallabs/experiential): Gateway de modelos de IA que permite utilizar provedores próprios ou modelos hospedados, com suporte a implantação local, marketplace e otimização de custos.
+- [hindsightai/hindsight](https://github.com/hindsightai/hindsight): Sistema de memória para agentes que aprende com interações, guarda contexto e recupera informações entre sessões e tarefas.
 - [mem0ai/mem0](https://github.com/mem0ai/mem0): Camada de memória persistente para agentes e aplicações de IA, que guarda preferências e contexto entre sessões.
 - [rudderlabs/devbox](https://github.com/rudderlabs/devbox): Ambiente isolado em nuvem para execução autônoma de tarefas de engenharia, com um sandbox independente para cada atividade.
 - [sybil-solutions/canvi](https://github.com/sybil-solutions/canvi): Canvas self-hosted para redes Tailscale em que agentes publicam páginas, documentos, planilhas, slides e quadros, com edição manual e comentários que retornam à sessão do agente.
+- [vercel-labs/agent-browser](https://github.com/vercel-labs/agent-browser): CLI de automação de navegador para agentes de IA, com navegação, interação, gerenciamento de sessões, screenshots e saída estruturada.
 - [pibotspace/PiBot](https://github.com/pibotspace/PiBot): Aplicação desktop local-first que executa uma equipe de agentes de IA no próprio computador (macOS, Windows e Linux), com aprovação antes de ações arriscadas, controle pelo celular, uso de computador e navegador, suporte a MCP e integração com Claude Code e Codex.

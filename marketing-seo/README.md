@@ -12,6 +12,7 @@
 
 ## Marketing Automation
 
+- [marclou/mailcheap](https://github.com/marclou/mailcheap): Open-source self-hosted newsletter platform with pay-for-sent-email pricing, Amazon SES integration, campaign management, and MCP support.
 - [mautic/mautic](https://github.com/mautic/mautic): Open-source marketing automation platform that allows users to create multichannel campaigns, manage contacts, segment audiences, automate customer engagement journeys, and track results.
 
 ## Sales Prospecting and Sales Automation

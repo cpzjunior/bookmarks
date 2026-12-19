@@ -39,6 +39,7 @@
 
 - [ashishps1/awesome-leetcode-resources](https://github.com/ashishps1/awesome-leetcode-resources): Materiais para estudar algoritmos e estruturas de dados e se preparar para desafios e entrevistas de programação.
 - [chiphuyen/dmls-book](https://github.com/chiphuyen/dmls-book): Resumos, referências e materiais complementares do livro Designing Machine Learning Systems, sobre projeto e operação de sistemas de machine learning.
+- [donnemartin/system-design-primer](https://github.com/donnemartin/system-design-primer): Guia de estudos para system design em larga escala e entrevistas de system design, com diagramas, exemplos, flashcards Anki e exercícios de implementação.
 - [jwasham/coding-interview-university](https://github.com/jwasham/coding-interview-university): Plano estruturado de estudos de ciência da computação, algoritmos e estruturas de dados para preparação de entrevistas técnicas.
 - [lnishan/awesome-competitive-programming](https://github.com/lnishan/awesome-competitive-programming): Referências para programação competitiva, algoritmos, estruturas de dados, competições e exercícios.
 - [nishant-Tiwari24/cracked](https://github.com/nishant-Tiwari24/cracked): Ferramenta de preparação para processos seletivos de tecnologia, com entrevistas simuladas por empresa, desafios de programação (Online Assessments) com testes ocultos e análise crítica de currículos, diretamente pelo terminal.
@@ -73,6 +74,7 @@
 ## Portfólios e Presença Profissional
 
 - [abhisheknaiidu/awesome-github-profile-readme](https://github.com/abhisheknaiidu/awesome-github-profile-readme): Exemplos e recursos para criar um README de perfil do GitHub mais informativo e personalizado.
+- [emmabostian/developer-portfolios](https://github.com/emmabostian/developer-portfolios): Lista curada de exemplos de portfólios de desenvolvedores para inspiração e referência ao criar um site profissional pessoal.
 - [Evavic44/portfolio-ideas](https://github.com/Evavic44/portfolio-ideas): Coleção de referências de sites de portfólio para desenvolvedores e designers, útil para explorar layouts, apresentações pessoais e ideias de projetos.
 - [tandpfun/skill-icons](https://github.com/tandpfun/skill-icons): Biblioteca de ícones de tecnologias e ferramentas de desenvolvimento que permite apresentar visualmente as linguagens de programação, frameworks, plataformas e ferramentas utilizadas em perfis, README do GitHub e currículos.
 

@@ -39,6 +39,7 @@
 
 - [ashishps1/awesome-leetcode-resources](https://github.com/ashishps1/awesome-leetcode-resources): Materials for studying algorithms and data structures and preparing for programming challenges and interviews.
 - [chiphuyen/dmls-book](https://github.com/chiphuyen/dmls-book): Summaries, references, and supplementary materials for the book Designing Machine Learning Systems, about the design and operation of machine learning systems.
+- [donnemartin/system-design-primer](https://github.com/donnemartin/system-design-primer): Study guide for large-scale system design and system design interviews, with diagrams, examples, Anki flashcards, and implementation exercises.
 - [jwasham/coding-interview-university](https://github.com/jwasham/coding-interview-university): Structured study plan covering computer science, algorithms, and data structures to prepare for technical interviews.
 - [lnishan/awesome-competitive-programming](https://github.com/lnishan/awesome-competitive-programming): References for competitive programming, algorithms, data structures, competitions, and exercises.
 - [nishant-Tiwari24/cracked](https://github.com/nishant-Tiwari24/cracked): Preparation tool for technology hiring processes, with company-specific mock interviews, coding challenges (Online Assessments) with hidden tests, and critical resume analysis, directly through the terminal.
@@ -73,6 +74,7 @@
 ## Portfolios and Professional Presence
 
 - [abhisheknaiidu/awesome-github-profile-readme](https://github.com/abhisheknaiidu/awesome-github-profile-readme): Examples and resources for creating a more informative and personalized GitHub profile README.
+- [emmabostian/developer-portfolios](https://github.com/emmabostian/developer-portfolios): Curated list of developer portfolio examples for inspiration and reference when designing a personal professional site.
 - [Evavic44/portfolio-ideas](https://github.com/Evavic44/portfolio-ideas): Collection of portfolio website references for developers and designers, useful for exploring layouts, personal presentations, and project ideas.
 - [tandpfun/skill-icons](https://github.com/tandpfun/skill-icons): Library of technology and development tool icons that allows programming languages, frameworks, platforms, and tools to be presented visually in profiles, GitHub READMEs, and resumes.
 

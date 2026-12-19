@@ -30,6 +30,7 @@
 - [bobeff/open-source-games](https://github.com/bobeff/open-source-games): List of open-source games that can be explored, studied, and played.
 - [erkamyaman/rea-games](https://github.com/erkamyaman/rea-games): Game reverse engineering and reconstruction project, using GAME.md specifications and deterministic tests to document and reproduce the logic and behavior of original games. Enables the creation of alternative implementations and ports using technologies such as Web, Rust, and Godot, with behavioral equivalence validation.
 - [freeciv/freeciv](https://github.com/freeciv/freeciv): Open-source empire-building strategy game inspired by the history of civilizations, with client and server versions.
+- [Klein187/uo-offline](https://github.com/Klein187/uo-offline): Offline single-player Ultima Online for Linux, Steam Deck, and Windows, with custom player bots that populate Britannia and simulate its inhabitants.
 
 ## Tabletop RPGs
 

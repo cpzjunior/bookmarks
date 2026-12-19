@@ -36,6 +36,7 @@
 
 - [alextselegidis/easyappointments](https://github.com/alextselegidis/easyappointments): Aplicação self-hosted de agendamento de compromissos, com sincronização com o Google Calendar e API REST.
 - [calcom/cal.diy](https://github.com/calcom/cal.diy): Plataforma open source de agendamento de compromissos, baseada no Cal.com, permitindo gerenciar disponibilidade, reservas e calendários com implantação própria.
+- [coworkinc/mailflare](https://github.com/coworkinc/mailflare): Plataforma open source de e-mail e workspace para profissionais e equipes, com implantação baseada em Cloudflare e recursos de colaboração.
 - [DuarteSantos8/openGym](https://github.com/DuarteSantos8/openGym): Aplicativo de código aberto para planejamento de treinos, acompanhamento de exercícios e registro de atividades físicas, com suporte a iOS, Apple Watch e Android. Também pode ser hospedado em infraestrutura própria.
 - [ericerkz/kept](https://github.com/ericerkz/kept): Aplicativo de anotações inspirado no Google Keep, com suporte a iOS, Android, funcionamento offline e sincronização opcional. Pode ser executado em servidor próprio.
 - [Flow-Launcher/Flow.Launcher](https://github.com/Flow-Launcher/Flow.Launcher): Lançador de aplicativos e busca rápida de arquivos para Windows, extensível com plugins da comunidade.

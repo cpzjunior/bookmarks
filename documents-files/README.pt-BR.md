@@ -27,4 +27,5 @@
 - [dream-num/univer](https://github.com/dream-num/univer): SDK para incorporar edição de planilhas e documentos em aplicações próprias, com núcleo open source, APIs e integração com agentes de IA.
 - [genspark-ai/genoffice](https://github.com/genspark-ai/genoffice): Suíte de escritório open source com editores de documentos, planilhas, apresentações, PDF, Markdown e HTML, além de CLI e skills para agentes editarem arquivos localmente.
 - [NYLLON-SOFTWARE/SignuDoc](https://github.com/NYLLON-SOFTWARE/SignuDoc): Plataforma open source e self-hosted de assinatura eletrônica de documentos PDF, com gerenciamento de signatários, fluxos de aprovação, templates, trilha de auditoria, certificados de conclusão e integração por API.
+- [presenton/presenton](https://github.com/presenton/presenton): Gerador de apresentações com IA open source e API para criar e exportar slides a partir de prompts, com implantação local ou hospedada.
 - [storytold/wordcraft](https://github.com/storytold/wordcraft): Processador de texto open source e clean-room escrito em Rust puro, projetado para criar e editar documentos com uma implementação nativa leve.
