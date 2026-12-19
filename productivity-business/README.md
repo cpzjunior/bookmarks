@@ -34,6 +34,7 @@
 
 ## Productivity and Personal Organization
 
+- [agalwood/Motrix](https://github.com/agalwood/Motrix): Full-featured download manager with support for HTTP, FTP, BitTorrent, and magnet links.
 - [alextselegidis/easyappointments](https://github.com/alextselegidis/easyappointments): Self-hosted appointment scheduling application, with Google Calendar synchronization and a REST API.
 - [calcom/cal.diy](https://github.com/calcom/cal.diy): Open-source appointment scheduling platform based on Cal.com, allowing users to manage availability, bookings, and calendars through self-hosted deployment.
 - [coworkinc/mailflare](https://github.com/coworkinc/mailflare): Open-source email and workspace platform for professionals and teams, with Cloudflare-based deployment and collaboration features.

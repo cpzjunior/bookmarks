@@ -29,3 +29,4 @@
 - [NYLLON-SOFTWARE/SignuDoc](https://github.com/NYLLON-SOFTWARE/SignuDoc): Plataforma open source e self-hosted de assinatura eletrônica de documentos PDF, com gerenciamento de signatários, fluxos de aprovação, templates, trilha de auditoria, certificados de conclusão e integração por API.
 - [presenton/presenton](https://github.com/presenton/presenton): Gerador de apresentações com IA open source e API para criar e exportar slides a partir de prompts, com implantação local ou hospedada.
 - [storytold/wordcraft](https://github.com/storytold/wordcraft): Processador de texto open source e clean-room escrito em Rust puro, projetado para criar e editar documentos com uma implementação nativa leve.
+- [Zettlr/Zettlr](https://github.com/Zettlr/Zettlr): Editor Markdown open source e bancada de publicação para escrever, gerenciar referências e citações e exportar documentos para formatos como PDF, DOCX e HTML.

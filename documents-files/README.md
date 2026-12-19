@@ -29,3 +29,4 @@
 - [NYLLON-SOFTWARE/SignuDoc](https://github.com/NYLLON-SOFTWARE/SignuDoc): Open-source, self-hosted platform for electronic signing of PDF documents, with signer management, approval workflows, templates, audit trails, completion certificates, and API integration.
 - [presenton/presenton](https://github.com/presenton/presenton): Open-source AI presentation generator and API for creating and exporting slide decks from prompts, with local or hosted deployment.
 - [storytold/wordcraft](https://github.com/storytold/wordcraft): Open-source, clean-room word processor written in pure Rust, designed for creating and editing documents with a lightweight native implementation.
+- [Zettlr/Zettlr](https://github.com/Zettlr/Zettlr): Open-source Markdown editor and publication workbench for writing, managing references and citations, and exporting documents to formats such as PDF, DOCX, and HTML.

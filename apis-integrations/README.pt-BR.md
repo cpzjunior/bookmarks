@@ -11,6 +11,7 @@
 - [marmelab/awesome-rest](https://github.com/marmelab/awesome-rest): Lista colaborativa de materiais, ferramentas e referências sobre arquitetura, desenvolvimento, testes e desempenho de APIs REST.
 - [public-apis/public-apis](https://github.com/public-apis/public-apis): Catálogo colaborativo de APIs públicas e gratuitas, organizado por categorias para facilitar a descoberta de serviços e fontes de dados.
 - [tashfeenahmed/freellmapi](https://github.com/tashfeenahmed/freellmapi): Gateway unificado para acesso a provedores gratuitos de inteligência artificial por meio de uma API compatível com os padrões OpenAI e Anthropic. Oferece roteamento entre provedores, failover, gerenciamento de chaves, suporte a modelos multimodais e integração com agentes e ferramentas de programação.
+- [usebruno/bruno](https://github.com/usebruno/bruno): IDE open source para explorar e testar APIs, com suporte a REST, GraphQL e OpenAPI e como alternativa leve ao Postman e ao Insomnia.
 
 ## Protocolos e Comunicação
 
