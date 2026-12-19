@@ -65,6 +65,7 @@
 
 ## Image Processing
 
+- [upscayl/upscayl](https://github.com/upscayl/upscayl): Free and open-source AI image upscaler for enhancing and enlarging images on Linux, macOS, and Windows.
 - [withoutbg/withoutbg-python](https://github.com/withoutbg/withoutbg-python): Python SDK for removing image backgrounds locally or in the cloud, with models and image processing capabilities.
 
 ## AI-Powered Writing and Content Generation

@@ -65,6 +65,7 @@
 
 ## Processamento de Imagens
 
+- [upscayl/upscayl](https://github.com/upscayl/upscayl): Aplicativo gratuito e open source de aumento de resolução de imagens com IA para aprimorar e ampliar imagens no Linux, macOS e Windows.
 - [withoutbg/withoutbg-python](https://github.com/withoutbg/withoutbg-python): SDK Python para remoção de fundo de imagens localmente ou em nuvem, com modelos e recursos de processamento de imagem.
 
 ## Escrita e Geração de Conteúdo com IA
