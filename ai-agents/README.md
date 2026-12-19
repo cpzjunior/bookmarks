@@ -11,6 +11,7 @@
 - [crewAIInc/crewAI](https://github.com/crewAIInc/crewAI): Python framework for orchestrating teams of autonomous AI agents with defined roles that collaborate to carry out complex tasks.
 - [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness): Extensible agent execution framework from DeepSeek, based on a plugin-oriented architecture.
 - [FareedKhan-dev/all-agentic-architectures](https://github.com/FareedKhan-dev/all-agentic-architectures): Library and reference material covering agentic AI architectures, including patterns such as Reflexion, LATS, GraphRAG, MemGPT, and Voyager, as well as benchmarks.
+- [future-agi/omega](https://github.com/future-agi/omega): Open-source TypeScript framework for long-running, proactive, self-improving AI agent teams, with persistent memory, scheduling, collaboration, tool integrations, and durable execution.
 - [huggingface/smolagents](https://github.com/huggingface/smolagents): Minimalist Hugging Face library for building agents that act by writing Python code, compatible with many models.
 - [langbot-app/LangBot](https://github.com/langbot-app/LangBot): Platform for running AI agents in chat applications, with workflows, knowledge, plugins, and integrations for messaging services and model providers.
 - [langflow-ai/langflow](https://github.com/langflow-ai/langflow): Open source visual platform for building and deploying AI agents and workflows, with a flow editor and exposure as an API or MCP server.

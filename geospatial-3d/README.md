@@ -5,11 +5,13 @@
 
 ## 3D Modeling and CAD
 
+- [azakhary/humanoit](https://github.com/azakhary/humanoit): Open-source 3D character editor for sculpting bodies and faces, grooming strand-based hair, designing garments, and animating characters.
 - [earthtojake/text-to-cad](https://github.com/earthtojake/text-to-cad): Tool that uses artificial intelligence to transform textual descriptions into CAD models of physical products.
 - [egeozin/open-scenes](https://github.com/egeozin/open-scenes): Project that turns a single image into an interactive 3D WebGPU world that runs in the browser.
 - [LucasLuchetta/GeoMeshy](https://github.com/LucasLuchetta/GeoMeshy): Rust geometry engine for AI agents to create 3D models as code, with CPU rendering, geometry checks, and export to GLB, OBJ, and STL.
 - [lurkar/just-add-z](https://github.com/lurkar/just-add-z): Plugin for Claude Code with a local 3D studio that turns images into characters with a skeleton, animations, and effects, ready for game engines.
 - [speridlabs/idol-sdk](https://github.com/speridlabs/idol-sdk): SDK and demo for converting a single image into a three-dimensional representation based on 3D Gaussian Splatting.
+- [TiElixir/blender-anything](https://github.com/TiElixir/blender-anything): Agent skill that reconstructs a filmed place in Blender at real scale, measuring dimensions first and labeling uncertain estimates.
 - [wesbos/3d-model-anything](https://github.com/wesbos/3d-model-anything): Tool for reconstructing editable three-dimensional environments from images and LiDAR data captured by an iPhone, with visualization in Three.js.
 
 ## Motion Capture and 3D Animation

@@ -49,6 +49,7 @@
 - [JuliusBrussee/caveman](https://github.com/JuliusBrussee/caveman): Skill and proxy for coding agents that reduces token consumption through more concise responses.
 - [mksglu/context-mode](https://github.com/mksglu/context-mode): Free, local plugin for coding agents that keeps tool output out of the context window, in a searchable SQLite index.
 - [nagisanzenin/nonhuman](https://github.com/nagisanzenin/nonhuman): Compact skill for coding agents that optimizes development task execution by prioritizing token efficiency, reducing calls, and producing more concise responses without compromising security, validation, or code quality requirements.
+- [NVlabs/nanolize](https://github.com/NVlabs/nanolize): Coding-agent skill and rewriting tool that keeps newly written code compact or converts existing repositories into lean nano repositories while preserving selected behaviors.
 - [thedotmack/claude-mem](https://github.com/thedotmack/claude-mem): Persistent context system for agents that captures session activities, compresses information, and retrieves relevant context in future sessions.
 - [vectorize-io/hindsight](https://github.com/vectorize-io/hindsight): Memory system for AI agents that continuously learns from interactions and stored information.
 

@@ -7,6 +7,7 @@
 
 - [Anjok07/ultimatevocalremovergui](https://github.com/Anjok07/ultimatevocalremovergui): Graphical interface for removing and separating vocals from songs using deep neural networks.
 - [debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio): Open-source, fully local alternative to synthetic voice services, with voice cloning and creation, dubbing, dictation, transcription, and audiobook production.
+- [qiao/openpiano](https://github.com/qiao/openpiano): Browser-based WebGL MIDI piano player that renders a photorealistic upright piano, plans fingering, synthesizes 48 kHz audio, exports 4K video, and exposes MCP control.
 - [timoncool/YuE2-Studio](https://github.com/timoncool/YuE2-Studio): Local AI music generation application that runs on a GPU, with support for vocals, editable scores, cover versions, and playback of compositions.
 
 ## Transcription and Speech Recognition

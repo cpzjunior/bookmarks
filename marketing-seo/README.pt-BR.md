@@ -8,6 +8,7 @@
 - [ankurmans/caldrin-search-oss](https://github.com/ankurmans/caldrin-search-oss): Plataforma de SEO e visibilidade em IA com servidor MCP, para hospedar na Cloudflare usando suas próprias chaves de provedores.
 - [crawlseo/crawlseo](https://github.com/crawlseo/crawlseo): Plataforma open source de monitoramento de SEO que reúne dados do Google Search Console, rastreamento de sites, Core Web Vitals, auditoria técnica e acompanhamento de posicionamento.
 - [every-app/open-seo](https://github.com/every-app/open-seo): Plataforma open source de SEO com pesquisa de palavras-chave, acompanhamento de posicionamento, análise de concorrentes, backlinks e auditoria de sites, incluindo integração com agentes de IA via MCP e skills.
+- [wespreadjam/openaeo](https://github.com/wespreadjam/openaeo): Skill e base de conhecimento open source para auditorias de AEO, verificando como produtos aparecem nas respostas de IA, priorizando correções, criando páginas e contatos e acompanhando referências de IA.
 
 ## Automação de Marketing
 

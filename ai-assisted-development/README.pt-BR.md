@@ -49,6 +49,7 @@
 - [JuliusBrussee/caveman](https://github.com/JuliusBrussee/caveman): Skill e proxy para agentes de programação que reduz o consumo de tokens por meio de respostas mais concisas.
 - [mksglu/context-mode](https://github.com/mksglu/context-mode): Plugin local e gratuito para agentes de programação que mantém a saída das ferramentas fora da janela de contexto, em um índice SQLite pesquisável.
 - [nagisanzenin/nonhuman](https://github.com/nagisanzenin/nonhuman): Skill compacta para agentes de programação que otimiza a execução de tarefas de desenvolvimento, priorizando eficiência no uso de tokens, redução de chamadas e respostas mais objetivas, sem comprometer requisitos de segurança, validação e qualidade do código.
+- [NVlabs/nanolize](https://github.com/NVlabs/nanolize): Skill e ferramenta de reescrita para agentes de programação que mantém o código recém-escrito compacto ou transforma repositórios existentes em nano repositórios enxutos, preservando comportamentos selecionados.
 - [thedotmack/claude-mem](https://github.com/thedotmack/claude-mem): Sistema de contexto persistente para agentes que captura atividades das sessões, comprime informações e recupera contexto relevante em sessões futuras.
 - [vectorize-io/hindsight](https://github.com/vectorize-io/hindsight): Sistema de memória para agentes de IA que aprende continuamente a partir das interações e informações armazenadas.
 
