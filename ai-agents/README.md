@@ -10,6 +10,7 @@
 - [awslabs/agentcore-samples](https://github.com/awslabs/agentcore-samples): Examples of production AI agent implementations using Amazon Bedrock AgentCore, covering scalability, security, identity, memory, and integration.
 - [crewAIInc/crewAI](https://github.com/crewAIInc/crewAI): Python framework for orchestrating teams of autonomous AI agents with defined roles that collaborate to carry out complex tasks.
 - [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness): Extensible agent execution framework from DeepSeek, based on a plugin-oriented architecture.
+- [e2b-dev/awesome-ai-agents](https://github.com/e2b-dev/awesome-ai-agents): Curated list of autonomous AI agents and projects, covering general-purpose assistants, coding agents, and task automation.
 - [FareedKhan-dev/all-agentic-architectures](https://github.com/FareedKhan-dev/all-agentic-architectures): Library and reference material covering agentic AI architectures, including patterns such as Reflexion, LATS, GraphRAG, MemGPT, and Voyager, as well as benchmarks.
 - [future-agi/omega](https://github.com/future-agi/omega): Open-source TypeScript framework for long-running, proactive, self-improving AI agent teams, with persistent memory, scheduling, collaboration, tool integrations, and durable execution.
 - [huggingface/smolagents](https://github.com/huggingface/smolagents): Minimalist Hugging Face library for building agents that act by writing Python code, compatible with many models.

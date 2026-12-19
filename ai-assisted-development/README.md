@@ -42,6 +42,7 @@
 - [VoltAgent/awesome-agent-skills](https://github.com/VoltAgent/awesome-agent-skills): Collection of skills for AI agents, compatible with tools such as Claude Code, Codex, Gemini CLI, and Cursor.
 - [VoltAgent/awesome-codex-subagents](https://github.com/VoltAgent/awesome-codex-subagents): Collection of specialized subagents for OpenAI Codex, organized by areas such as development, architecture, infrastructure, security, data, and artificial intelligence.
 - [VoltAgent/awesome-openclaw-skills](https://github.com/VoltAgent/awesome-openclaw-skills): Categorized catalog of skills available in the OpenClaw ecosystem.
+- [VoltAgent/claude-code-skills](https://github.com/VoltAgent/claude-code-skills): Curated catalog of more than 1,000 agent skills from official development teams and the community, compatible with Claude Code, Codex, Gemini CLI, Cursor, and other agents.
 - [wshobson/agents](https://github.com/wshobson/agents): Collection of plugins, agents, skills, and commands for different AI-assisted development tools, with Markdown definitions and generation, validation, and evaluation mechanisms.
 
 ## Context Engineering, Memory, and Optimization

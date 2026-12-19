@@ -5,6 +5,7 @@
 
 ## Engenharia de IA e Aplicações com LLMs
 
+- [ai-boost/awesome-prompts](https://github.com/ai-boost/awesome-prompts): Coleção curada de prompts, frameworks, artigos e práticas para LLMs e agentes, com foco em prompt engineering, context engineering, harnesses de agentes e red teaming.
 - [aishwaryanr/awesome-generative-ai-guide](https://github.com/aishwaryanr/awesome-generative-ai-guide): Guia com referências de pesquisa em IA generativa, materiais para entrevistas, notebooks e outros recursos de aprendizado.
 - [anuj0456/AiLert](https://github.com/anuj0456/AiLert): Plataforma open source que agrega notícias de IA, artigos científicos, tendências do GitHub e novidades da indústria de mais de 230 fontes em newsletters e feeds de conhecimento acessíveis.
 - [BlockRunAI/ClawRouter](https://github.com/BlockRunAI/ClawRouter): Roteador de modelos de linguagem voltado a agentes autônomos, com seleção local de modelos e suporte a pagamentos via USDC nas redes Base e Solana.
@@ -38,6 +39,7 @@
 - [karpathy/minGPT](https://github.com/karpathy/minGPT): Reimplementação minimalista, em PyTorch, do treinamento do modelo GPT (Generative Pretrained Transformer).
 - [karpathy/nanochat](https://github.com/karpathy/nanochat): Implementação completa e enxuta de Andrej Karpathy para treinar do zero um modelo de conversa no estilo ChatGPT com orçamento baixo de GPU.
 - [MakazhanAlpamys/Soup](https://github.com/MakazhanAlpamys/Soup): Ferramenta para fine-tuning de modelos de linguagem a partir de uma configuração YAML, com técnicas voltadas a treinar modelos em hardware de consumo.
+- [NirantK/awesome-project-ideas](https://github.com/NirantK/awesome-project-ideas): Lista curada de ideias de projetos em machine learning, NLP, visão computacional e sistemas de recomendação, com conjuntos de dados e direções práticas.
 - [openai/math](https://github.com/openai/math): Projeto relacionado à formalização e verificação de conceitos matemáticos utilizando Lean.
 - [unslothai/unsloth](https://github.com/unslothai/unsloth): Ferramenta para fine-tuning e execução local de LLMs com treinamento mais rápido e menor uso de memória de GPU.
 - [weightspacelabs/theta](https://github.com/weightspacelabs/theta): Modelo fundacional que codifica pesos de redes neurais em um espaço latente compacto e os decodifica em redes funcionais.

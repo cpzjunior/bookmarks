@@ -44,6 +44,7 @@
 ## Game Development Resources and Tools
 
 - [aloisdeniel/awesome-monogame](https://github.com/aloisdeniel/awesome-monogame): Interesting libraries and tools for game development projects using MonoGame.
+- [Donchitos/Claude-Code-Game-Studios](https://github.com/Donchitos/Claude-Code-Game-Studios): Claude Code template that turns an AI coding agent into a complete game development studio with specialized agents, workflow skills, and coordination roles.
 - [ellisonleao/magictools](https://github.com/ellisonleao/magictools): Directory of game development resources, including art, design, engines, frameworks, and programming.
 - [MonoGame/MonoGame.Samples](https://github.com/MonoGame/MonoGame.Samples): Collection of cross-platform game development examples using the MonoGame framework.
 - [nexu-io/opengame](https://github.com/nexu-io/opengame): Open-source AI-assisted game development platform supporting Unity, Unreal Engine, and multiple coding agents. Provides game templates, content generation tools, animations, audio, 3D assets, and interactive ad creation, facilitating game prototyping and publishing.

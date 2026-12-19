@@ -5,6 +5,7 @@
 
 ## AI Engineering and Applications with LLMs
 
+- [ai-boost/awesome-prompts](https://github.com/ai-boost/awesome-prompts): Curated collection of prompts, frameworks, papers, and practices for LLMs and agents, with a focus on prompt engineering, context engineering, agent harnesses, and red teaming.
 - [aishwaryanr/awesome-generative-ai-guide](https://github.com/aishwaryanr/awesome-generative-ai-guide): Guide with generative AI research references, interview materials, notebooks, and other learning resources.
 - [anuj0456/AiLert](https://github.com/anuj0456/AiLert): Open-source platform that aggregates AI news, research papers, GitHub trends, and industry updates from more than 230 sources into accessible newsletters and knowledge feeds.
 - [BlockRunAI/ClawRouter](https://github.com/BlockRunAI/ClawRouter): Language model router designed for autonomous agents, with local model selection and support for USDC payments on the Base and Solana networks.
@@ -38,6 +39,7 @@
 - [karpathy/minGPT](https://github.com/karpathy/minGPT): Minimalist PyTorch reimplementation of GPT (Generative Pretrained Transformer) model training.
 - [karpathy/nanochat](https://github.com/karpathy/nanochat): Andrej Karpathy's complete, compact implementation for training a ChatGPT-style chat model from scratch on a small GPU budget.
 - [MakazhanAlpamys/Soup](https://github.com/MakazhanAlpamys/Soup): Tool for fine-tuning language models from a YAML configuration, with techniques designed to train models on consumer-grade hardware.
+- [NirantK/awesome-project-ideas](https://github.com/NirantK/awesome-project-ideas): Curated list of machine learning, NLP, computer vision, and recommender-system project ideas with datasets and practical directions.
 - [openai/math](https://github.com/openai/math): Project related to the formalization and verification of mathematical concepts using Lean.
 - [unslothai/unsloth](https://github.com/unslothai/unsloth): Tool for fine-tuning and running LLMs locally with faster training and lower GPU memory use.
 - [weightspacelabs/theta](https://github.com/weightspacelabs/theta): Foundation model that encodes neural network weights into a compact latent space and decodes them into functional networks.

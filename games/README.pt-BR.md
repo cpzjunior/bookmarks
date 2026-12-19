@@ -44,6 +44,7 @@
 ## Recursos e Ferramentas para Desenvolvimento de Jogos
 
 - [aloisdeniel/awesome-monogame](https://github.com/aloisdeniel/awesome-monogame): Bibliotecas e ferramentas interessantes para projetos de desenvolvimento de jogos com MonoGame.
+- [Donchitos/Claude-Code-Game-Studios](https://github.com/Donchitos/Claude-Code-Game-Studios): Template para Claude Code que transforma um agente de programação de IA em um estúdio completo de desenvolvimento de jogos, com agentes especializados, skills de workflow e papéis de coordenação.
 - [ellisonleao/magictools](https://github.com/ellisonleao/magictools): Diretório de recursos para desenvolvimento de jogos, incluindo arte, design, engines, frameworks e programação.
 - [MonoGame/MonoGame.Samples](https://github.com/MonoGame/MonoGame.Samples): Coleção de exemplos de desenvolvimento de jogos multiplataforma utilizando o framework MonoGame.
 - [nexu-io/opengame](https://github.com/nexu-io/opengame): Plataforma open source de desenvolvimento de jogos assistido por IA, com suporte a Unity, Unreal Engine e múltiplos agentes de programação. Disponibiliza templates de jogos, ferramentas de geração de conteúdo, animações, áudio, recursos 3D e criação de anúncios interativos, facilitando a prototipação e publicação de jogos.

@@ -16,6 +16,7 @@
 - [Miscellaneous Utility Library](https://jonskeet.uk/csharp/miscutil/): Collection of utility classes and methods for .NET, developed by Jon Skeet, providing additional functionality beyond the framework's standard libraries.
 - [NuGet Must Haves](https://nugetmusthaves.com/): Directory of popular and recommended NuGet packages for .NET projects, making it easier to discover useful libraries and dependencies.
 - [thangchung/awesome-dotnet-core](https://github.com/thangchung/awesome-dotnet-core): Catalog of libraries, tools, frameworks, and applications in the .NET ecosystem.
+- [thangchung/clean-code-dotnet](https://github.com/thangchung/clean-code-dotnet): Clean Code concepts, principles, and tools adapted for .NET, including SOLID, architecture, composition, and inheritance.
 
 ## Web and Front-end Development
 
@@ -39,10 +40,13 @@
 ## Compilers and Programming Languages
 
 - [aalhour/awesome-compilers](https://github.com/aalhour/awesome-compilers): Collection of references, books, and materials about compilers, interpreters, programming languages, and runtime environments.
+- [elixir-lang/elixir](https://github.com/elixir-lang/elixir): Elixir programming language implementation, designed for building scalable and maintainable applications with a functional, concurrent runtime.
 - [vinta/awesome-python](https://github.com/vinta/awesome-python): Comprehensive list of libraries, frameworks, tools, and resources in the Python ecosystem.
 
 ## Code Engineering and Codebase Tools
 
 - [codecrafters-io/build-your-own-x](https://github.com/codecrafters-io/build-your-own-x): Tutorials for recreating well-known technologies from scratch and understanding their concepts and inner workings.
+- [kilimchoi/engineering-blogs](https://github.com/kilimchoi/engineering-blogs): Curated list of engineering blogs about software development, programming, infrastructure, and technology.
 - [ivankovic/omnidiff](https://github.com/ivankovic/omnidiff): Structural code comparison tool that uses abstract syntax trees (ASTs) to identify differences more accurately.
+- [matiassingers/awesome-readme](https://github.com/matiassingers/awesome-readme): Curated collection of exemplary READMEs with visual and structural ideas for documenting projects.
 - [repowise-dev/repowise](https://github.com/repowise-dev/repowise): Codebase intelligence tool for people and agents, with quality analysis, documentation, Git metrics, unused code detection, and architectural decisions via MCP.

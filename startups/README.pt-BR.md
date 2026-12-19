@@ -6,6 +6,7 @@
 ## Diretórios de SaaS e Produtos Digitais
 
 - [Acquire](https://acquire.com/): Marketplace de compra e venda de negócios digitais, incluindo empresas SaaS, startups, aplicativos e e-commerces. Permite explorar oportunidades de aquisição e conectar compradores e vendedores.
+- [btw-so/open-source-alternatives](https://github.com/btw-so/open-source-alternatives): Diretório curado de alternativas open source para produtos SaaS do dia a dia, organizado por categoria.
 - [Find My SaaS](https://find-my-saas.com/): Diretório para descobrir e explorar produtos SaaS, facilitando a busca por ferramentas e soluções de software disponíveis no mercado.
 - [Indie Hackers](https://www.indiehackers.com/products): Comunidade de empreendedores independentes e criadores de produtos digitais, com espaço para descobrir projetos, conhecer experiências de outros fundadores e acompanhar negócios online.
 - [Micro SaaS - SaaS Directory](https://diretorio.microsaas.com.br/): Diretório brasileiro de Micro SaaS e ferramentas digitais, permitindo descobrir produtos, conhecer empreendedores e explorar oportunidades de negócios independentes.
