@@ -15,6 +15,7 @@
 - [gosom/google-maps-scraper](https://github.com/gosom/google-maps-scraper): Open-source Google Maps scraper for exporting business listings, phone numbers, websites, ratings, and reviews through a CLI, web UI, REST API, or MCP server.
 - [interplains/Zero-Breach-Toolkit](https://github.com/interplains/Zero-Breach-Toolkit): Open-source tool for checking for signs of mercenary spyware, such as Pegasus, Predator, and Graphite, on computers, Android devices, and iPhone backups.
 - [juice-shop/juice-shop](https://github.com/juice-shop/juice-shop): OWASP's intentionally vulnerable web application for security testing practice, covering the OWASP Top 10 flaws through challenges.
+- [kmcquade/awesome-azure-security](https://github.com/kmcquade/awesome-azure-security): Curated list of Microsoft Azure security tools, guides, blogs, and other resources.
 - [OWASP/CheatSheetSeries](https://github.com/OWASP/CheatSheetSeries): OWASP collection of short guides with best practices for implementing security in topics such as authentication, sessions, cryptography, and APIs.
 - [OWASP/wstg](https://github.com/OWASP/wstg): OWASP open source guide with the complete methodology for testing the security of web applications and services.
 - [qazbnm456/awesome-web-security](https://github.com/qazbnm456/awesome-web-security): Collection of materials, tools, and references on web application security and penetration testing.
@@ -59,6 +60,7 @@
 - [NVIDIA/SkillSpector](https://github.com/NVIDIA/SkillSpector): Security scanner for AI agent skills, identifying vulnerabilities, prompt injection, data exfiltration, and supply chain risks.
 - [OWASP Top 10 for LLM and GenAI](https://genai.owasp.org/initiative/owasp-top-10-for-llm-and-genai/): OWASP list of the main security risks in LLM and generative AI applications, with descriptions and mitigations.
 - [promptfoo/promptfoo](https://github.com/promptfoo/promptfoo): Tool for testing and evaluating prompts, agents, and RAG systems and red teaming AI applications, with declarative configuration and CI integration.
+- [restyler/awesome-sandbox](https://github.com/restyler/awesome-sandbox): Curated guide to code-sandboxing technologies and platforms for secure AI agent execution, with comparisons and implementation profiles.
 
 ## Incident Response and Digital Forensics
 

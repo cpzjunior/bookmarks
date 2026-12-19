@@ -14,6 +14,7 @@
 - [dipakkr/awesome-ai-engineering](https://github.com/dipakkr/awesome-ai-engineering): Collection of resources, learning roadmaps, tools, and AI engineering projects, covering LLMs, RAG, agents, MCP, fine-tuning, evaluations, and production systems.
 - [kyrolabs/awesome-langchain](https://github.com/kyrolabs/awesome-langchain): List of tools and projects that use the LangChain framework.
 - [langfuse/langfuse](https://github.com/langfuse/langfuse): Open-source AI engineering platform for gateways, agent observability, evaluations, and prompt management, with support for OpenTelemetry and self-hosting.
+- [Mintplex-Labs/anything-llm](https://github.com/Mintplex-Labs/anything-llm): Local-first AI workspace for running agents, RAG, multimodal models, and custom workflows while keeping data and models under user control.
 - [open-free-llm-api/awesome-freellm-apis](https://github.com/open-free-llm-api/awesome-freellm-apis): Catalog of free language model APIs, bringing together providers such as Google Gemini, NVIDIA NIM, Groq, and OpenRouter, as well as configuration guidance for development tools.
 - [p-e-w/heretic](https://github.com/p-e-w/heretic): Tool for modifying language model behavior without additional training, using mathematical techniques to adjust LLM characteristics, such as response refusals and excessive agreeableness.
 - [petergyang/no-ai-slop](https://github.com/petergyang/no-ai-slop): Tool for identifying and removing recurring text patterns associated with generic AI-generated content.
@@ -53,6 +54,7 @@
 ## OCR, RAG, and Intelligent Document Processing
 
 - [datalab-to/indra](https://github.com/datalab-to/indra): Compact OCR model for extracting text from documents, with CPU execution and a focus on speed and accuracy.
+- [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl): Web crawling and extraction platform that converts websites into clean Markdown and structured data for AI agents, RAG pipelines, search, and knowledge bases.
 - [Future-House/paper-qa](https://github.com/Future-House/paper-qa): RAG solution for answering questions about scientific documents, focused on accuracy and answers accompanied by citations.
 - [infiniflow/ragflow](https://github.com/infiniflow/ragflow): Open source RAG engine with deep document understanding, traceable citations, and agent features.
 - [ogkalu2/comic-translate](https://github.com/ogkalu2/comic-translate): Desktop application and browser extension for automatically translating manga, manhwa, webtoons, and comics. Uses text detection, OCR, inpainting, and rendering to replace the original content in images with translations.

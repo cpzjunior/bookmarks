@@ -46,7 +46,9 @@
 
 ## Computer Science and Fundamentals
 
+- [AdyKalra/awesome-of-awesomes](https://github.com/AdyKalra/awesome-of-awesomes): Collection of curated technology resources and best practices covering cloud, machine learning, web, backend, architecture, engineering, and leadership.
 - [karpathy/nn-zero-to-hero](https://github.com/karpathy/nn-zero-to-hero): Educational material by Andrej Karpathy for learning neural networks, from fundamentals to more advanced concepts.
+- [LeCoupa/awesome-cheatsheets](https://github.com/LeCoupa/awesome-cheatsheets): Collection of concise cheatsheets for popular programming languages, frameworks, databases, and development tools.
 - [Michael0x2a/curated-programming-resources](https://github.com/Michael0x2a/curated-programming-resources): Organized collection of materials and references for learning programming.
 - [pawelborkar/awesome-repos](https://github.com/pawelborkar/awesome-repos): Curated collection of GitHub repositories providing free resources on various subjects.
 - [sindresorhus/awesome](https://github.com/sindresorhus/awesome): Index of topic-specific lists with curated resources on technology and various other subjects.

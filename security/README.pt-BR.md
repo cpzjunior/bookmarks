@@ -15,6 +15,7 @@
 - [gosom/google-maps-scraper](https://github.com/gosom/google-maps-scraper): Scraper open source do Google Maps para exportar estabelecimentos, telefones, sites, avaliações e comentários por CLI, interface web, API REST ou servidor MCP.
 - [interplains/Zero-Breach-Toolkit](https://github.com/interplains/Zero-Breach-Toolkit): Ferramenta open source para verificar indícios de spyware mercenário, como Pegasus, Predator e Graphite, em computadores, dispositivos Android e backups de iPhone.
 - [juice-shop/juice-shop](https://github.com/juice-shop/juice-shop): Aplicação web intencionalmente vulnerável da OWASP para treinar testes de segurança, cobrindo as falhas do OWASP Top 10 em desafios.
+- [kmcquade/awesome-azure-security](https://github.com/kmcquade/awesome-azure-security): Lista curada de ferramentas, guias, blogs e outros recursos de segurança do Microsoft Azure.
 - [OWASP/CheatSheetSeries](https://github.com/OWASP/CheatSheetSeries): Coleção de guias curtos da OWASP com boas práticas para implementar segurança em tópicos como autenticação, sessões, criptografia e APIs.
 - [OWASP/wstg](https://github.com/OWASP/wstg): Guia open source da OWASP com a metodologia completa para testar a segurança de aplicações e serviços web.
 - [qazbnm456/awesome-web-security](https://github.com/qazbnm456/awesome-web-security): Coleção de materiais, ferramentas e referências sobre segurança de aplicações web e testes de penetração.
@@ -59,6 +60,7 @@
 - [NVIDIA/SkillSpector](https://github.com/NVIDIA/SkillSpector): Scanner de segurança para habilidades de agentes de IA, identificando vulnerabilidades, injeção de prompts, exfiltração de dados e riscos na cadeia de suprimentos.
 - [OWASP Top 10 for LLM and GenAI](https://genai.owasp.org/initiative/owasp-top-10-for-llm-and-genai/): Lista da OWASP com os principais riscos de segurança em aplicações com LLMs e IA generativa, com descrições e medidas de mitigação.
 - [promptfoo/promptfoo](https://github.com/promptfoo/promptfoo): Ferramenta para testar e avaliar prompts, agentes e RAGs e fazer red teaming de aplicações de IA, com configuração declarativa e integração em CI.
+- [restyler/awesome-sandbox](https://github.com/restyler/awesome-sandbox): Guia curado de tecnologias e plataformas de sandboxing de código para execução segura de agentes de IA, com comparações e perfis de implementação.
 
 ## Resposta a Incidentes e Forense Digital
 

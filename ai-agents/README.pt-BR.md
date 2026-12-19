@@ -6,6 +6,7 @@
 ## Frameworks, Plataformas e Arquiteturas de Agentes
 
 - [ashishpatel26/500-AI-Agents-Projects](https://github.com/ashishpatel26/500-AI-Agents-Projects): Coleção de casos de uso e projetos open source de agentes de IA em diferentes setores, como saúde, finanças, educação e varejo.
+- [andyrewlee/awesome-agent-orchestrators](https://github.com/andyrewlee/awesome-agent-orchestrators): Lista curada de orquestradores de agentes para coordenar agentes de programação, workflows paralelos, sistemas multiagente e worktrees.
 - [aws-samples/sample-ai-agent-architectures-agentcore](https://github.com/aws-samples/sample-ai-agent-architectures-agentcore): Exemplos passo a passo que demonstram a evolução de arquiteturas de agentes de IA, desde implementações simples até soluções prontas para produção utilizando serviços AWS.
 - [awslabs/agentcore-samples](https://github.com/awslabs/agentcore-samples): Exemplos de implementação de agentes de IA em produção com Amazon Bedrock AgentCore, abordando escalabilidade, segurança, identidade, memória e integração.
 - [crewAIInc/crewAI](https://github.com/crewAIInc/crewAI): Framework em Python para orquestrar equipes de agentes de IA autônomos com papéis definidos, que colaboram para executar tarefas complexas.

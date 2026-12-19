@@ -18,6 +18,7 @@
 - [stefanpenner/git-mq](https://github.com/stefanpenner/git-mq): Git-native merge queue for submitting, verifying, and landing stacked changes from parallel coding agents, with worktrees, a TUI, and a build-cluster mode.
 - [Traycer](https://traycer.ai/): AI-assisted development tool that helps plan, implement, and review code changes.
 - [Twigpine/openclaude](https://github.com/Twigpine/openclaude): Agent-based coding tool designed to run in different environments and use different providers.
+- [varun1505/awesome-software-factories](https://github.com/varun1505/awesome-software-factories): Curated directory of software factories, agent factories, and dark factories that run coding agents autonomously, in parallel, and in loops.
 
 ## Skills, Plugins, and Extensions Catalogs
 

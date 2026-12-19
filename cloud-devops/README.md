@@ -6,6 +6,7 @@
 ## Cloud Computing and Platforms
 
 - [kristofferandreasen/awesome-azure](https://github.com/kristofferandreasen/awesome-azure): Curated resources for exploring Azure services and getting started with cloud computing.
+- [lukemurraynz/awesome-azure-architecture](https://github.com/lukemurraynz/awesome-azure-architecture): Curated collection of Azure architecture resources, including reference architectures, patterns, guidance, and services.
 - [ripienaar/free-for-dev](https://github.com/ripienaar/free-for-dev): List of SaaS, PaaS, and IaaS services that offer free plans relevant to development and operations.
 - [shiftavenue/awesome-azure-learning](https://github.com/shiftavenue/awesome-azure-learning): Materials for learning Azure, including certifications, architecture, security, and automation.
 - [TzuriLabs/awesome-cloud-computing](https://github.com/TzuriLabs/awesome-cloud-computing): Collection of concepts, platforms, tools, practices, and materials for learning about and deepening knowledge of cloud computing.

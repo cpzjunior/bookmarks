@@ -46,7 +46,9 @@
 
 ## Ciência da Computação e Fundamentos
 
+- [AdyKalra/awesome-of-awesomes](https://github.com/AdyKalra/awesome-of-awesomes): Coleção de recursos tecnológicos selecionados e boas práticas sobre nuvem, machine learning, web, backend, arquitetura, engenharia e liderança.
 - [karpathy/nn-zero-to-hero](https://github.com/karpathy/nn-zero-to-hero): Material educacional de Andrej Karpathy para aprender redes neurais desde os fundamentos até conceitos mais avançados.
+- [LeCoupa/awesome-cheatsheets](https://github.com/LeCoupa/awesome-cheatsheets): Coleção de cheatsheets concisas para linguagens de programação, frameworks, bancos de dados e ferramentas de desenvolvimento populares.
 - [Michael0x2a/curated-programming-resources](https://github.com/Michael0x2a/curated-programming-resources): Coleção organizada de materiais e referências para aprendizado de programação.
 - [pawelborkar/awesome-repos](https://github.com/pawelborkar/awesome-repos): Curadoria de repositórios do GitHub que disponibilizam recursos gratuitos sobre diversos assuntos.
 - [sindresorhus/awesome](https://github.com/sindresorhus/awesome): Índice de listas temáticas com recursos selecionados sobre tecnologia e diversos outros assuntos.

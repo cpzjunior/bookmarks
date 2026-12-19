@@ -18,6 +18,7 @@
 - [stefanpenner/git-mq](https://github.com/stefanpenner/git-mq): Fila de merge nativa do Git para enviar, verificar e integrar alterações empilhadas de agentes de programação paralelos, com worktrees, interface TUI e modo para cluster de build.
 - [Traycer](https://traycer.ai/): Ferramenta de desenvolvimento assistido por IA que ajuda a planejar, implementar e revisar alterações de código.
 - [Twigpine/openclaude](https://github.com/Twigpine/openclaude): Ferramenta de programação com agentes projetada para executar em diferentes ambientes e utilizar diferentes provedores.
+- [varun1505/awesome-software-factories](https://github.com/varun1505/awesome-software-factories): Diretório curado de fábricas de software, fábricas de agentes e dark factories que executam agentes de programação de forma autônoma, paralela e em loops.
 
 ## Catálogos de Skills, Plugins e Extensões
 
