@@ -22,6 +22,7 @@
 - [aimeos/aimeos-laravel](https://github.com/aimeos/aimeos-laravel): Full-featured Laravel e-commerce package for fast online stores, scalable marketplaces, and complex B2B applications, with modular APIs, administration, payments, and SEO support.
 - [brillout/awesome-react-components](https://github.com/brillout/awesome-react-components): Curated list of components and libraries for developing interfaces with React.
 - [GoogleChrome/modern-web-guidance](https://github.com/GoogleChrome/modern-web-guidance): Collection of Google Chrome guidelines, best practices, and recommendations to keep coding agents up to date on modern web development standards.
+- [moodle/moodle](https://github.com/moodle/moodle): Open-source learning platform for creating personalized education environments, with tools for courses, users, administration, and secure self-hosted deployment.
 - [payloadcms/payload](https://github.com/payloadcms/payload): Open-source full-stack framework based on Next.js that provides a TypeScript backend and admin panel, usable as a headless CMS or as a foundation for applications.
 - [wasp-lang/open-saas](https://github.com/wasp-lang/open-saas): Free, open-source template for building SaaS applications with Wasp, React, Node.js, and Prisma, including authentication, payments, an admin dashboard, analytics, file uploads, and documentation.
 - [woocommerce/woocommerce](https://github.com/woocommerce/woocommerce): Customizable, open-source e-commerce platform built on WordPress for creating online stores and e-commerce solutions.
