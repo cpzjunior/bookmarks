@@ -6,8 +6,10 @@
 ## 3D Modeling and CAD
 
 - [azakhary/humanoit](https://github.com/azakhary/humanoit): Open-source 3D character editor for sculpting bodies and faces, grooming strand-based hair, designing garments, and animating characters.
+- [blender/blender](https://github.com/blender/blender): Official mirror of Blender, a free and open-source suite for 3D modeling, animation, rendering, simulation, and compositing.
 - [earthtojake/text-to-cad](https://github.com/earthtojake/text-to-cad): Tool that uses artificial intelligence to transform textual descriptions into CAD models of physical products.
 - [egeozin/open-scenes](https://github.com/egeozin/open-scenes): Project that turns a single image into an interactive 3D WebGPU world that runs in the browser.
+- [FreeCAD/FreeCAD](https://github.com/FreeCAD/FreeCAD): Free and open-source multiplatform 3D parametric modeler for engineering, architecture, 3D printing, and other CAD applications.
 - [LucasLuchetta/GeoMeshy](https://github.com/LucasLuchetta/GeoMeshy): Rust geometry engine for AI agents to create 3D models as code, with CPU rendering, geometry checks, and export to GLB, OBJ, and STL.
 - [lurkar/just-add-z](https://github.com/lurkar/just-add-z): Plugin for Claude Code with a local 3D studio that turns images into characters with a skeleton, animations, and effects, ready for game engines.
 - [speridlabs/idol-sdk](https://github.com/speridlabs/idol-sdk): SDK and demo for converting a single image into a three-dimensional representation based on 3D Gaussian Splatting.

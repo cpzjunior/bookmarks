@@ -70,6 +70,7 @@
 
 - [ai-job-search-dev/ai-job-search](https://github.com/ai-job-search-dev/ai-job-search): Local job search framework based on Claude Code for evaluating job openings, tailoring resumes, preparing cover letters, and supporting interview preparation.
 - [NikAshanin/Solution-Architect-Road-Map](https://github.com/NikAshanin/Solution-Architect-Road-Map): Professional development roadmap for solution architects, covering the skills and knowledge required for the role.
+- [reactive-resume/reactive-resume](https://github.com/reactive-resume/reactive-resume): Privacy-focused, customizable, and self-hostable open-source resume builder with portable exports.
 - [srbhr/Resume-Matcher](https://github.com/srbhr/Resume-Matcher): Open-source AI-powered platform for creating and customizing resumes based on job descriptions, with ATS compatibility analysis, cover letter generation, and document processing. Supports local execution and different language models.
 
 ## Portfolios and Professional Presence

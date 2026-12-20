@@ -70,6 +70,7 @@
 
 - [ai-job-search-dev/ai-job-search](https://github.com/ai-job-search-dev/ai-job-search): Framework local de busca de emprego baseado em Claude Code para avaliar vagas, adaptar currículos, preparar cartas de apresentação e apoiar a preparação para entrevistas.
 - [NikAshanin/Solution-Architect-Road-Map](https://github.com/NikAshanin/Solution-Architect-Road-Map): Roteiro de desenvolvimento profissional para arquitetos de soluções, com competências e conhecimentos necessários à função.
+- [reactive-resume/reactive-resume](https://github.com/reactive-resume/reactive-resume): Criador de currículos open source, focado em privacidade, personalizável e auto-hospedável, com exportações portáteis.
 - [srbhr/Resume-Matcher](https://github.com/srbhr/Resume-Matcher): Plataforma open source baseada em IA para criação e personalização de currículos de acordo com descrições de vagas, com análise de compatibilidade com sistemas ATS, geração de cartas de apresentação e processamento de documentos. Oferece execução local e suporte a diferentes modelos de linguagem.
 
 ## Portfólios e Presença Profissional
