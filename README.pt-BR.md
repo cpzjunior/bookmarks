@@ -26,6 +26,7 @@ Dentro de cada pasta, os links são agrupados por tópicos e ordenados alfabetic
 | [`artificial-intelligence`](artificial-intelligence/README.pt-BR.md) | Engenharia de IA, modelos, inferência local, machine learning, ciência de dados e diretórios de ferramentas de IA. |
 | [`blockchain`](blockchain/README.pt-BR.md) | Redes e implementações de blockchain. |
 | [`cloud-devops`](cloud-devops/README.pt-BR.md) | Cloud, DevOps, CI/CD, containers, self-hosting, administração de sistemas e automação de workflows. |
+| [`creative-writing`](creative-writing/README.pt-BR.md) | Escrita criativa, worldbuilding, ficção e design narrativo. |
 | [`data`](data/README.pt-BR.md) | Bancos de dados, modelagem, ORMs e conjuntos de dados públicos. |
 | [`design-ux`](design-ux/README.pt-BR.md) | Design de interfaces, design systems, identidade visual, diagramas e referências visuais. |
 | [`documents-files`](documents-files/README.pt-BR.md) | Conversão, processamento, OCR, criação e edição de documentos e arquivos. |

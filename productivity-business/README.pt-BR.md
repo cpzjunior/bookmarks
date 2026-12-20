@@ -15,6 +15,7 @@
 
 - [achannarasappa/ticker](https://github.com/achannarasappa/ticker): Ferramenta de terminal para acompanhar em tempo real cotações de ações, criptomoedas e derivativos e o valor das posições da carteira, com suporte a múltiplos lotes de custo e cotações de pré e pós-mercado.
 - [bigcapitalhq/bigcapital](https://github.com/bigcapitalhq/bigcapital): Plataforma independente de contabilidade financeira com relatórios inteligentes, faturamento, despesas, estoque e gestão de pagamentos, como alternativa ao QuickBooks, Xero e Wave.
+- [cpzjunior/market-price](https://github.com/cpzjunior/market-price): Módulo PowerShell para consultar rapidamente cotações de moedas, criptomoedas, ações e índices pelo terminal, sem cadastro.
 - [firefly-iii/firefly-iii](https://github.com/firefly-iii/firefly-iii): Aplicação de gestão financeira pessoal para controlar receitas, despesas, orçamentos, contas e fluxo de caixa.
 - [invoiceninja/invoiceninja](https://github.com/invoiceninja/invoiceninja): Aplicação para gestão financeira e comercial, oferecendo emissão de faturas, orçamentos, gerenciamento de projetos, controle de horas e acompanhamento de pagamentos, com opção de hospedagem própria.
 

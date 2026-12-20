@@ -6,6 +6,7 @@
 ## Software and Solution Architecture
 
 - [chanakaudaya/solution-architecture-patterns](https://github.com/chanakaudaya/solution-architecture-patterns): Collection of reusable solution architecture patterns, covering integrations, APIs, enterprise architecture, and specific scenarios across different industries.
+- [cpzjunior/decision-architecture-handbook](https://github.com/cpzjunior/decision-architecture-handbook): Practical guide to thinking, deciding, and evolving across contexts, with methods for architecture decisions and trade-offs.
 - [mehdihadeli/awesome-software-architecture](https://github.com/mehdihadeli/awesome-software-architecture): Articles, videos, and other materials for studying software architecture, patterns, principles, DDD, microservices, and event-driven architectures.
 - [mhadidg/software-architecture-books](https://github.com/mhadidg/software-architecture-books): List of books about software architecture, engineering, and system design.
 - [simonaronsson/awesome-software-architecture](https://github.com/simonaronsson/awesome-software-architecture): Curated resources for deepening knowledge of software architecture.

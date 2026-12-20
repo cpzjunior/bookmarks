@@ -15,6 +15,7 @@
 
 - [achannarasappa/ticker](https://github.com/achannarasappa/ticker): Terminal tool for tracking stock, cryptocurrency, and derivatives prices and the value of portfolio positions in real time, with support for multiple cost basis lots and pre- and post-market quotes.
 - [bigcapitalhq/bigcapital](https://github.com/bigcapitalhq/bigcapital): Independent financial accounting platform with intelligent reporting, invoicing, expenses, inventory, and payment management, as an alternative to QuickBooks, Xero, and Wave.
+- [cpzjunior/market-price](https://github.com/cpzjunior/market-price): PowerShell module for quickly retrieving currency, cryptocurrency, stock, and index quotes from the terminal without sign-up.
 - [firefly-iii/firefly-iii](https://github.com/firefly-iii/firefly-iii): Personal financial management application for tracking income, expenses, budgets, accounts, and cash flow.
 - [invoiceninja/invoiceninja](https://github.com/invoiceninja/invoiceninja): Financial and business management application offering invoicing, quotes, project management, time tracking, and payment monitoring, with a self-hosting option.
 

@@ -34,6 +34,9 @@
 ## Ferramentas de Desenvolvimento e Linha de Comando
 
 - [ajeetdsouza/zoxide](https://github.com/ajeetdsouza/zoxide): Substituto inteligente do comando cd que aprende os diretórios mais usados e permite navegar até eles com poucas letras.
+- [cpzjunior/repo-stars](https://github.com/cpzjunior/repo-stars): Módulo PowerShell para listar, filtrar e exportar estrelas do GitHub para CSV, Markdown ou URLs simples, com detecção de repositórios arquivados e inativos.
+- [cpzjunior/repo-sync](https://github.com/cpzjunior/repo-sync): Módulo PowerShell para gerenciar vários repositórios Git de uma vez, com visão geral do status, pulls em massa seguros e detecção de arquivos não commitados ou não ignorados.
+- [cpzjunior/tech-tools](https://github.com/cpzjunior/tech-tools): Coleção de ferramentas simples e privadas para desenvolvimento que executam inteiramente no navegador, sem rastreamento ou uploads.
 - [dandavison/delta](https://github.com/dandavison/delta): Paginador para Git com realce de sintaxe e visualização lado a lado para diff, blame e grep.
 - [gethopp/hopp](https://github.com/gethopp/hopp): Aplicação open source de programação pareada remota, com compartilhamento de tela, edição com múltiplos cursores, controle remoto e suporte a hospedagem própria.
 - [HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything): Projeto que busca tornar softwares utilizáveis por agentes por meio de interfaces de linha de comando, criando uma camada de interação agent-native.
@@ -53,3 +56,7 @@
 - [ivankovic/omnidiff](https://github.com/ivankovic/omnidiff): Ferramenta de comparação estrutural de código que utiliza árvores sintáticas abstratas (AST) para identificar diferenças de forma mais precisa.
 - [matiassingers/awesome-readme](https://github.com/matiassingers/awesome-readme): Coleção curada de READMEs exemplares, com ideias visuais e estruturais para documentar projetos.
 - [repowise-dev/repowise](https://github.com/repowise-dev/repowise): Ferramenta de inteligência de codebase para pessoas e agentes, com análise de qualidade, documentação, métricas Git, detecção de código não utilizado e decisões arquiteturais via MCP.
+
+## Ideias de Projetos e Inspiração
+
+- [cpzjunior/project-ideas](https://github.com/cpzjunior/project-ideas): Coleção aberta de ideias, conceitos e propostas de projetos em vários domínios, criada para inspirar a criatividade e estimular novas iniciativas.
