@@ -26,6 +26,7 @@ Within each folder, links are grouped by topic and sorted alphabetically.
 | [`artificial-intelligence`](artificial-intelligence/README.md) | AI engineering, models, local inference, machine learning, data science, and AI tool directories. |
 | [`blockchain`](blockchain/README.md) | Blockchain networks and implementations. |
 | [`cloud-devops`](cloud-devops/README.md) | Cloud, DevOps, CI/CD, containers, self-hosting, system administration, and workflow automation. |
+| [`creative-writing`](creative-writing/README.md) | Creative writing, worldbuilding, fiction, and narrative design. |
 | [`data`](data/README.md) | Databases, data modeling, ORMs, and public datasets. |
 | [`design-ux`](design-ux/README.md) | Interface design, design systems, visual identity, diagrams, and visual references. |
 | [`documents-files`](documents-files/README.md) | Conversion, processing, OCR, creation, and editing of documents and files. |

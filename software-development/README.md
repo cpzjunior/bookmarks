@@ -34,6 +34,9 @@
 ## Development Tools and Command Line
 
 - [ajeetdsouza/zoxide](https://github.com/ajeetdsouza/zoxide): Smart replacement for the cd command that learns the most used directories and lets you jump to them with a few letters.
+- [cpzjunior/repo-stars](https://github.com/cpzjunior/repo-stars): PowerShell module for listing, filtering, and exporting GitHub stars to CSV, Markdown, or plain URLs, with detection of archived and inactive repositories.
+- [cpzjunior/repo-sync](https://github.com/cpzjunior/repo-sync): PowerShell module for managing multiple Git repositories at once, with status overview, safe bulk pulls, and detection of uncommitted or unignored files.
+- [cpzjunior/tech-tools](https://github.com/cpzjunior/tech-tools): Collection of simple, private developer tools that run entirely in the browser without tracking or uploads.
 - [dandavison/delta](https://github.com/dandavison/delta): Git pager with syntax highlighting and side-by-side view for diff, blame, and grep.
 - [gethopp/hopp](https://github.com/gethopp/hopp): Open-source remote pair-programming application with screen sharing, multi-cursor editing, remote control, and self-hosting support.
 - [HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything): Project that aims to make software usable by agents through command-line interfaces, creating an agent-native interaction layer.
@@ -53,3 +56,7 @@
 - [ivankovic/omnidiff](https://github.com/ivankovic/omnidiff): Structural code comparison tool that uses abstract syntax trees (ASTs) to identify differences more accurately.
 - [matiassingers/awesome-readme](https://github.com/matiassingers/awesome-readme): Curated collection of exemplary READMEs with visual and structural ideas for documenting projects.
 - [repowise-dev/repowise](https://github.com/repowise-dev/repowise): Codebase intelligence tool for people and agents, with quality analysis, documentation, Git metrics, unused code detection, and architectural decisions via MCP.
+
+## Project Ideas and Inspiration
+
+- [cpzjunior/project-ideas](https://github.com/cpzjunior/project-ideas): Open collection of project ideas, concepts, and proposals across multiple domains, created to inspire creativity and encourage new initiatives.

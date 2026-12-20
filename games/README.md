@@ -28,6 +28,9 @@
 
 - [andvolodko/mu-online-solo-classic](https://github.com/andvolodko/mu-online-solo-classic): Independent version of the classic MU Online 0.97k game, compiled to WebAssembly and running directly in the browser, with no remote server required.
 - [bobeff/open-source-games](https://github.com/bobeff/open-source-games): List of open-source games that can be explored, studied, and played.
+- [cpzjunior/air-hockey-pro](https://github.com/cpzjunior/air-hockey-pro): Air hockey arcade game built with MonoGame in C# and .NET.
+- [cpzjunior/crappy-bird](https://github.com/cpzjunior/crappy-bird): Poop-bombing arcade game built with MonoGame in C# and .NET.
+- [cpzjunior/paddle-grand-master](https://github.com/cpzjunior/paddle-grand-master): Pong-inspired single-player arcade game built with MonoGame in C# and .NET.
 - [endless-sky/endless-sky](https://github.com/endless-sky/endless-sky): Open-source 2D space exploration, trading, and combat game with a large universe, missions, and modding support.
 - [erkamyaman/rea-games](https://github.com/erkamyaman/rea-games): Game reverse engineering and reconstruction project, using GAME.md specifications and deterministic tests to document and reproduce the logic and behavior of original games. Enables the creation of alternative implementations and ports using technologies such as Web, Rust, and Godot, with behavioral equivalence validation.
 - [freeciv/freeciv](https://github.com/freeciv/freeciv): Open-source empire-building strategy game inspired by the history of civilizations, with client and server versions.

@@ -45,6 +45,10 @@
 - [rizinorg/cutter](https://github.com/rizinorg/cutter): Open source reverse engineering platform with a graphical interface, based on rizin and with a built-in decompiler.
 - [rshipp/awesome-malware-analysis](https://github.com/rshipp/awesome-malware-analysis): Collection of tools and references for static and dynamic malware analysis, network traffic analysis, and threat intelligence.
 
+## Cybersecurity News and Threat Intelligence
+
+- [cpzjunior/tech-breaking-news](https://github.com/cpzjunior/tech-breaking-news): Digest of cybersecurity and data-breach news with one-line summaries, newest first, and links to original sources.
+
 ## Privacy and Data Protection
 
 - [lissy93/awesome-privacy](https://github.com/lissy93/awesome-privacy): Directory of software and services focused on privacy and digital security, including open-source alternatives and self-hosted solutions.

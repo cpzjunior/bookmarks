@@ -24,6 +24,7 @@
 
 ## Document Creation and Editing
 
+- [anomalyco/darkline](https://github.com/anomalyco/darkline): Free, open-source native PDF reader and editor for desktop.
 - [dream-num/univer](https://github.com/dream-num/univer): SDK for embedding spreadsheet and document editing in your own applications, with an open-source core, APIs, and integration with AI agents.
 - [genspark-ai/genoffice](https://github.com/genspark-ai/genoffice): Open-source office suite with document, spreadsheet, presentation, PDF, Markdown, and HTML editors, as well as a CLI and skills for agents to edit files locally.
 - [NYLLON-SOFTWARE/SignuDoc](https://github.com/NYLLON-SOFTWARE/SignuDoc): Open-source, self-hosted platform for electronic signing of PDF documents, with signer management, approval workflows, templates, audit trails, completion certificates, and API integration.

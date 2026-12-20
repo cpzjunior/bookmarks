@@ -15,6 +15,7 @@
 
 - [achannarasappa/ticker](https://github.com/achannarasappa/ticker): Ferramenta de terminal para acompanhar em tempo real cotações de ações, criptomoedas e derivativos e o valor das posições da carteira, com suporte a múltiplos lotes de custo e cotações de pré e pós-mercado.
 - [bigcapitalhq/bigcapital](https://github.com/bigcapitalhq/bigcapital): Plataforma independente de contabilidade financeira com relatórios inteligentes, faturamento, despesas, estoque e gestão de pagamentos, como alternativa ao QuickBooks, Xero e Wave.
+- [cpzjunior/market-price](https://github.com/cpzjunior/market-price): Módulo PowerShell para consultar rapidamente cotações de moedas, criptomoedas, ações e índices pelo terminal, sem cadastro.
 - [firefly-iii/firefly-iii](https://github.com/firefly-iii/firefly-iii): Aplicação de gestão financeira pessoal para controlar receitas, despesas, orçamentos, contas e fluxo de caixa.
 - [invoiceninja/invoiceninja](https://github.com/invoiceninja/invoiceninja): Aplicação para gestão financeira e comercial, oferecendo emissão de faturas, orçamentos, gerenciamento de projetos, controle de horas e acompanhamento de pagamentos, com opção de hospedagem própria.
 
@@ -43,6 +44,7 @@
 - [DuarteSantos8/openGym](https://github.com/DuarteSantos8/openGym): Aplicativo de código aberto para planejamento de treinos, acompanhamento de exercícios e registro de atividades físicas, com suporte a iOS, Apple Watch e Android. Também pode ser hospedado em infraestrutura própria.
 - [ericerkz/kept](https://github.com/ericerkz/kept): Aplicativo de anotações inspirado no Google Keep, com suporte a iOS, Android, funcionamento offline e sincronização opcional. Pode ser executado em servidor próprio.
 - [Flow-Launcher/Flow.Launcher](https://github.com/Flow-Launcher/Flow.Launcher): Lançador de aplicativos e busca rápida de arquivos para Windows, extensível com plugins da comunidade.
+- [InukaAsith/TwinDesk](https://github.com/InukaAsith/TwinDesk): Aplicativo desktop gratuito e open source que conecta computadores e celulares para compartilhar telas, aplicativos, arquivos, área de transferência, chamadas, mensagens, notificações e dispositivos de entrada, sem exigir conta, nuvem ou rede compartilhada.
 - [Leandro-Juan/paladio](https://github.com/Leandro-Juan/paladio): Planejador de viagens self-hosted com assistente de IA, que monta roteiros personalizados, acompanha preços de voos e hotéis, controla orçamento e mantém as reservas privadas no próprio servidor.
 - [localsend/localsend](https://github.com/localsend/localsend): Aplicativo open source e multiplataforma para enviar arquivos e mensagens entre dispositivos na rede local, sem internet, alternativo ao AirDrop.
 - [lfnovo/open-notebook](https://github.com/lfnovo/open-notebook): Alternativa open source ao NotebookLM, com pesquisa assistida por IA, anotações, gerenciamento de fontes e aprendizado personalizado de forma flexível.
