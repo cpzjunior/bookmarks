@@ -12,6 +12,7 @@
 - [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill): AI skill that provides design references and guidelines for creating professional interfaces across different platforms.
 - [nexu-io/open-design](https://github.com/nexu-io/open-design): Collaborative design workspace powered by AI agents, enabling users to transform briefs into interactive prototypes, design systems, presentations, and visual assets, with support for multiple coding agents, templates, plugins, and integration with different model providers.
 - [pbakaus/impeccable](https://github.com/pbakaus/impeccable): Design vocabulary and set of guidelines for coding agents, with resources for directing, reviewing, and improving interfaces.
+- [penpot/penpot](https://github.com/penpot/penpot): Open-source design platform for product teams, with collaborative interface design, prototyping, and scalable design systems.
 - [VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md): Collection of DESIGN.md files containing design systems extracted from websites and digital products. Includes information about color palettes, typography, components, spacing, and visual patterns, serving as a reference for coding agents and interface development tools.
 
 ## Visual Identity and Graphic Design
