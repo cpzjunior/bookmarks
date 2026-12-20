@@ -5,6 +5,7 @@
 
 ## Databases and Data Modeling
 
+- [dbeaver/dbeaver](https://github.com/dbeaver/dbeaver): Free universal database tool and SQL client for connecting to relational and NoSQL databases, browsing schemas, and running queries.
 - [nullptrlabs/pgmodeler](https://github.com/nullptrlabs/pgmodeler): Open-source, cross-platform tool for visual modeling of PostgreSQL databases. It allows users to create entity-relationship diagrams, define table structures and relationships, generate DDL scripts, and reverse-engineer existing schemas.
 
 ## ORMs and .NET Persistence

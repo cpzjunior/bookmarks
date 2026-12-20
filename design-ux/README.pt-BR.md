@@ -16,6 +16,8 @@
 
 ## Identidade Visual e Design Gráfico
 
+- [GNOME/gimp](https://github.com/GNOME/gimp): Editor de imagens gratuito e open source para retoque de fotos, composição de imagens e design gráfico.
+- [GraphiteEditor/Graphite](https://github.com/GraphiteEditor/Graphite): Aplicação comunitária de criação de conteúdo 2D para design gráfico, arte digital e motion graphics procedurais com engine baseada em nós.
 - [kaankiziltug/logo-design-skill](https://github.com/kaankiziltug/logo-design-skill): Skill abrangente para criação de logotipos com agentes de IA, incluindo princípios de identidade visual, processo de design, produção em SVG, ferramentas de teste e biblioteca de referências.
 - [LibreSprite/LibreSprite](https://github.com/LibreSprite/LibreSprite): Editor de sprites animados e ferramenta de pixel art, baseado na última versão GPLv2 do Aseprite.
 - [shaongitbd/doory](https://github.com/shaongitbd/doory): Alternativa open source ao Canva para design gráfico colaborativo, com editor self-hosted, servidor MCP e edição em tempo real.

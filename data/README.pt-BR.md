@@ -5,6 +5,7 @@
 
 ## Bancos de Dados e Modelagem
 
+- [dbeaver/dbeaver](https://github.com/dbeaver/dbeaver): Ferramenta universal gratuita para bancos de dados e cliente SQL para conectar bancos relacionais e NoSQL, navegar por schemas e executar consultas.
 - [nullptrlabs/pgmodeler](https://github.com/nullptrlabs/pgmodeler): Ferramenta open source e multiplataforma para modelagem visual de bancos de dados PostgreSQL. Permite criar diagramas entidade-relacionamento, definir estruturas de tabelas e relacionamentos, gerar scripts DDL e realizar engenharia reversa de schemas existentes.
 
 ## ORMs e Persistência .NET
