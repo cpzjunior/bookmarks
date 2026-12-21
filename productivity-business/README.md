@@ -5,6 +5,7 @@
 
 ## CRM and Customer Service
 
+- [abhinavxd/libredesk](https://github.com/abhinavxd/libredesk): Open-source, self-hosted customer support desk delivered as a single binary, and a lightweight alternative to Intercom, Zendesk, and Chatwoot.
 - [ArnasDon/wacrm](https://github.com/ArnasDon/wacrm): Self-hostable CRM template for WhatsApp, with a shared inbox, contacts, sales pipelines, broadcasts, and no-code automations.
 - [chatwoot/chatwoot](https://github.com/chatwoot/chatwoot): Open-source omnichannel customer service platform that centralizes customer conversations from chat, email, WhatsApp, and social media in a shared inbox, with automation and AI capabilities.
 - [frappe/crm](https://github.com/frappe/crm): Open-source CRM for managing customers, leads, and sales opportunities, with a sales pipeline, Kanban view, activities, and integrations with WhatsApp and ERPNext.
@@ -50,6 +51,7 @@
 - [lfnovo/open-notebook](https://github.com/lfnovo/open-notebook): Open-source alternative to NotebookLM with flexible AI-assisted research, note-taking, source management, and personalized learning features.
 - [ShareX/ShareX](https://github.com/ShareX/ShareX): Open source Windows app that captures and records the screen, annotates, runs OCR, and uploads the result to dozens of destinations.
 - [spacecowboy/Feeder](https://github.com/spacecowboy/Feeder): Android feed reader for subscribing to and reading RSS, Atom, and JSON Feed sources.
+- [westpoint-io/mimik](https://github.com/westpoint-io/mimik): Browser extension and desktop app that turns clicks into step-by-step guides with annotated screenshots.
 
 ## Publishing and Social Media
 

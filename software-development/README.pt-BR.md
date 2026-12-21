@@ -38,6 +38,7 @@
 - [cpzjunior/repo-sync](https://github.com/cpzjunior/repo-sync): Módulo PowerShell para gerenciar vários repositórios Git de uma vez, com visão geral do status, pulls em massa seguros e detecção de arquivos não commitados ou não ignorados.
 - [cpzjunior/tech-tools](https://github.com/cpzjunior/tech-tools): Coleção de ferramentas simples e privadas para desenvolvimento que executam inteiramente no navegador, sem rastreamento ou uploads.
 - [dandavison/delta](https://github.com/dandavison/delta): Paginador para Git com realce de sintaxe e visualização lado a lado para diff, blame e grep.
+- [eugenioenko/ttt](https://github.com/eugenioenko/ttt): Editor de texto para terminal que combina uma experiência semelhante a uma GUI com um único binário, configuração zero e suporte a LSP.
 - [gethopp/hopp](https://github.com/gethopp/hopp): Aplicação open source de programação pareada remota, com compartilhamento de tela, edição com múltiplos cursores, controle remoto e suporte a hospedagem própria.
 - [HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything): Projeto que busca tornar softwares utilizáveis por agentes por meio de interfaces de linha de comando, criando uma camada de interação agent-native.
 - [jesseduffield/lazygit](https://github.com/jesseduffield/lazygit): Interface de terminal para Git que simplifica operações como staging parcial, rebase interativo e resolução de conflitos.

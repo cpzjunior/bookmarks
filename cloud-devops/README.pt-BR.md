@@ -45,6 +45,7 @@
 - [krisgfx9/Wireless-Device-Battery-Monitor](https://github.com/krisgfx9/Wireless-Device-Battery-Monitor): Aplicativo open source que exibe na barra de tarefas do Windows a bateria de mouses, headsets, teclados e controles sem fio.
 - [microsoft/PowerToys](https://github.com/microsoft/PowerToys): Coleção de utilitários da Microsoft para Windows, como FancyZones, PowerToys Run, renomeação em massa e seletor de cores.
 - [moul/awesome-ssh](https://github.com/moul/awesome-ssh): Recursos, ferramentas e referências para SSH, OpenSSH, autenticação e administração de conexões remotas.
+- [Ray-lea/Argus](https://github.com/Ray-lea/Argus): Gerenciador moderno de tarefas para Windows, desenvolvido com Rust e GPUI Kit.
 - [trimstray/the-book-of-secret-knowledge](https://github.com/trimstray/the-book-of-secret-knowledge): Grande coleção de ferramentas, manuais, cheatsheets, comandos, referências e recursos para profissionais de infraestrutura, DevOps, segurança e administração de sistemas.
 
 ## Automação de Workflows

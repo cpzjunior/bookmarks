@@ -61,6 +61,7 @@
 - [ogkalu2/comic-translate](https://github.com/ogkalu2/comic-translate): Aplicação desktop e extensão de navegador para tradução automática de mangás, manhwas, webtoons e quadrinhos. Utiliza detecção de texto, OCR, inpainting e renderização para substituir o conteúdo original das imagens por traduções.
 - [SoMarkAI/OXR](https://github.com/SoMarkAI/OXR): Modelo de inteligência artificial para extração de informações de documentos, combinando OCR e modelos de linguagem e visão.
 - [stanford-oval/storm](https://github.com/stanford-oval/storm): Sistema de curadoria de conhecimento baseado em LLM que pesquisa um tema e produz relatórios estruturados com citações.
+- [tobi/qmd](https://github.com/tobi/qmd): Motor de busca local para documentos, bases de conhecimento, notas de reuniões e outros conteúdos, com abordagens BM25, busca vetorial e reranking.
 - [unclecode/crawl4ai](https://github.com/unclecode/crawl4ai): Crawler e scraper open source que converte páginas web em Markdown limpo e dados estruturados para LLMs e pipelines de RAG.
 
 ## Processamento de Imagens

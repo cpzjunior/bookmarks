@@ -45,6 +45,7 @@
 - [krisgfx9/Wireless-Device-Battery-Monitor](https://github.com/krisgfx9/Wireless-Device-Battery-Monitor): Open-source application that displays the battery level of wireless mice, headsets, keyboards, and controllers on the Windows taskbar.
 - [microsoft/PowerToys](https://github.com/microsoft/PowerToys): Microsoft collection of Windows utilities, such as FancyZones, PowerToys Run, bulk renaming, and a color picker.
 - [moul/awesome-ssh](https://github.com/moul/awesome-ssh): Resources, tools, and references for SSH, OpenSSH, authentication, and remote connection management.
+- [Ray-lea/Argus](https://github.com/Ray-lea/Argus): Modern Windows task manager built with Rust and GPUI Kit.
 - [trimstray/the-book-of-secret-knowledge](https://github.com/trimstray/the-book-of-secret-knowledge): Large collection of tools, manuals, cheatsheets, commands, references, and resources for infrastructure, DevOps, security, and systems administration professionals.
 
 ## Workflow Automation
