@@ -11,3 +11,4 @@
 ## Dados de Mercado Cripto
 
 - [coingecko/coingecko-cli](https://github.com/coingecko/coingecko-cli): Interface de linha de comando para a API da CoinGecko, com TUI interativa, preços em tempo real, dados históricos, streaming via WebSocket, exportação em CSV e saída em JSON para scripts e agentes de IA.
+- [RitOnchain/opentick](https://github.com/RitOnchain/opentick): Alternativa open source ao TradingView distribuída como binário nativo, com interface leve, baixo uso de memória e sem cadastro, chaves de API ou dependências externas.

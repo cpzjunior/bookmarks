@@ -36,6 +36,7 @@
 ## Machine Learning e Deep Learning
 
 - [google-deepmind/formal-papers](https://github.com/google-deepmind/formal-papers): Coleção de formalizações em Lean 4 de artigos de matemática e computação, geradas por IA e sujeitas a erros de formalização, com biblioteca compartilhada de definições e teoremas.
+- [Gradiated/grad](https://github.com/Gradiated/grad): Stack open source de pós-treinamento para desenvolvedores, com ferramentas para treinar, avaliar e publicar modelos específicos para tarefas.
 - [jingyaogong/minimind](https://github.com/jingyaogong/minimind): Projeto educacional para implementação e treinamento de pequenos modelos de linguagem (LLMs) do zero utilizando PyTorch. Abrange arquitetura Transformer, Mixture of Experts (MoE), tokenização, pré-treinamento, fine-tuning supervisionado (SFT), LoRA, RLHF, RLAIF, aprendizado por reforço para agentes e destilação de modelos.
 - [josephmisiti/awesome-machine-learning](https://github.com/josephmisiti/awesome-machine-learning): Lista curada de frameworks, bibliotecas e ferramentas de Machine Learning.
 - [karpathy/minGPT](https://github.com/karpathy/minGPT): Reimplementação minimalista, em PyTorch, do treinamento do modelo GPT (Generative Pretrained Transformer).

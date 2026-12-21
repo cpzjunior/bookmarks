@@ -43,6 +43,7 @@
 - [id-Software/wolf3d](https://github.com/id-Software/wolf3d): Original open-source release of the Wolfenstein 3D source code.
 - [Interkarma/daggerfall-unity](https://github.com/Interkarma/daggerfall-unity): Open-source recreation of Daggerfall in the Unity engine, preserving and extending the classic RPG.
 - [Klein187/uo-offline](https://github.com/Klein187/uo-offline): Offline single-player Ultima Online for Linux, Steam Deck, and Windows, with custom player bots that populate Britannia and simulate its inhabitants.
+- [Leonxlnx/Strada](https://github.com/Leonxlnx/Strada): WebGL 2 racing game that takes players from an alpine lake to the Italian coast, with three cars, changing weather, time trials, and racing.
 - [Meridian59/Meridian59](https://github.com/Meridian59/Meridian59): Source code of Meridian 59, one of the first 3D massively multiplayer online RPGs.
 - [miki151/keeperrl](https://github.com/miki151/keeperrl): Source code of KeeperRL, a roguelike dungeon-management game that combines base building, exploration, and tactical combat.
 - [NetHack/NetHack](https://github.com/NetHack/NetHack): Official source repository of NetHack, the long-running open-source roguelike dungeon exploration game.
