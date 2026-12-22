@@ -17,6 +17,10 @@
 - [cjpais/Handy](https://github.com/cjpais/Handy): Free, open-source, extensible speech-to-text application that works completely offline.
 - [openai/whisper](https://github.com/openai/whisper): Automatic speech recognition model capable of transcribing audio in different languages.
 
+## Video Playback
+
+- [4gray/iptvnator](https://github.com/4gray/iptvnator): Cross-platform IPTV player with support for M3U and M3U8 playlists, favorites, TV guides, and TV archive or catch-up playback.
+
 ## Video Editing and Processing
 
 - [FavioVazquez/showtime](https://github.com/FavioVazquez/showtime): Local video production studio controlled by coding agents, with rendering on the local machine and support for narration, subtitles, and animations.

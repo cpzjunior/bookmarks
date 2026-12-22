@@ -25,6 +25,7 @@
 ## Geospatial and Geographic Intelligence
 
 - [bilawalsidhu/gods-eye-view](https://github.com/bilawalsidhu/gods-eye-view): Geospatial simulator based on a three-dimensional globe that brings together public data from satellites, flights, and other geographic intelligence sources.
+- [koala73/worldmonitor](https://github.com/koala73/worldmonitor): Open-source real-time global intelligence dashboard with live geopolitics, conflicts, shipping chokepoints, markets, and country risk data.
 
 ## Astronomy and Planetarium
 

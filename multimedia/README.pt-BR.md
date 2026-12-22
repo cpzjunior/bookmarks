@@ -17,6 +17,10 @@
 - [cjpais/Handy](https://github.com/cjpais/Handy): Aplicativo gratuito, open source e extensível de conversão de fala em texto que funciona totalmente offline.
 - [openai/whisper](https://github.com/openai/whisper): Modelo de reconhecimento automático de fala capaz de transcrever áudio em diferentes idiomas.
 
+## Reprodução de Vídeo
+
+- [4gray/iptvnator](https://github.com/4gray/iptvnator): Player IPTV multiplataforma com suporte a playlists M3U e M3U8, favoritos, guia de TV e reprodução de arquivo ou catch-up da TV.
+
 ## Edição e Processamento de Vídeo
 
 - [FavioVazquez/showtime](https://github.com/FavioVazquez/showtime): Estúdio local de produção de vídeos controlado por agentes de programação, com renderização na própria máquina e suporte a narração, legendas e animações.

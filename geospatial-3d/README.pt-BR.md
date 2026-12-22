@@ -25,6 +25,7 @@
 ## Geoespacial e Inteligência Geográfica
 
 - [bilawalsidhu/gods-eye-view](https://github.com/bilawalsidhu/gods-eye-view): Simulador geoespacial baseado em globo tridimensional que reúne dados públicos de satélites, voos e outras fontes de inteligência geográfica.
+- [koala73/worldmonitor](https://github.com/koala73/worldmonitor): Dashboard open source de inteligência global em tempo real, com dados de geopolítica, conflitos, gargalos de transporte marítimo, mercados e risco por país.
 
 ## Astronomia e Planetário
 
