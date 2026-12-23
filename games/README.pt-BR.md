@@ -32,6 +32,8 @@
 - [cpzjunior/air-hockey-pro](https://github.com/cpzjunior/air-hockey-pro): Jogo arcade de air hockey criado com MonoGame em C# e .NET.
 - [cpzjunior/crappy-bird](https://github.com/cpzjunior/crappy-bird): Jogo arcade de bombardeio de cocô criado com MonoGame em C# e .NET.
 - [cpzjunior/paddle-grand-master](https://github.com/cpzjunior/paddle-grand-master): Jogo arcade para um jogador inspirado em Pong, criado com MonoGame em C# e .NET.
+- [cpzjunior/seiji-man](https://github.com/cpzjunior/seiji-man): Jogo arcade satírico inspirado em Pac-Man, onde um político corrupto coleta dinheiro público enquanto foge de investigadores, criado com MonoGame em C# e .NET.
+- [cpzjunior/slinky-escape](https://github.com/cpzjunior/slinky-escape): Jogo arcade de cobra gulosa onde uma cobra foge do aquário e come seu caminho pela casa, criado com MonoGame em C# e .NET.
 - [endless-sky/endless-sky](https://github.com/endless-sky/endless-sky): Jogo open source 2D de exploração espacial, comércio e combate, com universo amplo, missões e suporte a mods.
 - [erkamyaman/rea-games](https://github.com/erkamyaman/rea-games): Projeto de engenharia reversa e reconstrução de jogos, utilizando especificações GAME.md e testes determinísticos para documentar e reproduzir a lógica e o comportamento dos jogos originais. Permite criar implementações alternativas e ports utilizando tecnologias como Web, Rust e Godot, com validação de equivalência comportamental.
 - [freeciv/freeciv](https://github.com/freeciv/freeciv): Jogo de estratégia open source de construção de impérios, inspirado na história das civilizações, com versões de cliente e servidor.
