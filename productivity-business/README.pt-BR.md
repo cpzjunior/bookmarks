@@ -25,6 +25,7 @@
 - [aureuserp/aureuserp](https://github.com/aureuserp/aureuserp): Software ERP gratuito e open source para contabilidade, CRM, recursos humanos, estoque, manufatura, compras, vendas e operações de ponto de venda.
 - [Dolibarr/dolibarr](https://github.com/Dolibarr/dolibarr): Aplicação web open source de ERP e CRM para gerenciar contatos, fornecedores, faturas, pedidos, estoque, agenda, contabilidade e outras atividades empresariais.
 - [frappe/erpnext](https://github.com/frappe/erpnext): Sistema ERP gratuito e open source para gerenciar contabilidade, CRM, manufatura, distribuição, compras, projetos, recursos humanos e operações de varejo.
+- [itflow-org/itflow](https://github.com/itflow-org/itflow): Plataforma all-in-one de automação de serviços profissionais para provedores de serviços gerenciados, reunindo gestão de clientes, ativos, licenças, domínios, certificados, senhas, documentação, redes, tickets e faturamento, com portal do cliente.
 
 ## Gestão de Projetos e Operações
 

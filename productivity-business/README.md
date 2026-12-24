@@ -25,6 +25,7 @@
 - [aureuserp/aureuserp](https://github.com/aureuserp/aureuserp): Free and open-source ERP software for accounting, CRM, human resources, inventory, manufacturing, purchases, sales, and point-of-sale operations.
 - [Dolibarr/dolibarr](https://github.com/Dolibarr/dolibarr): Open-source ERP and CRM web application for managing contacts, suppliers, invoices, orders, inventory, scheduling, accounting, and other company activities.
 - [frappe/erpnext](https://github.com/frappe/erpnext): Free and open-source ERP system for managing accounting, CRM, manufacturing, distribution, procurement, projects, human resources, and retail operations.
+- [itflow-org/itflow](https://github.com/itflow-org/itflow): All-in-one professional services automation platform for managed service providers, unifying client, asset, license, domain, certificate, password, documentation, network, ticketing, and billing management with a client portal.
 
 ## Project and Operations Management
 
