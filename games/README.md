@@ -31,7 +31,9 @@
 - [bobeff/open-source-games](https://github.com/bobeff/open-source-games): List of open-source games that can be explored, studied, and played.
 - [cpzjunior/air-hockey-pro](https://github.com/cpzjunior/air-hockey-pro): Air hockey arcade game built with MonoGame in C# and .NET.
 - [cpzjunior/crappy-bird](https://github.com/cpzjunior/crappy-bird): Poop-bombing arcade game built with MonoGame in C# and .NET.
+- [cpzjunior/minezone-pathfinder](https://github.com/cpzjunior/minezone-pathfinder): Minefield puzzle game where players navigate dangerous terrain, uncover safe paths, and avoid hidden mines, built with MonoGame in C# and .NET.
 - [cpzjunior/paddle-grand-master](https://github.com/cpzjunior/paddle-grand-master): Pong-inspired single-player arcade game built with MonoGame in C# and .NET.
+- [cpzjunior/parasite-shooter](https://github.com/cpzjunior/parasite-shooter): Microscopic shooter where parasites battle through a hostile world of cells and microorganisms, built with MonoGame in C# and .NET.
 - [cpzjunior/seiji-man](https://github.com/cpzjunior/seiji-man): Satirical Pac-Man-inspired arcade game where a corrupt politician collects public money while escaping investigators, built with MonoGame in C# and .NET.
 - [cpzjunior/slinky-escape](https://github.com/cpzjunior/slinky-escape): Greedy snake arcade game where a snake escapes its aquarium and eats its way through the house, built with MonoGame in C# and .NET.
 - [endless-sky/endless-sky](https://github.com/endless-sky/endless-sky): Open-source 2D space exploration, trading, and combat game with a large universe, missions, and modding support.
