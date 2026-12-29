@@ -20,6 +20,7 @@
 - [p-e-w/heretic](https://github.com/p-e-w/heretic): Ferramenta para modificar o comportamento de modelos de linguagem sem treinamento adicional, utilizando técnicas matemáticas para ajustar características dos LLMs, como recusas de respostas e tendência à concordância excessiva.
 - [petergyang/no-ai-slop](https://github.com/petergyang/no-ai-slop): Ferramenta para identificar e remover padrões recorrentes de texto associados a conteúdo genérico produzido por IA.
 - [Shubhamsaboo/awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps): Coleção de aplicações open source construídas com grandes modelos de linguagem (LLMs), incluindo agentes autônomos, sistemas RAG, equipes de agentes e integrações com diferentes provedores de modelos.
+- [Thysrael/Horizon](https://github.com/Thysrael/Horizon): Radar pessoal de notícias com IA que reduz o ruído e destaca informações relevantes.
 
 ## Modelos e Inferência Local
 

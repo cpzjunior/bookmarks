@@ -20,6 +20,7 @@
 - [p-e-w/heretic](https://github.com/p-e-w/heretic): Tool for modifying language model behavior without additional training, using mathematical techniques to adjust LLM characteristics, such as response refusals and excessive agreeableness.
 - [petergyang/no-ai-slop](https://github.com/petergyang/no-ai-slop): Tool for identifying and removing recurring text patterns associated with generic AI-generated content.
 - [Shubhamsaboo/awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps): Collection of open-source applications built with large language models (LLMs), including autonomous agents, RAG systems, agent teams, and integrations with different model providers.
+- [Thysrael/Horizon](https://github.com/Thysrael/Horizon): Personal AI news radar that reduces noise and highlights relevant information.
 
 ## Models and Local Inference
 

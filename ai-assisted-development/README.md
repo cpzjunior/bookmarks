@@ -23,6 +23,8 @@
 
 ## Skills, Plugins, and Extensions Catalogs
 
+- [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge): Set of agent skills that turns requests into 2D game art, characters, moves, maps, and complete games playable in the browser.
+- [adaptyteam/paywall-expert](https://github.com/adaptyteam/paywall-expert): Claude Code skill for paywall and pricing decisions that recommends shipping, holding, or rolling back changes based on their financial impact.
 - [anthropics/claude-plugins-official](https://github.com/anthropics/claude-plugins-official): Official directory of curated plugins for Claude Code, maintained by Anthropic.
 - [anthropics/skills](https://github.com/anthropics/skills): Public collection of skills for AI agents, with reusable instructions and workflows to expand their capabilities.
 - [anysearch-ai/anysearch-skill](https://github.com/anysearch-ai/anysearch-skill): Real-time search skill for agents, with web search, specialized queries, parallel execution, and content extraction.
