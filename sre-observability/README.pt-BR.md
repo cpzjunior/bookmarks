@@ -11,6 +11,7 @@
 
 ## Observabilidade e Monitoramento
 
+- [12happy](https://www.12hpy.com/free-uptime-monitoring): Serviço hospedado de monitoramento de disponibilidade de sites, APIs e servidores, com alertas, página de status e plano gratuito de 50 monitores.
 - [louislam/uptime-kuma](https://github.com/louislam/uptime-kuma): Ferramenta self-hosted de monitoramento de disponibilidade de sites e serviços, com interface web e notificações.
 - [openobserve/openobserve](https://github.com/openobserve/openobserve): Plataforma open source de observabilidade para centralizar logs, métricas, traces, monitoramento de aplicações, RUM, session replay e observabilidade de LLMs. Oferece implantação simplificada e opção de hospedagem própria.
 - [PostHog/posthog](https://github.com/PostHog/posthog): Plataforma open source de observabilidade e analytics de produto, com session replay, feature flags, experimentos, rastreamento de erros, logs, pesquisas e diagnósticos assistidos por IA.
